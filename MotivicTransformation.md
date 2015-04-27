@@ -1,0 +1,1 @@
+In this page will be described how to analyse motivic transformation using the upcoming version 0.8.2 of the MiningSuite.
