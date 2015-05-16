@@ -38,9 +38,9 @@ The main routine differs depending on the type of input data.
 
 - If the input is a `sig.design` object, `mus.score` simply returns a new sig.design object where `mus.score` is added as a subsequent step. No further computation is performed.
 
-- If the input is an audio object (`sig.data`), a transcription is carried out. First the _Initialisation_ routine is carried out. Throughout the transcription, each time a note is detected, the symbolic analysis is performed by calling the _Process note_ routine. The result of the symbolic analysis can be used to guide the continuation of the transcription. (Under construction)
+- If the input is an audio object (`sig.data`), a transcription is carried out. First the [Initialisation](https://github.com/olivierlar/miningsuite/wiki/mus.score#initialisation) routine is carried out. Throughout the transcription, each time a note is detected, the symbolic analysis is performed by calling the [Process note](https://github.com/olivierlar/miningsuite/wiki/mus.score#process-note) routine. The result of the symbolic analysis can be used to guide the continuation of the transcription. (Under construction)
 
-- If the input is the file name of a symbolic data (MIDI, etc.), the file is read entirely, producing a list of notes with their characteristics. A selection of notes is carried out if specified in the options. The _Initialisation_ routine is carried out. Then for each note in the sequence of music, the corresponding parameter (`mus.param` object) is computed and the _Process note_ routine is carried out.
+- If the input is the file name of a symbolic data (MIDI, etc.), the file is read entirely, producing a list of notes with their characteristics. A selection of notes is carried out if specified in the options. The  [Initialisation](https://github.com/olivierlar/miningsuite/wiki/mus.score#initialisation) routine is carried out. Then for each note in the sequence of music, the corresponding parameter (`mus.param` object) is computed and the [Process note](https://github.com/olivierlar/miningsuite/wiki/mus.score#process-note) routine is carried out.
 
 - If the input is already a symbolic object (`mus.Sequence`), …
 
@@ -59,10 +59,10 @@ The parameter of the note is created as a `mus.param` object. The note is create
 Modal analysis, pitch spelling, etc.
 
 For each previous note (syntagmatically connected):
-- For motivic analysis, we check whether the new note extends any pattern occurrence concluded by the previous note.
+- For motivic analysis, we check whether the new note extends any pattern occurrence concluded by the previous note. This corresponds to the step [Memorising the new note N as a continuation of an occurrence O of a pattern P](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach#memorising-the-new-note-n-as-a-continuation-of-an-occurrence-o-of-a-pattern-p) in the [general description of _PatMinr_](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach).
 - For passing note analysis, we check whether the previous note is a note passing towards the new note.
 
-For motivic analysis, we check whether the new note starts the first prefix of a new pattern occurrence.
+For motivic analysis, we check whether the new note starts the first prefix of a new pattern occurrence. This corresponds to the step [Memorising the new note N as an occurrence of a new elementary pattern](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach#memorising-the-new-note-n-as-an-occurrence-of-a-new-elementary-pattern).
 
 Local grouping analysis.
 
