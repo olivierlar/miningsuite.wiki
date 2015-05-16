@@ -1,0 +1,69 @@
+`mus.score` is the single operator available for any type of analysis of music in a symbolic representation. "Symbolic" music analysis here means the analysis of either MIDI files or text representations of scores.
+
+# Syntax
+
+`mus.score(`_input_, …`)`
+
+where _input_ can be a file name (various formats…), the `’Folder’` keyword, a symbolic input (`mus.Sequence` type) an audio input (`sig.design` or `sig.data` type).
+
+## Sequence preprocessing
+
+`mus.score(`…`,’Notes’,`_N_`)` loads only the notes whose indices (starting from 1) belong to the array of integers _N_.
+
+`mus.score(`…`,’StartTime’,`_T_`)` loads only the notes whose onset time is higher than or equal to _T_.
+
+`mus.score(`…`,’EndTime’,`_T_`)` loads only the notes whose onset time is lower than or equal to _T_.
+
+## Analytical options
+
+`mus.score(`…`,’Group’)` performs local grouping.
+
+`mus.score(`…`,’Motif’)` performs motivic analysis by detecting sequential repetitions.
+
+etc.
+
+# Justification of the architecture
+
+_MusMinr_ is adopting an _online_ approach of music analysis, where the notes composing a piece of music are considered in purely chronological order: For each successive note that is analysed, each analytical method infers a definite structural description explaining all the piece of music up to that note.
+ 
+The unification of all the different aspect of music analysis into one single routine is motivated on the idea that all aspects of music are deeply interrelated. The different dimensions of music analysis need to be performed in parallel on the successive notes composing the pieces of music. 
+
+# Structure of the implementation
+
+First the arguments given to the `mus.score` call are processed in order to specify the chosen set of analytical options.
+
+## Main routine
+
+The main routine differs depending on the type of input data.
+
+- If the input is a `sig.design` object, `mus.score` simply returns a new sig.design object where `mus.score` is added as a subsequent step. No further computation is performed.
+
+- If the input is an audio object (`sig.data`), a transcription is carried out. First the _Initialisation_ routine is carried out. Throughout the transcription, each time a note is detected, the symbolic analysis is performed by calling the _Process note_ routine. The result of the symbolic analysis can be used to guide the continuation of the transcription. (Under construction)
+
+- If the input is the file name of a symbolic data (MIDI, etc.), the file is read entirely, producing a list of notes with their characteristics. A selection of notes is carried out if specified in the options. The _Initialisation_ routine is carried out. Then for each note in the sequence of music, the corresponding parameter (`mus.param` object) is computed and the _Process note_ routine is carried out.
+
+- If the input is already a symbolic object (`mus.Sequence`), …
+
+## Initialisation
+
+The musical parameters structure `mus.paramstruct` is created.
+
+For motivic analysis, the root of the pattern tree is created.
+
+For other analyses…
+
+## Process note
+
+The parameter of the note is created as a `mus.param` object. The note is created as a `pat.note` object, and integrated into the sequence of notes.
+
+Modal analysis, pitch spelling, etc.
+
+For each previous note (syntagmatically connected):
+- For motivic analysis, we check whether the new note extends any pattern occurrence concluded by the previous note.
+- For passing note analysis, we check whether the previous note is a note passing towards the new note.
+
+For motivic analysis, we check whether the new note starts the first prefix of a new pattern occurrence.
+
+Local grouping analysis.
+
+Syntagmatic network update.
