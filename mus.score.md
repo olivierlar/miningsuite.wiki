@@ -26,7 +26,7 @@ etc.
 
 _MusMinr_ is adopting an _online_ approach of music analysis, where the notes composing a piece of music are considered in purely chronological order: For each successive note that is analysed, each analytical method infers a definite structural description explaining all the piece of music up to that note.
  
-The unification of all the different aspect of music analysis into one single routine is motivated on the idea that all aspects of music are deeply interrelated. The different dimensions of music analysis need to be performed in parallel on the successive notes composing the pieces of music. 
+The unification of all the different aspects of music analysis into one single routine is motivated on the idea that all aspects of music are deeply interrelated. The different dimensions of music analysis need to be performed in parallel on the successive notes composing the pieces of music. 
 
 # Structure of the implementation
 
