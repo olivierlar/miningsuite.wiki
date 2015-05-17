@@ -1,24 +1,24 @@
-`mus.score` is the single operator available for any type of analysis of music in a symbolic representation. "Symbolic" music analysis here means the analysis of either MIDI files or text representations of scores.
+`mus.score` is the single operator available for any type of analysis of music in a symbolic representation. "Symbolic" representation analysis here means the analysis of either MIDI files or text representations of scores.
 
 # Syntax
 
 `mus.score(`_input_, …`)`
 
-where _input_ can be a file name (various formats…), the `’Folder’` keyword, a symbolic input (`mus.Sequence` type) an audio input (`sig.design` or `sig.data` type).
+where _input_ can be a file name (various formats…), the `'Folder'` keyword, a symbolic input (`mus.Sequence` type) an audio input (`sig.design` or `sig.data` type).
 
 ## Sequence preprocessing
 
-`mus.score(`…`,’Notes’,`_N_`)` loads only the notes whose indices (starting from 1) belong to the array of integers _N_.
+`mus.score(`…`,'Notes',`_N_`)` loads only the notes whose indices (starting from 1) belong to the array of integers _N_.
 
-`mus.score(`…`,’StartTime’,`_T_`)` loads only the notes whose onset time is higher than or equal to _T_.
+`mus.score(`…`,'StartTime',`_T_`)` loads only the notes whose onset time is higher than or equal to _T_.
 
-`mus.score(`…`,’EndTime’,`_T_`)` loads only the notes whose onset time is lower than or equal to _T_.
+`mus.score(`…`,'EndTime',`_T_`)` loads only the notes whose onset time is lower than or equal to _T_.
 
 ## Analytical options
 
-`mus.score(`…`,’Group’)` performs local grouping.
+`mus.score(`…`,'Group')` performs local grouping.
 
-`mus.score(`…`,’Motif’)` performs motivic analysis by detecting sequential repetitions.
+`mus.score(`…`,'Motif')` performs motivic analysis by detecting sequential repetitions.
 
 etc.
 
