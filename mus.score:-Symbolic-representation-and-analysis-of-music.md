@@ -48,7 +48,7 @@ The main routine differs depending on the type of input data.
 
 The musical parameters structure [`mus.paramstruct`](https://github.com/olivierlar/miningsuite/wiki/mus.paramstruct:-Musical-parameters) is created.
 
-For motivic analysis, the root of the pattern tree is created.
+For motivic analysis, [the pattern tree is initialised](https://github.com/olivierlar/miningsuite/wiki/pat.init:-Initialisation-of-the-pattern-tree).
 
 For other analyses…
 
