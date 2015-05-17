@@ -1,4 +1,4 @@
-`mus.paramstruct(`_options_`)` returns a structure defining all the musical parameters used in the analysis, and their relationships. This structure is an object of the class `seq.paramstruct`. _options_ is a structure containing various options with their chosen parameter.
+`mus.paramstruct(`_options_`)` returns a structure defining all the musical parameters used in the analysis, and their relationships. This structure is an object of the class [`seq.paramstruct`](https://github.com/olivierlar/miningsuite/wiki/seq.paramstruct:-parametric-structure). _options_ is a structure containing various options with their chosen parameter.
 
 The parametric structure is called `'music'`, and contains the following fields:
 - `chro`: chromatic pitch value, in MIDIcent.
