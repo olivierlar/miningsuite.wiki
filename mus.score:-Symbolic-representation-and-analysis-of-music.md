@@ -54,7 +54,7 @@ For other analyses…
 
 ## Process note
 
-The parameter of the note is created as a `mus.param` object. The note is created as a `pat.note` object, and integrated into the sequence of notes.
+The parameter of the note is created as a `mus.param` object. The note is created as a [`pat.note`](https://github.com/olivierlar/miningsuite/wiki/pat.note:-Note) object, and integrated into the sequence of notes.
 
 Modal analysis, pitch spelling, etc.
 
