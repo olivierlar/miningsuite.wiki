@@ -2,4 +2,4 @@
 
 It creates the root of the tree, which is a pattern (an object of type [`pat.pattern`](https://github.com/olivierlar/miningsuite/wiki/pat.pattern:-Pattern)) without parent, without description, but using as underlying parametric structure (for the associative memory) _params_ of class [`seq.paramstruct`](https://github.com/olivierlar/miningsuite/wiki/seq.paramstruct:-parametric-structure).
 
-If _option_`.child` is turned on, the initialisation also creates the first child of the tree, with empty description in the parametric structure _params_. The child is linked as more specific than the root.
+If _option_`.notepattern` is turned on, the initialisation also creates the first child of the tree, called the _note pattern_ with empty description in the parametric structure _params_. The note pattern represents any note, whatever their description, and is used to construct patterns where the first note is undefined.
