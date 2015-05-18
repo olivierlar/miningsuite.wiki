@@ -14,8 +14,8 @@ Pattern occurrences are structured in prefix trees: each pattern occurrence is a
 - `prefix`: the parent of the node in the pattern occurrence tree. This corresponds to the longest prefix of the pattern occurrence.
 - `suffix`: the last note
 - `extensions`: the children of the node in the pattern occurrence tree. This corresponds to the different possible extensions of the pattern occurrence.
-- `specific`: cell array containing pattern occurrences that are more specific
-- `general`: cell array containing pattern occurrences that are more general
+- `specific`: cell array containing pattern occurrences that are [more specific](https://github.com/olivierlar/miningsuite/wiki/pat.occurrence:-Pattern-occurrence#general-and-specific-pattern-occurrences)
+- `general`: cell array containing pattern occurrences that are [more general] (https://github.com/olivierlar/miningsuite/wiki/pat.occurrence:-Pattern-occurrence#general-and-specific-pattern-occurrences)
 - `cycle`, …
 - `id`: an ID number reserved to this pattern occurrence
 
