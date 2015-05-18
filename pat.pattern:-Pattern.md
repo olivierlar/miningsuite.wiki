@@ -11,3 +11,13 @@ A pattern is considered here as a sequence of descriptions repeated at least twi
 - `memory`: the associative memory storing the continuations of the pattern, i.e. the notes that immediately follow occurrences of the pattern.
 - `address`: an ID number reserved to this pattern.
 - `closed`: whether the pattern is closed or not.
+
+# Construction method
+
+`pat.pattern(`_root_`,`_parent_`,`_desc_`,`_paramstruct_`)` creates a new pattern by adding a new node in the pattern tree _root_, as a child of the node _parent_, related to the description _desc_ and to the [parametric space](https://github.com/olivierlar/miningsuite/wiki/seq.paramstruct:-parametric-structure) _paramstruct_.
+
+At the [initialisation of the pattern tree](https://github.com/olivierlar/miningsuite/wiki/pat.init:-Initialisation-of-the-pattern-tree), the root of the tree is constructed by setting _root_, _parent_ and _desc_ to the empty array `[]`.
+
+The new node is given a specific `address` (which is also stored in _root_`.address` as the latest address assigned).
+
+The associative `memory` is initialised by calling `pat.creatememory`.
