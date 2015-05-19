@@ -6,6 +6,8 @@ _PatMinr_ is an online approach: for each successive note N read in the document
 
 ## Processing of a new note N
 
+The code of this section is integrated in the [Process note](https://github.com/olivierlar/miningsuite/wiki/mus.score:-Symbolic-representation-and-analysis-of-music#process-note) routine in [`mus.score`](https://github.com/olivierlar/miningsuite/wiki/mus.score:-Symbolic-representation-and-analysis-of-music).
+
 For each new [note](https://github.com/olivierlar/miningsuite/wiki/pat.note:-Note) N, we consider the previous note M. (In general, there can be several previous notes to consider one after the other.) 
 
 We look at all the pattern [occurrences](https://github.com/olivierlar/miningsuite/wiki/pat.occurrence:-Pattern-occurrence) terminated by that previous note M, and for each pattern occurrence we check whether the new note N can extend that occurrence. This test is performed by calling the module [Memorising the new note N as a continuation of an occurrence O of a pattern P](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach#memorising-the-new-note-n-as-a-continuation-of-an-occurrence-o-of-a-pattern-p). 
