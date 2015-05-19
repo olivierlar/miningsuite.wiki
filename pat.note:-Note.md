@@ -8,4 +8,4 @@ It is a subclass of `seq.note`.
 
 Besides the properties of the superclass `seq.note`:
 
-- `occurrences`: the occurrences of patterns that terminate at that note.
+- `occurrences`: the occurrences of patterns that terminate at that note. It is a cell array of objects of class [`pat.occurrence`](https://github.com/olivierlar/miningsuite/wiki/pat.occurrence:-Pattern-occurrence).
