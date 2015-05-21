@@ -6,8 +6,10 @@ _options_ should contain the following fields:
 
 # Content
 
+The general principles of the method are presented more concisely in the [general overview of _PatMinr_](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach).
+
 The module is decomposed into two steps:
-- Firstly checking whether the new note _n_ lead to an extension of the occurrence _occ_ into an occurrence of a pattern already know. This corresponds to the Pattern recognition submodule described below.
+- Firstly checking whether the new note _n_ lead to an extension of the occurrence _occ_ into an occurrence of a pattern already known. This corresponds to the Pattern recognition submodule described below.
 - Secondly testing whether the continuation given by the new note _n_ is identical to the continuation of a previous occurrence, leading to a new pattern extension. This corresponds to the Pattern discovery submodule described below.
 
 Let’s call _p_ the pattern related to the occurrence _occ_.
@@ -26,7 +28,7 @@ Similarly, if there already exists a child _c’_ of _p_ with that description, 
 
 A new child _c’_ is created with that description _d_. All the occurrences of _c_ are copied as occurrences of _c’_. The associative memory of _c_ is also copied in the associative memory of _c’_. For the rest of the operations below, the variable _c_ is now set to _c’_.
 
-## Pattern redundancy
+## Pattern redundancy avoidance
 
 If there is already an extension of the occurrence _occ_ related to the same pattern _c_ and leading also to the new note _n_,  the analysis of this child _c_ is terminated.
 
@@ -38,12 +40,34 @@ If the previous tests succeed, the occurrence _occ_ is extended as an occurrence
 
 ## Associative memory retrieval
 
-The continuation of the occurrence _occ_ with the new note _n_ , which can be written (_occ_, _n_) is added to _p_`.memory`, i.e., the associative memory related to the continuation of pattern _p_. This means that the continuation (_occ_, _n_) is stored in all the individual parameter composing the associative memory.
+The continuation of the occurrence _occ_ with the new note _n_ , which can be written (_occ_, _n_) is added to _p_`.memory`, i.e., the associative memory related to the continuation of pattern _p_. This means that the continuation (_occ_, _n_) is stored in all the individual parameter’s table composing the associative memory.
 
-For any of those parameters, if there already exist one or several previous occurrences of _p_ followed each by a note that has the same parameter value, a candidate for pattern extension is found, and the validation tests below are carried out.
+For any of those parameters, if there already exist one or several previous occurrences _occ’_ of _p_ followed each by a note _n’_ that has the same parameter value, a candidate for pattern extension is found, and the redundancy tests below are carried out.
 
-## Validation tests
+## Pattern redundancy avoidance
 
+The pattern discovery attempt is aborted if _occ_ or _n_ is already stored in the associative memory for that particular parameter value.
 
+The description _d_ of the child is computed as the common description of all the continuations _n’_ that are retrieved in the associative memory as well as the current continuation _n_.
+
+If the resulting description _d_ is not valid any more, the pattern discovery attempt is aborted.
+
+If the resulting description _d_ is already the description of a child of _p_, the pattern discovery attempt is aborted.
+
+## Pattern closure test
+
+A final test check makes sure that the candidate pattern is a _closed_ pattern, i.e., that it has more occurrences than any more specific pattern. In the [online](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach#online-algorithm) approach followed in _PatMinr_, this simply means that a new pattern candidate is closed if there is no pattern occurrence more specific than the candidate pattern occurrence extension.
+
+If the candidate pattern is simply a single note (_occ_ is empty), the test consists simply in checking that the description _d_ is more specific than any occurrence _o_ concluding in the current note _n_.
+
+In the other case (extension of a pattern occurrence _occ_), we look at all the other occurrences _o_ concluding in _n_ and whose final description _d’_ is equal or more specific than _d_. We take the prefix _occ’_ of _o_ that terminates at the last note of _occ_. (If there is no such prefix, that occurrence _o_ is not considered any further.) If _occ’_ is equal or more specific than _occ_, that means that the occurrence _o_ is more specific than the candidate pattern extension, hence the candidate pattern is non-closed and therefore discarded.
+
+If no pattern occurrence _o_ more specific than the candidate pattern occurrence extension has been found, the candidate pattern extension is therefore closed, and the test is successful.
 
 ## Pattern creation
+
+Provided that the previous tests are successful, the new pattern is [created](https://github.com/olivierlar/miningsuite/wiki/pat.pattern:-Pattern#construction-method), stored in a variable _p’_.
+
+Each previous occurrences _occ’_ of _p_ that is followed by a note _n’_ verifying the description _d_ is extended into an occurrence _ext’_ of _p’_. The current occurrence _occ_ is also extended into an occurrence _ext_ of _p’_.
+
+In order to be able to further extend the new pattern occurrences, it is necessary to store the continuation of these occurrences in the associative memory of the new extended pattern. In the [online](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach#online-algorithm) approach followed in _PatMinr_, the continuation of the current occurrence _ext_ will be properly memorised when calling the whole memorisation process `pat.memorize` on the upcoming notes. However, for the previous occurrences _ext’_, this is too late to rely on that process. For that reason, for each of these older extended occurrences _ext’_, the whole process of Associative memory retrieval is now carried out again, memorising the subsequent notes _n’_ as continuation of _ext’_.
