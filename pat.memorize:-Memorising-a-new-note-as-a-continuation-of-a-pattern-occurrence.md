@@ -1,16 +1,19 @@
 # Syntax
 
-`pat.memorize(`_occ_`,`_n_`,`_root_`,`_memo_`,`_options_`)` integrates the currently analysed note _n_ as a continuation of the pattern occurrence _occ_ in the pattern tree _root_. _memo_ is the short term memory of the note previously played, or syntagmatic memory.
+`pat.memorize(`_occ_`,`_n_`,`_root_`,`_memo_`,`_options_`)` integrates the currently analysed [note](https://github.com/olivierlar/miningsuite/wiki/pat.note:-Note) _n_ as a continuation of the [occurrence](https://github.com/olivierlar/miningsuite/wiki/pat.occurrence:-Pattern-occurrence) _occ_ of a  [pattern](https://github.com/olivierlar/miningsuite/wiki/pat.pattern:-Pattern) stored in the pattern tree _root_.
+
+_memo_ is the short term memory of the note previously played, or syntagmatic memory.
 
 _options_ should contain the following fields:
+- fields related to the choice of parameters to consider in the analysis. This depends on the domain of application. For music, cf...
 
 # Content
 
 The general principles of the method are presented more concisely in the [general overview of _PatMinr_](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach).
 
 The module is decomposed into two steps:
-- Firstly checking whether the new note _n_ lead to an extension of the occurrence _occ_ into an occurrence of a pattern already known. This corresponds to the Pattern recognition submodule described below.
-- Secondly testing whether the continuation given by the new note _n_ is identical to the continuation of a previous occurrence, leading to a new pattern extension. This corresponds to the Pattern discovery submodule described below.
+- Firstly checking whether the new note _n_ lead to an extension of the occurrence _occ_ into an occurrence of a pattern already known. This corresponds to the [Pattern recognition](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-recognition) submodule described below.
+- Secondly testing whether the continuation given by the new note _n_ is identical to the continuation of a previous occurrence, leading to a new pattern extension. This corresponds to the [Pattern discovery](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-discovery) submodule described below.
 
 Let’s call _p_ the pattern related to the occurrence _occ_.
 
@@ -70,4 +73,4 @@ Provided that the previous tests are successful, the new pattern is [created](ht
 
 Each previous occurrences _occ’_ of _p_ that is followed by a note _n’_ verifying the description _d_ is extended into an occurrence _ext’_ of _p’_. The current occurrence _occ_ is also extended into an occurrence _ext_ of _p’_.
 
-In order to be able to further extend the new pattern occurrences, it is necessary to store the continuation of these occurrences in the associative memory of the new extended pattern. In the [online](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach#online-algorithm) approach followed in _PatMinr_, the continuation of the current occurrence _ext_ will be properly memorised when calling the whole memorisation process `pat.memorize` on the upcoming notes. However, for the previous occurrences _ext’_, this is too late to rely on that process. For that reason, for each of these older extended occurrences _ext’_, the whole process of Associative memory retrieval is now carried out again, memorising the subsequent notes _n’_ as continuation of _ext’_.
+In order to be able to further extend the new pattern occurrences, it is necessary to store the continuation of these occurrences in the associative memory of the new extended pattern. In the [online](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach#online-algorithm) approach followed in _PatMinr_, the continuation of the current occurrence _ext_ will be properly memorised when calling the whole memorisation process [`pat.memorize`](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence) on the upcoming notes. However, for the previous occurrences _ext’_, this is too late to rely on that process. For that reason, for each of these older extended occurrences _ext’_, the whole process of [Associative memory retrieval](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#associative-memory-retrieval) is now carried out again, memorising the subsequent notes _n’_ as continuation of _ext’_.
