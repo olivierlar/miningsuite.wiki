@@ -18,11 +18,11 @@ We also check whether the new note N creates the first prefix of a new pattern o
 
 This module is decomposed into 2 main steps:
 
-- _Pattern recognition:_ We check whether the description of the new note N is congruent with the description of any child C of P. If so, O is extended with the new note N as an occurrence of C.
+- [_Pattern recognition_](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-recognition): We check whether the description of the new note N is congruent with the description of any child C of P. If so, O is extended with the new note N as an occurrence of C.
 
 <img src="https://github.com/olivierlar/miningsuite/blob/wiki/recognition.png" width="500">
 
-- _Pattern discovery_: We check any commonality between the description of any previous continuation of P and the description of the new note N. In this case, and under certain conditions, a new child C of P is created and the corresponding occurrences of P are extended accordingly into occurrences of C.
+- [_Pattern discovery_](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-discovery): We check any commonality between the description of any previous continuation of P and the description of the new note N. In this case, and under certain conditions, a new child C of P is created and the corresponding occurrences of P are extended accordingly into occurrences of C.
 
 <img src="https://github.com/olivierlar/miningsuite/blob/wiki/discovery.png" width="600">
 
@@ -30,10 +30,10 @@ This module is decomposed into 2 main steps:
 
 Since an elementary pattern is an extension of the root pattern Ø, this module is actually a degenerated case of the previous one, where P = Ø, but without any occurrence O to extend.
 
-- _Pattern recognition_: We check whether the description of the new note N is congruent with the description of any child C of Ø. If so, the new note forms an occurrence of C.
+- [_Pattern recognition_](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-recognition): We check whether the description of the new note N is congruent with the description of any child C of Ø. If so, the new note forms an occurrence of C.
 
 <img src="https://github.com/olivierlar/miningsuite/blob/wiki/recognition_elementary.png" width="450">
 
-- _Pattern discovery_: We check any commonality between the description of any older note and the description of the new note. In this case, and under certain conditions, a new child C of Ø is created and the corresponding occurrences of C are created.
+- [_Pattern discovery_](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-discovery): We check any commonality between the description of any older note and the description of the new note. In this case, and under certain conditions, a new child C of Ø is created and the corresponding occurrences of C are created.
 
 <img src="https://github.com/olivierlar/miningsuite/blob/wiki/discovery-elementary.png" width="600">
