@@ -49,6 +49,8 @@ The continuation of the occurrence _occ_ with the new note _n_ , which can be wr
 
 For any of those parameters, if there already exist one or several previous occurrences _occ’_ of _p_ followed each by a note _n’_ that has the same parameter value, a candidate for pattern extension is found, and the tests below ([Pattern redundancy avoidance](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-redundancy-avoidance-1) and [Pattern closure test](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-closure-test)) are carried out.
 
+### Implementation
+
 This associative memory retrieval is implemented as a `learn` method of the `pat.memostruct` class of the associative memory. This method goes through the different associative tables (of class `pat.memoparam`) related to the individual parameters, of class `pat.memoparam`, and call a `learn` method specific to the class `pat.memoparam`. The loop through the different fields of the tables is done by the method `map` related to the class `pat.memory`, which is the superclass of both `pat.memostruct` and `pat.memoparam`.
 
 Once a candidate for pattern extension is found, the further tests presented below are integrated into the module `pat.discover`.
