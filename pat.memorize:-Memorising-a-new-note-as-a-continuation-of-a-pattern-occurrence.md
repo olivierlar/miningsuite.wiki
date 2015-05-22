@@ -19,6 +19,8 @@ Let’s call _p_ the pattern related to the occurrence _occ_.
 
 # Pattern recognition
 
+This code of this submodule is located in  `pat.recognize`.
+
 Each child _c_ of the pattern _p_ is considered one after the other. The description of the child is stored in a variable _d_.
 
 ##  Pattern generalisation
@@ -45,7 +47,9 @@ If the previous tests succeed, the occurrence _occ_ is extended as an occurrence
 
 The continuation of the occurrence _occ_ with the new note _n_ , which can be written (_occ_, _n_) is added to _p_`.memory`, i.e., the associative memory related to the continuation of pattern _p_. This means that the continuation (_occ_, _n_) is stored in all the individual parameter’s table composing the associative memory.
 
-For any of those parameters, if there already exist one or several previous occurrences _occ’_ of _p_ followed each by a note _n’_ that has the same parameter value, a candidate for pattern extension is found, and the redundancy tests below are carried out.
+For any of those parameters, if there already exist one or several previous occurrences _occ’_ of _p_ followed each by a note _n’_ that has the same parameter value, a candidate for pattern extension is found, and the tests below ([Pattern redundancy avoidance](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-redundancy-avoidance-1) and [Pattern closure test](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence#pattern-closure-test)) are carried out.
+
+This associative memory retrieval is implemented as a `learn` method of the `pat.memostruct` class of the associative memory. This method goes through the different associative tables related to the individual parameters, of class `pat.memoparam`, and call a `learn` method related to that class. Once a candidate for pattern extension is found, the further tests presented below are integrated into the module `pat.discover`.
 
 ## Pattern redundancy avoidance
 
