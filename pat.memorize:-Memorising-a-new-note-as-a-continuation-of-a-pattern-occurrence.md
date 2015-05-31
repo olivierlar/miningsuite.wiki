@@ -33,9 +33,9 @@ Similarly, if there already exists a child _c’_ of _p_ with that description, 
 
 A new child _c’_ is created with that description _d_. All the occurrences of _c_ are copied as occurrences of _c’_. The associative memory of _c_ is also copied in the associative memory of _c’_. For the rest of the operations below, the variable _c_ is now set to _c’_.
 
-## Pattern redundancy avoidance
+## Elementary pattern redundancy avoidance
 
-If there is already an extension of the occurrence _occ_ related to the same pattern _c_ and leading also to the new note _n_,  the analysis of this child _c_ is terminated.
+This test occurs only when _p_ is the root of the tree, i.e., _c_ is an elementary pattern. If there is already an occurrence of _c_ at note _n_, the pattern occurrence creation is aborted.
 
 ## Pattern occurrence creation
 
