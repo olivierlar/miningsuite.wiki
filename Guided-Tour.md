@@ -6,20 +6,14 @@ Choose a domain of interest below:
 
 ## General-purpose signal processing
 
-SignalTour
+[Start the tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-General-signal-processing)
 
 ## Audio analysis ##
 
-AudioTour (not open yet)
+Tour not available yet
 
 ## Music analysis ##
 
-Would you like to analyse audio recordings of music or "symbolic" representations such as MIDI or score?
-
-### Audio-based music analysis ###
-
-AudioMusic
-
-### Symbolic music analysis ###
-
-SymbolicMusic
+You can either:
+- [analyse audio recordings of music](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Audio-based-music-analysis) or 
+- [analyse "symbolic" representations such as MIDI or score](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Symbolic-music-analysis).
