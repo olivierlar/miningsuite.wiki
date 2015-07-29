@@ -1,6 +1,4 @@
-# Guided Tour: Symbolic music analysis #
-
-This is a part of the MiningSuite GuidedTour.
+This is a part of the [_MiningSuite_ GuidedTour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
 
 "Symbolic" music analysis here means the analysis of either MIDI files or text representations of scores.
 
@@ -85,4 +83,4 @@ mus.score('mozart.mid','Motif','Spell','Group')
 
 ## To be continued... ##
 
-You can go back to the MiningSuite GuidedTour.
+You can [go back to the _MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
