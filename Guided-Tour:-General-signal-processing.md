@@ -1,6 +1,4 @@
-# Guided Tour: General signal processing #
-
-This is a part of the MiningSuite GuidedTour.
+This is a part of the [_MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
 
 Some examples of what you can try for the moment:
 
@@ -72,4 +70,4 @@ sig.rms('ragtime.wav','Frame')
 
 ## To be continued... ##
 
-You can go back to the MiningSuite GuidedTour.
+You can [go back to the _MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
