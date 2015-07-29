@@ -8,6 +8,8 @@ This framework is a continuation of the [_MIRtoolbox_]() project, going further 
 - The _MiningSuite_ features an innovative and integrative set of symbolic-based musicological tools.
 - The code and architecture has been entirely rebuilt, in order to foster computational efficiency, code readability, organisation and generality. The project has migrated to an open-source collaborative environment open to all contributors.
 
+A more complete description of the _MiningSuite_ can be found on [this page](https://github.com/olivierlar/miningsuite/wiki/MiningSuite).
+
 ## Releases
 
 The following release is available for download:
@@ -18,7 +20,7 @@ The following release is available for download:
 ## _MiningSuite_ User's Manual
 
 The whole user's manual will be made progressively available online on this site through a wiki environment. First pages to read are the following:
-  * MiningSuite: further description of the _MiningSuite_
+  * [further description of the _MiningSuite_](https://github.com/olivierlar/miningsuite/wiki/MiningSuite)
   * HowTo: how to install and use the _MiningSuite_
   * GuidedTour: Guided Tour showing the capabilities of the _MiningSuite_
   * More wiki pages are accessible, from the sidebar at the right of this page.
