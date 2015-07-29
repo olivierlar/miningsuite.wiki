@@ -1,12 +1,10 @@
-# Guided Tour #
+Welcome to _MiningSuite_ Guided Tour!
 
-Welcome to MiningSuite Guided Tour!
-
-This tour is still under construction, but the aim is to offer a panorama of all the capabilities offered in the MiningSuite.
+This tour is still under construction, but the aim is to offer a panorama of all the capabilities offered in the _MiningSuite_.
 
 Choose a domain of interest below:
 
-## General-purpose signal processing ##
+## General-purpose signal processing
 
 SignalTour
 
