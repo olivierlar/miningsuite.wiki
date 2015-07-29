@@ -1,8 +1,4 @@
-# How to use the _MiningSuite_? #
-
-Download the latest public version of MiningSuite, available at the project home page:
-https://code.google.com/p/miningsuite/
-under the paragraph "Releases".
+Download the latest public version of MiningSuite, available in the [Release](https://github.com/olivierlar/miningsuite/wiki#releases) section of the wiki home page.
 
 The _MiningSuite_ requires _Matlab_ 7.6 (r2008a) or newer versions. However version 8.2 (r2013b) or newer is strongly recommended, because _MiningSuite_ easily crashes on previous versions.
 
@@ -12,4 +8,4 @@ To use the toolbox, simply add the folder `miningsuite` to your _Matlab_ path.
 
 The list of operators available in the _MiningSuite_, stored in file `Contents.m`, can also be displayed by typing **`help miningsuite`** in _Matlab_.
 
-The GuidedTour offers a panorama of the capabilities offered in the _MiningSuite_.
+The [Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour) offers a panorama of the capabilities offered in the _MiningSuite_.
