@@ -22,7 +22,7 @@ The following release is available for download:
 The whole user's manual will be made progressively available online on this site through a wiki environment. First pages to read are the following:
   * [further description of the _MiningSuite_](https://github.com/olivierlar/miningsuite/wiki/MiningSuite)
   * [how to install and use the _MiningSuite_](https://github.com/olivierlar/miningsuite/wiki/How-to-start-using-the-MiningSuite%3F)
-  * GuidedTour: Guided Tour showing the capabilities of the _MiningSuite_
+  * [GuidedTour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour): Guided Tour showing the capabilities of the _MiningSuite_
   * More wiki pages are accessible, from the sidebar at the right of this page.
 
 ## Project development history
