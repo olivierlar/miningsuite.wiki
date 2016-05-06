@@ -2,7 +2,7 @@
 
 _MiningSuite_ is a comprehensive Matlab framework for signal, audio and music analysis, articulating audio and symbolic approaches.
 
-This framework is a continuation of the [_MIRtoolbox_]() project, going further into the design of an innovative environment offering a large range of audio and music analysis tools that can be freely articulated via a highly adaptive syntactic layer on top of Matlab. The _MiningSuite_ is a substantial step forward for several reasons:
+This framework is a continuation of the [_MIRtoolbox_](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox) project, going further into the design of an innovative environment offering a large range of audio and music analysis tools that can be freely articulated via a highly adaptive syntactic layer on top of Matlab. The _MiningSuite_ is a substantial step forward for several reasons:
 - Audio and symbolic analyses are unified into a single framework.
 - Exhaustive pattern mining capabilities allow detailed motivic and metrical analyses.
 - The _MiningSuite_ features an innovative and integrative set of symbolic-based musicological tools.
