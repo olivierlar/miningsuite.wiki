@@ -29,9 +29,9 @@ b = sig.spectrum(a,'Frame','Power');
 Computes power spectrogram
 
 ```
-c = sig.rolloff(b,'FrameSize',.5,'s','FrameHop',.1,'s')
+c = sig.rolloff(b)
 ```
-Computes the spectral roll-off frame by frame with frame specification.
+Computes the spectral roll-off frame by frame.
 
 ```
 ac = sig.autocor('ragtime.wav')
