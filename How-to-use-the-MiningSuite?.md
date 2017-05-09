@@ -1,4 +1,4 @@
-# First Steps
+# First steps
 
 Download the latest public version of MiningSuite, available in the [Release](https://github.com/olivierlar/miningsuite/wiki#releases) section of the wiki home page.
 
@@ -13,7 +13,7 @@ The list of operators available in the _MiningSuite_, stored in file `Contents.m
 A short documentation for each operator is available using the same `help` command. For instance, type:
 **`help sig.input`**
 
-# Basic Syntax
+# Basic syntax
 
 The _MiningSuite_ is decomposed into a certain number of packages (_SigMinr_, _AudMinr_, etc.) and in order to call an operator of a given package, you need to specify its corresponding package by adding the proper prefix.
 
@@ -41,21 +41,65 @@ are not necessary in the case of the `'Center'` options as it is toggle off by d
 It should be noted also that keywords are not case-sensitive:
 **`sig.input('mysong.wav','center','YES')`**
 
-Other options accept numerical particular parameters. For instance, a signal can be resampled to any sampling rate, which is indicated by a value in Hertz (Hz.) indicated after the `’Sampling’` keyword. For instance, to resample at 11025 Hz., we just write:
+Other options accept numerical particular parameters. For instance, a signal can be resampled to any sampling rate, which is indicated by a value in Hertz (Hz.) indicated after the `'Sampling'` keyword. For instance, to resample at 11025 Hz., we just write:
 **`sig.input('mysong.wav','Sampling',11025)`**
 
 Finally the different options can be combined in one single command line:
 **`sig.input('mysong.wav','Center','Sampling',11025)`**
 
-# Batch Analysis
+## Batch analysis
 
-Folder of files can be analyzed in exactly the same way. For that, the file name, which was initially the first argument of the functions, can be replaced by the `’Folder’` keyword. A folder of files can be loaded like this:
-**`sig.input(‘Folder’)`**
+Folder of files can be analyzed in exactly the same way. For that, the file name, which was initially the first argument of the functions, can be replaced by the `'Folder'` keyword. A folder of files can be loaded like this:
+**`sig.input('Folder')`**
 
-Each file in the folder is considered. For the moment, only audio file reading capabilities offered by Matlab’s in-house `audio read` function are taken into account. Any file that cannot be processed is further ignored.
+Each file in the folder is considered. For the moment, only audio file reading capabilities offered by Matlab's in-house `audioread` function are taken into account. Any file that cannot be processed is further ignored.
 
-Subfolders can be analyzed recursively as well, using the `‘Folders’` keyword:
-**`sig.input(‘Folders’)`**
+Subfolders can be analyzed recursively as well, using the `'Folders'` keyword:
+**`miraudio('Folders')`**
+
+## Output
+
+After entering one command, such as
+**`sig.input('mysong.wav')`**
+the computation is carried out, and when it is completed, a text is written in the Command Window:
+> The audio is displayed in Figure 1.
+
+And a graphical representation of the result is displayed in the figure.
+
+The execution of the command and the display of the result can be avoided, if necessary, by adding a semi-colon at the end of the command:
+**`sig.input('mysong.wav');`**
+
+# Threading of data flow
+
+The result of one operation can be used for subsequent operations. For that purpose, it is better to store each result in a variable. 
+
+For instance, the loaded waveform can be stored in one variable `a`:
+**`a = sig.input('mysong.wav');`**
+
+The actual output is stored in an object, hidden by default to the users, which contains all the information related to the data, such as the numerical values of the waveform amplitudes, the temporal dates of the bins, the sampling rate, the name of the file, etc. In this way we avoid the traditional interface in Matlab, not quite user-friendly in this respect, were results are directly displayed in the Command Window by a huge list of numbers.
+
+Then the spectrum, for instance, related to the audio waveform can be computed by calling the function `sig.spectrum` using simply variable `a` as argument:
+**`s = sig.spectrum(a)`**
+
+In this way, all the information necessary for the computation of the spectrum can be retrieved from the hidden object, associated to the variable `a`, that contains the complex encapsulated data.
+
+Alternatively, the spectrum can be directly computed from a given audio file by indicating the file name as argument of the `sig.spectrum` function:
+**`s = sig.spectrum('mysong.wav')`**
+
+**This second syntax, more compact, is generally recommended, because it avoids the decomposition of the computation in several steps (`a`, then `s`, etc.), which might cause significant problems for long audio files or for folder of files.**
+
+It is possible to devise more subtle datacharts that take into account memory management problems in a more efficient way [link].
+
+If we now analyze a folder of file, using the `'Folder'` keyword, the results related to each file is displayed in a different figure. However, the actual output is stored in one single object, that contains the information related to all the different audio files.
+
+## Successive operations on one same data format
+
+When some data has been computed on a given format, let's say a signal is loaded using `sig.signal`:
+**`a = sig.input('mysong.wav');`**
+it is possible to apply options related to that format in one or several subsequent step(s). For instance, we can center the waveform in a second step:
+**`a = miraudio(a,'Center');`**
+which could more efficiently be written in one single line:
+**`a = miraudio('mysong.wav','Center');`**
 
 # Guided Tour
 
