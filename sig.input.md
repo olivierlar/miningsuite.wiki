@@ -1,0 +1,35 @@
+This operator basically loads waveform files, and displays and performs operations on the waveforms.
+
+# Accepted input formats
+
+* file name:
+Make sure that you include the file extension when specifying the file name.
+
+`sig.input` uses Matlab’s `audioread`, which accepts a large range of audio file format. They are listed in [this page](http://se.mathworks.com/help/matlab/ref/audioread.html#inputarg_filename).
+
+* `sig.signal` object: for further transformations.
+
+* `sig.design` object
+
+# Transformation
+
+* `sig.input(…,‘Mix’,’No’)` does not perform the default summing of channels into one single mono track, but instead stores each channel of the initial sound file separately.
+
+* `sig.input(…,‘Center’)` centers the waveform.
+
+* `sig.input(…,‘Sampling’,r)` resamples at sampling rate r (in Hz). It uses the resample function from Signal Processing Toolbox.
+
+* `sig.input(…,‘Frame’,…)` decomposes into frames. Cf. `sig.frame` for an explanation of the arguments. Default parameters: same as in `sig.frame`, i.e., 50 ms and half-overlapping.
+
+# Extraction
+
+* `sig.input(…,‘Extract’,t1,t2,u)` extracts the signal between the dates `t1` and `t2`, expressed in the unit `u`.
+Possible units `u` = `‘s’` (seconds, by default) or `u` = `‘sp’` (sample index, starting from 1).
+
+Alternative keyword: `‘Excerpt’`.
+
+* `sig.input(…,‘Trim’)` trims the pseudo-silence beginning and end off the audio file.
+
+`sig.input(…,‘TrimThreshold’, t)` specifies the trimming threshold `t`. Silent frames are frames with RMS energy below `t` times the medium RMS of the whole audio file. Default value: `t` = 0.06.
+
+`sig.input(…,‘TrimWhere’, w)` specifies where to trim. Possible keywords for `w`: `’BothEnds’` (default), `’JustStart’`, `’JustEnd’`.
