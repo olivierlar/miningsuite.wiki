@@ -97,9 +97,16 @@ If we now analyze a folder of file, using the `'Folder'` keyword, the results re
 When some data has been computed on a given format, let's say a signal is loaded using `sig.signal`:
 **`a = sig.input('mysong.wav');`**
 it is possible to apply options related to that format in one or several subsequent step(s). For instance, we can center the waveform in a second step:
-**`a = miraudio(a,'Center');`**
+**`a = sig.input(a,'Center');`**
 which could more efficiently be written in one single line:
-**`a = miraudio('mysong.wav','Center');`**
+**`a = sig.input('mysong.wav','Center');`**
+
+# Getting numerical data
+
+The numerical data encapsulated in the output objects can be recuperated if necessary. In particular, the main numerical data (such as the amplitudes of the waveform) are obtained using the `sig.getdata` command:
+**`v = sig.getdata(a);`**
+
+To retrieve other data from the result, cf. advanced use.
 
 # Guided Tour
 
