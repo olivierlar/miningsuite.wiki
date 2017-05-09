@@ -24,4 +24,4 @@ sig.filterbank accepts as input data type either:
 
 # Auditory model
 
-Auditory modelling of filterbank decomposition is available in [aud.filterbank](AudFilterbank.md).
+Auditory modelling of filterbank decomposition is available in [aud.filterbank](https://github.com/olivierlar/miningsuite/wiki/aud.filterbank).
