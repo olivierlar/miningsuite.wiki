@@ -24,7 +24,6 @@ The whole user's manual will be made progressively available online on this site
   * [how to install and use the _MiningSuite_](https://github.com/olivierlar/miningsuite/wiki/How-to-start-using-the-MiningSuite%3F)
   * [GuidedTour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour): Guided Tour showing the capabilities of the _MiningSuite_
   * More wiki pages are accessible, from the sidebar at the right of this page.
-  * [Additional wiki pages](https://code.google.com/p/miningsuite/w/list) are still accessible from the [previous website of the _MiningSuite_ project on Google Code](https://code.google.com/p/miningsuite), they will be transferred to the new GitHub site as soon as possible.
 
 ## Project development history
 
