@@ -1,4 +1,4 @@
-This operator basically loads waveform files, and displays and performs operations on the waveforms.
+This operator basically loads **waveform** files, and displays and performs operations on the waveforms.
 
 # Accepted input formats
 
