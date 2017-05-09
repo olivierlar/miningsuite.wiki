@@ -8,4 +8,7 @@ To use the toolbox, simply add the folder `miningsuite` to your _Matlab_ path.
 
 The list of operators available in the _MiningSuite_, stored in file `Contents.m`, can also be displayed by typing **`help miningsuite`** in _Matlab_.
 
+A short documentation for each operator is available using the same `help` command. For instance, type:
+**`help sig.input`**
+
 The [Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour) offers a panorama of the capabilities offered in the _MiningSuite_.
