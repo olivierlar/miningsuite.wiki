@@ -47,6 +47,16 @@ Other options accept numerical particular parameters. For instance, a signal can
 Finally the different options can be combined in one single command line:
 **`sig.input('mysong.wav','Center','Sampling',11025)`**
 
+# Batch Analysis
+
+Folder of files can be analyzed in exactly the same way. For that, the file name, which was initially the first argument of the functions, can be replaced by the `’Folder’` keyword. A folder of files can be loaded like this:
+**`sig.input(‘Folder’)`**
+
+Each file in the folder is considered. For the moment, only audio file reading capabilities offered by Matlab’s in-house `audio read` function are taken into account. Any file that cannot be processed is further ignored.
+
+Subfolders can be analyzed recursively as well, using the `‘Folders’` keyword:
+**`sig.input(‘Folders’)`**
+
 # Guided Tour
 
 The [Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour) offers a panorama of the capabilities offered in the _MiningSuite_.
