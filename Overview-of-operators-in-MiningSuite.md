@@ -7,7 +7,7 @@ Signal processing package
 * [`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope): envelope extraction
 
 # Aud.Minr
-Auditory modelling
+Auditory modelling package
 
 * [`aud.filterbank`](https://github.com/olivierlar/miningsuite/wiki/aud.filterbank): filterbank decomposition
 * [`aud.envelope`](https://github.com/olivierlar/miningsuite/wiki/aud.envelope): envelope extraction
