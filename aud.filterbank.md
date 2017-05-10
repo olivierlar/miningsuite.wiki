@@ -32,8 +32,8 @@ Two basic types of filterbanks are proposed:
 `sig.filterbank(…,`_p_`)` specifies predefined filterbanks, all implemented using elliptic filters, by default of order 4:
 * _p_ = `'Mel'`: Mel scale (cf. `aud.spectrum(…,'Mel')`).
 *  _p_ = `'Bark'`: Bark scale (cf. `aud.spectrum(…,'Bark')`).
-* _p_ = `'Scheirer'` proposed in (Scheirer, 1998) corresponds to `'Manual',[-Inf 200 400 800 1600 3200 Inf]`
-* _p_ = `'Klapuri'` proposed in (Klapuri, 1999) corresponds to `'Manual',44*[2.^ ([ 0:2, ( 9+(0:17) )/3 ]) ]`
+* _p_ = `'Scheirer'` proposed in (Scheirer, 1998) corresponds to `sig.filterbank(…,'CutOff',[-Inf 200 400 800 1600 3200 Inf])`
+* _p_ = `'Klapuri'` proposed in (Klapuri, 1999) corresponds to `sig.filterbank(…,'CutOff',44*[2.^ ([ 0:2, ( 9+(0:17) )/3 ]) ])`
 
 # Example
 
