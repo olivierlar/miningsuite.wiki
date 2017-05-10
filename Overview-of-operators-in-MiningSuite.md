@@ -12,3 +12,4 @@ Auditory modelling package
 
 * [`aud.filterbank`](https://github.com/olivierlar/miningsuite/wiki/aud.filterbank): filterbank decomposition
 * [`aud.envelope`](https://github.com/olivierlar/miningsuite/wiki/aud.envelope): envelope extraction
+* [`aud.spectrum`](https://github.com/olivierlar/miningsuite/wiki/aud.spectrum): spectrum decomposition
