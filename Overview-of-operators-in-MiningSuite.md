@@ -5,6 +5,7 @@ Signal processing package
 * [`sig.frame`](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option): frame decomposition
 * [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank): filterbank decomposition
 * [`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope): envelope extraction
+* [`sig.spectrum`](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum): spectrum decomposition
 
 # Aud.Minr
 Auditory modelling package
