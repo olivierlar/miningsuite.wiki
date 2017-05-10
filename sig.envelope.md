@@ -130,7 +130,7 @@ Different operations can be performed on the envelope curve:<br>
 <br>
 <h2>Auditory model</h2>
 
-Auditory modelling of envelope extraction is available in <a href='AudEnvelope.md'>aud.envelope</a>.<br>
+Auditory modelling of envelope extraction is available in <a href='https://github.com/olivierlar/miningsuite/wiki/sig.envelope'>aud.envelope</a>.<br>
 <br>
 <br>
 <h2>Accessible Output</h2>
