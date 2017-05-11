@@ -19,4 +19,5 @@ Auditory modelling package
 # Mus.Minr
 Music analysis package
 
-* [`mus.spectrum`](https://github.com/olivierlar/miningsuite/wiki/aud.spectrum): spectrum decomposition into cents
+* [`mus.spectrum`](https://github.com/olivierlar/miningsuite/wiki/mus.spectrum): spectrum decomposition
+* [`mus.autocor`](https://github.com/olivierlar/miningsuite/wiki/mus.autocor): autocorrelation function
