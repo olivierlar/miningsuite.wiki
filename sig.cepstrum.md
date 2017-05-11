@@ -1,4 +1,4 @@
-Inverse Fourier transform (IFT) of the logarithm of the estimated spectrum of a signal.
+Spectral analysis of a spectrum distribution. Based on an Inverse Fourier transform (IFT) of the logarithm of the estimated spectrum of a signal.
 
 * We compute the complex FFT (_Xk_ in the equation defining `'sig.spectrum'`)
 
