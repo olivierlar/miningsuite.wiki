@@ -7,6 +7,7 @@ Signal processing package
 * [`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope): envelope extraction
 * [`sig.spectrum`](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum): spectrum decomposition
 * [`sig.cepstrum`](https://github.com/olivierlar/miningsuite/wiki/sig.cepstrum): spectral analysis of spectrum
+* [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor): autocorrelation function
 
 # Aud.Minr
 Auditory modelling package
