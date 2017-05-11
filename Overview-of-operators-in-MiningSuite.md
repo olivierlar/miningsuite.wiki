@@ -6,6 +6,7 @@ Signal processing package
 * [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank): filterbank decomposition
 * [`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope): envelope extraction
 * [`sig.spectrum`](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum): spectrum decomposition
+* [`sig.cepstrum`](https://github.com/olivierlar/miningsuite/wiki/sig.cepstrum): spectral analysis of spectrum
 
 # Aud.Minr
 Auditory modelling package
