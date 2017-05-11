@@ -94,7 +94,7 @@ See the figure below for an example of enhanced autocorrelation when computing t
 
 # Music-theory based model
 
-Music-theory representation of autocorrelation function is available in <a href='MusAutocor.md'>mus.autocor</a>.
+Music-theory representation of autocorrelation function is available in <a href='https://github.com/olivierlar/miningsuite/wiki/mus.autocor'>mus.autocor</a>.
 
 # Accessible Output
 
