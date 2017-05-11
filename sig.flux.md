@@ -55,4 +55,4 @@ sig.flux(c)
 
 # Auditory model
 
-Auditory modelling of spectral flux is available in <a href='AudFlux.md'>aud.flux</a>.
+Auditory modelling of spectral flux is available in <a href='https://github.com/olivierlar/miningsuite/wiki/aud.flux'>aud.flux</a>.
