@@ -13,7 +13,7 @@ If _x_ is a frame-decomposed matrix, peaks are represented by white crosses:
 ![https://miningsuite.googlecode.com/svn/wiki/SigPeaks_ex2.png](https://miningsuite.googlecode.com/svn/wiki/SigPeaks_ex2.png)
 
 <br>
-# Parameters specification
+<h1>Parameters specification</h1>
 
 <ul><li><code>sig.peaks(…,'Total',</code><i>m</i><code>)</code>: only the <i>m</i> highest peaks are selected. If <i>m = Inf</i>, no limitation of number of peaks. Default value: <i>m = Inf</i><p>
 </li><li>Border effects can be specified:<br>
@@ -56,7 +56,7 @@ The <code>'Total'</code> parameter can then be used to indicate the number of pe
 <ul><li><code>sig.peaks(…,'CollapseTracks',</code><i>ct</i><code>)</code>, collapses tracks into one single track, and remove small track transitions, of length shorter than <i>ct</i> samples. Default value: <i>ct</i> = 7.</li></ul>
 
 <br>
-<h2>Accessible Output</h2>
+<h1>Accessible Output</h1>
 
 cf. §5.2 for an explanation of the use of the get method. Specific fields:<br>
 <br>
