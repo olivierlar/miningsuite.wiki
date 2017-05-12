@@ -10,6 +10,7 @@ Signal processing package
 * [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor): autocorrelation function
 * [`sig.flux`](https://github.com/olivierlar/miningsuite/wiki/sig.flux): contrast between successive frames
 * [`sig.sum`](https://github.com/olivierlar/miningsuite/wiki/sig.sum): channel summation
+* [`sig.peak`](https://github.com/olivierlar/miningsuite/wiki/sig.peak): peak picking
 
 # Aud.Minr
 Auditory modelling package
