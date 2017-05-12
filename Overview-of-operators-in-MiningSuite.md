@@ -9,6 +9,7 @@ Signal processing package
 * [`sig.cepstrum`](https://github.com/olivierlar/miningsuite/wiki/sig.cepstrum): spectral analysis of spectrum
 * [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor): autocorrelation function
 * [`sig.flux`](https://github.com/olivierlar/miningsuite/wiki/sig.flux): contrast between successive frames
+* [`sig.sum`](https://github.com/olivierlar/miningsuite/wiki/sig.sum): channel summation
 
 # Aud.Minr
 Auditory modelling package
