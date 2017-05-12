@@ -11,6 +11,7 @@ Signal processing package
 * [`sig.flux`](https://github.com/olivierlar/miningsuite/wiki/sig.flux): contrast between successive frames
 * [`sig.sum`](https://github.com/olivierlar/miningsuite/wiki/sig.sum): channel summation
 * [`sig.peak`](https://github.com/olivierlar/miningsuite/wiki/sig.peak): peak picking
+* [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment): waveform segmentation
 
 # Aud.Minr
 Auditory modelling package
