@@ -12,6 +12,7 @@ Signal processing package
 * [`sig.sum`](https://github.com/olivierlar/miningsuite/wiki/sig.sum): channel summation
 * [`sig.peak`](https://github.com/olivierlar/miningsuite/wiki/sig.peak): peak picking
 * [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment): waveform segmentation
+* [`sig.play`](https://github.com/olivierlar/miningsuite/wiki/sig.play): signal or data sonification
 
 # Aud.Minr
 Auditory modelling package
