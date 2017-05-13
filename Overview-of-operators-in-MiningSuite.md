@@ -13,6 +13,7 @@ Signal processing package
 * [`sig.peak`](https://github.com/olivierlar/miningsuite/wiki/sig.peak): peak picking
 * [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment): waveform segmentation
 * [`sig.play`](https://github.com/olivierlar/miningsuite/wiki/sig.play): signal or data sonification
+* [`sig.length`](https://github.com/olivierlar/miningsuite/wiki/sig.length): temporal length
 
 # Aud.Minr
 Auditory modelling package
