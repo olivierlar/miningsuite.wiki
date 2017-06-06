@@ -106,6 +106,8 @@ which could more efficiently be written in one single line:
 The numerical data encapsulated in the output objects can be recuperated if necessary. In particular, the main numerical data (such as the amplitudes of the waveform) are obtained using the `sig.getdata` command:
 **`v = sig.getdata(a);`**
 
+Alternatively, this can be written **`a.getdata`**
+
 To retrieve other data from the result, cf. advanced use.
 
 # Guided Tour
