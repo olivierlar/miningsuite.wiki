@@ -14,6 +14,7 @@ Signal processing package
 * [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment): waveform segmentation
 * [`sig.play`](https://github.com/olivierlar/miningsuite/wiki/sig.play): signal or data sonification
 * [`sig.length`](https://github.com/olivierlar/miningsuite/wiki/sig.length): temporal length
+* [`sig.rms`](https://github.com/olivierlar/miningsuite/wiki/sig.rms): root mean square
 
 # Aud.Minr
 Auditory modelling package
