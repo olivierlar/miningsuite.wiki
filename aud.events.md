@@ -1,7 +1,7 @@
 Estimation of a so-called **“onset” detection curve**, showing the successive bursts of energy corresponding to the successive events. A peak picking is automatically performed on the onset detection curve, in order to show the **estimated positions of the events** (corresponding to notes, or chords, etc.).
 
 ```
-sig.onsets('ragtime')
+aud.events('ragtime')
 ```
 
 ![https://miningsuite.googlecode.com/svn/wiki/SigOnsets_ex1.png](https://miningsuite.googlecode.com/svn/wiki/SigOnsets_ex1.png)
@@ -46,3 +46,35 @@ aud.events accepts as input data type either:
     * if the audio waveform is not decomposed into frames, the default detection curve will be based on the envelope;
 * file name or the ‘Folder’ keyword,
 * any other object: it is decomposed into frames (if not already decomposed) using the parameters specified by the ‘Frame’ option; the flux will be automatically computed by default.
+
+# Event detection
+
+* aud.events(..., 'Detect’, d) specifies options related to the peak picking from the detection curve:
+  * d = ‘Peaks’ (default choice): local maxima are chosen as event positions;
+  * d = ‘Valleys’: local minima are chosen as event positions;
+  * d = 0, or ‘no’, or ‘off’: no peak picking is performed.
+
+Options associated to the mirpeaks function can be specified as well. In particular:
+* aud.events(..., ‘Contrast’, c) with default value here c = .01, 
+* aud.events(..., ‘Threshold’, t) with default value here t = 0.
+* aud.events(..., ‘Single’) selects only the highest peak.
+
+# Segmentation
+
+The temporal localization of events can be used for segmentation of the initial waveform:
+
+```
+o = aud.events(‘ragtime.wav’); sig.segment(‘ragtime.wav’, o)
+```
+
+# Frame decomposition
+
+The detection curve can be further decomposed into frames if the ‘Frame’ option has been specified, with default frame length 3 seconds and hop factor of 10% (0.3 second).
+
+# Preselected Model
+
+Complete (or nearly complete) models are available:
+* aud.events(..., ‘Scheirer’) follows the model proposed in (Scheirer, 1998). Il corresponds to 
+```
+aud.events(..., ‘Filter’, ’FilterbankType’, ‘Scheirer’, ‘FilterType’, ‘HalfHann’, ‘Sampling’, 200, ‘HalfwaveDiff’, ‘Sum’, 0, ‘Detect’, 0)
+```
