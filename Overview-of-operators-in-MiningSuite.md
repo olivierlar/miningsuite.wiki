@@ -24,6 +24,8 @@ Auditory modelling package
 * [`aud.spectrum`](https://github.com/olivierlar/miningsuite/wiki/aud.spectrum): spectrum decomposition
 * [`aud.flux`](https://github.com/olivierlar/miningsuite/wiki/aud.flux): subband flux
 * [`aud.fluctuation`](https://github.com/olivierlar/miningsuite/wiki/aud.fluctuation): rhythmic periodicities along auditory channels
+* [`aud.events`](https://github.com/olivierlar/miningsuite/wiki/aud.events): event detection curve
+
 # Mus.Minr
 Music analysis package
 
