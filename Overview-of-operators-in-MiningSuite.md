@@ -25,9 +25,11 @@ Auditory modelling package
 * [`aud.flux`](https://github.com/olivierlar/miningsuite/wiki/aud.flux): subband flux
 * [`aud.fluctuation`](https://github.com/olivierlar/miningsuite/wiki/aud.fluctuation): rhythmic periodicities along auditory channels
 * [`aud.events`](https://github.com/olivierlar/miningsuite/wiki/aud.events): event detection curve
+* [`aud.tempo`](https://github.com/olivierlar/miningsuite/wiki/aud.tempo): temporal periodicity of events
 
 # Mus.Minr
 Music analysis package
 
 * [`mus.spectrum`](https://github.com/olivierlar/miningsuite/wiki/mus.spectrum): spectrum decomposition
 * [`mus.autocor`](https://github.com/olivierlar/miningsuite/wiki/mus.autocor): autocorrelation function
+* [`mus.tempo`](https://github.com/olivierlar/miningsuite/wiki/mus.tempo): tempo estimation
