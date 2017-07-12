@@ -1,5 +1,11 @@
 This operations is a specialisation of the general signal processing operator [sig.spectrum](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum) focused on music-theory.
 
+# Resonance curve
+
+`aud.spectrum(…,'Resonance',`_r_`)` multiplies the spectrum curve with a resonance curve that emphasizes pulsations that are more easily perceived. Two resonance curves are available:
+* _r_ = `'ToiviainenSnyder'` (Toiviainen & Snyder 2003), default choice, used for onset detection (cf. SigTempo),
+* _r_ = `'Fluctuation'` : fluctuation strength (Fastl 1982), default choice for frame-decomposed `'sig.spectrum'` objects redecomposed in 'Mel' bands (cf. SigFluctuation).<p></li></ul></li></ul>
+
 # Spectrum decomposition into cents
 
 <code>mus.spectrum(…,'Cents')</code> distribute frequencies along cents. Each octave is decomposed into 1200 bins equally distant in the logarithmic representation. The frequency axis is hence expressed in MIDI-cents unit: to each pitch of the equal temperament is associated the corresponding MIDI pitch standard value multiply by 100 (69*100=6900 for A4=440Hz, 70*100=7000 for B4, etc.).<br>
