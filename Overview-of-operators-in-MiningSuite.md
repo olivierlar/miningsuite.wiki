@@ -10,7 +10,7 @@ Signal processing package
 * [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor): autocorrelation function
 * [`sig.flux`](https://github.com/olivierlar/miningsuite/wiki/sig.flux): contrast between successive frames
 * [`sig.sum`](https://github.com/olivierlar/miningsuite/wiki/sig.sum): channel summation
-* [`sig.peak`](https://github.com/olivierlar/miningsuite/wiki/sig.peak): peak picking
+* [`sig.peaks`](https://github.com/olivierlar/miningsuite/wiki/sig.peaks): peak picking
 * [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment): waveform segmentation
 * [`sig.play`](https://github.com/olivierlar/miningsuite/wiki/sig.play): signal or data sonification
 * [`sig.length`](https://github.com/olivierlar/miningsuite/wiki/sig.length): temporal length
