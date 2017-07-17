@@ -26,6 +26,7 @@ Auditory modelling package
 * [`aud.fluctuation`](https://github.com/olivierlar/miningsuite/wiki/aud.fluctuation): rhythmic periodicities along auditory channels
 * [`aud.events`](https://github.com/olivierlar/miningsuite/wiki/aud.events): event detection curve
 * [`aud.tempo`](https://github.com/olivierlar/miningsuite/wiki/aud.tempo): temporal periodicity of events
+* [`aud.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/aud.pulseclarity): pulse clarity, beat strength
 
 # Mus.Minr
 Music analysis package
@@ -33,3 +34,4 @@ Music analysis package
 * [`mus.spectrum`](https://github.com/olivierlar/miningsuite/wiki/mus.spectrum): spectrum decomposition
 * [`mus.autocor`](https://github.com/olivierlar/miningsuite/wiki/mus.autocor): autocorrelation function
 * [`mus.tempo`](https://github.com/olivierlar/miningsuite/wiki/mus.tempo): tempo estimation
+* [`mus.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/mus.pulseclarity): pulse clarity, beat strength
