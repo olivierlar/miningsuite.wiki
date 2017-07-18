@@ -15,6 +15,7 @@ Signal processing package
 * [`sig.play`](https://github.com/olivierlar/miningsuite/wiki/sig.play): signal or data sonification
 * [`sig.length`](https://github.com/olivierlar/miningsuite/wiki/sig.length): temporal length
 * [`sig.rms`](https://github.com/olivierlar/miningsuite/wiki/sig.rms): root mean square
+* [`sig.zerocross`](https://github.com/olivierlar/miningsuite/wiki/sig.zerocross): waveform sign change rate
 
 # Aud.Minr
 Auditory modelling package
