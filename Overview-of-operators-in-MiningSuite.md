@@ -29,6 +29,7 @@ Auditory modelling package
 * [`aud.events`](https://github.com/olivierlar/miningsuite/wiki/aud.events): event detection curve
 * [`aud.tempo`](https://github.com/olivierlar/miningsuite/wiki/aud.tempo): temporal periodicity of events
 * [`aud.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/aud.pulseclarity): pulse clarity, beat strength
+* [`aud.brightness`](https://github.com/olivierlar/miningsuite/wiki/aud.brightness): high-frequency ratio
 
 # Mus.Minr
 Music analysis package
