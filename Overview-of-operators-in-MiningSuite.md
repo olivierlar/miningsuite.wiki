@@ -16,6 +16,7 @@ Signal processing package
 * [`sig.length`](https://github.com/olivierlar/miningsuite/wiki/sig.length): temporal length
 * [`sig.rms`](https://github.com/olivierlar/miningsuite/wiki/sig.rms): root mean square
 * [`sig.zerocross`](https://github.com/olivierlar/miningsuite/wiki/sig.zerocross): waveform sign change rate
+* [`sig.rolloff`](https://github.com/olivierlar/miningsuite/wiki/sig.rolloff): high-frequency ratio
 
 # Aud.Minr
 Auditory modelling package
