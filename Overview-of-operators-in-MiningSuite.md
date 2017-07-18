@@ -17,6 +17,11 @@ Signal processing package
 * [`sig.rms`](https://github.com/olivierlar/miningsuite/wiki/sig.rms): root mean square
 * [`sig.zerocross`](https://github.com/olivierlar/miningsuite/wiki/sig.zerocross): waveform sign change rate
 * [`sig.rolloff`](https://github.com/olivierlar/miningsuite/wiki/sig.rolloff): high-frequency ratio
+* [`sig.centroid`](https://github.com/olivierlar/miningsuite/wiki/sig.centroid): first statistical central moment
+* [`sig.spread`](https://github.com/olivierlar/miningsuite/wiki/sig.spread): second statistical central moment
+* [`sig.skewness`](https://github.com/olivierlar/miningsuite/wiki/sig.skewness): third statistical central moment
+* [`sig.kurtosis`](https://github.com/olivierlar/miningsuite/wiki/sig.kurtosis): fourth statistical central moment
+* [`sig.flatness`](https://github.com/olivierlar/miningsuite/wiki/sig.flatness): distribution smoothness/pickiness
 
 # Aud.Minr
 Auditory modelling package
