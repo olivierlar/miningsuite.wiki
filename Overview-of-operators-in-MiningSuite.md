@@ -36,6 +36,7 @@ Auditory modelling package
 * [`aud.tempo`](https://github.com/olivierlar/miningsuite/wiki/aud.tempo): temporal periodicity of events
 * [`aud.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/aud.pulseclarity): pulse clarity, beat strength
 * [`aud.brightness`](https://github.com/olivierlar/miningsuite/wiki/aud.brightness): high-frequency ratio
+* [`aud.mfcc`](https://github.com/olivierlar/miningsuite/wiki/aud.mfcc): Mel-Frequency Cepstral Coefficients
 
 # Mus.Minr
 Music analysis package
