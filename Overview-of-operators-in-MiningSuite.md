@@ -37,6 +37,7 @@ Auditory modelling package
 * [`aud.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/aud.pulseclarity): pulse clarity, beat strength
 * [`aud.brightness`](https://github.com/olivierlar/miningsuite/wiki/aud.brightness): high-frequency ratio
 * [`aud.mfcc`](https://github.com/olivierlar/miningsuite/wiki/aud.mfcc): Mel-Frequency Cepstral Coefficients
+* [`aud.roughness`](https://github.com/olivierlar/miningsuite/wiki/aud.roughness): sensory dissonance
 
 # Mus.Minr
 Music analysis package
