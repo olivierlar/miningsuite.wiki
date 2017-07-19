@@ -22,6 +22,7 @@ Signal processing package
 * [`sig.skewness`](https://github.com/olivierlar/miningsuite/wiki/sig.skewness): third statistical central moment
 * [`sig.kurtosis`](https://github.com/olivierlar/miningsuite/wiki/sig.kurtosis): fourth statistical central moment
 * [`sig.flatness`](https://github.com/olivierlar/miningsuite/wiki/sig.flatness): distribution smoothness/pickiness
+* [`sig.entropy`](https://github.com/olivierlar/miningsuite/wiki/sig.entropy): Shannon entropy of distribution
 
 # Aud.Minr
 Auditory modelling package
