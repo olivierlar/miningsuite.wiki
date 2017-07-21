@@ -47,3 +47,5 @@ Music analysis package
 * [`mus.autocor`](https://github.com/olivierlar/miningsuite/wiki/mus.autocor): autocorrelation function
 * [`mus.tempo`](https://github.com/olivierlar/miningsuite/wiki/mus.tempo): tempo estimation
 * [`mus.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/mus.pulseclarity): pulse clarity, beat strength
+* [`mus.pitch`](https://github.com/olivierlar/miningsuite/wiki/mus.pitch): notes pitch heights
+* [`mus.chromagram`](https://github.com/olivierlar/miningsuite/wiki/mus.chromagram):  energy distribution along pitches
