@@ -38,6 +38,7 @@ Auditory modelling package
 * [`aud.brightness`](https://github.com/olivierlar/miningsuite/wiki/aud.brightness): high-frequency ratio
 * [`aud.mfcc`](https://github.com/olivierlar/miningsuite/wiki/aud.mfcc): Mel-Frequency Cepstral Coefficients
 * [`aud.roughness`](https://github.com/olivierlar/miningsuite/wiki/aud.roughness): sensory dissonance
+* [`aud.pitch`](https://github.com/olivierlar/miningsuite/wiki/aud.pitch): stable fundamental frequencies
 
 # Mus.Minr
 Music analysis package
