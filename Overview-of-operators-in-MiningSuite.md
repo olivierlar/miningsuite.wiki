@@ -50,3 +50,4 @@ Music analysis package
 * [`mus.pitch`](https://github.com/olivierlar/miningsuite/wiki/mus.pitch): notes pitch heights
 * [`mus.chromagram`](https://github.com/olivierlar/miningsuite/wiki/mus.chromagram): energy distribution along pitches
 * [`mus.keystrength`](https://github.com/olivierlar/miningsuite/wiki/mus.keystrength): key candidate scores
+* [`mus.key`](https://github.com/olivierlar/miningsuite/wiki/mus.key): tonal center positions and clarity
