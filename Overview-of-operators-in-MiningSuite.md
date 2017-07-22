@@ -53,3 +53,4 @@ Music analysis package
 * [`mus.key`](https://github.com/olivierlar/miningsuite/wiki/mus.key): tonal center positions and clarity
 * [`mus.majorness`](https://github.com/olivierlar/miningsuite/wiki/mus.majorness): major/minor mode clarity
 * [`mus.keysom`](https://github.com/olivierlar/miningsuite/wiki/mus.keysom): key self-organizing map projection
+* [`mus.tonalcentroid`](https://github.com/olivierlar/miningsuite/wiki/mus.tonalcentroid): projection along circles of fifths and thirds
