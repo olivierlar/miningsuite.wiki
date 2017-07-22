@@ -23,6 +23,7 @@ Signal processing package
 * [`sig.kurtosis`](https://github.com/olivierlar/miningsuite/wiki/sig.kurtosis): fourth statistical central moment
 * [`sig.flatness`](https://github.com/olivierlar/miningsuite/wiki/sig.flatness): distribution smoothness/pickiness
 * [`sig.entropy`](https://github.com/olivierlar/miningsuite/wiki/sig.entropy): Shannon entropy of distribution
+* [`sig.simatrix`](https://github.com/olivierlar/miningsuite/wiki/sig.simatrix): self-similarity matrix
 
 # Aud.Minr
 Auditory modelling package
