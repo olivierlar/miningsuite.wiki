@@ -54,3 +54,4 @@ Music analysis package
 * [`mus.majorness`](https://github.com/olivierlar/miningsuite/wiki/mus.majorness): major/minor mode clarity
 * [`mus.keysom`](https://github.com/olivierlar/miningsuite/wiki/mus.keysom): key self-organizing map projection
 * [`mus.tonalcentroid`](https://github.com/olivierlar/miningsuite/wiki/mus.tonalcentroid): projection along circles of fifths and thirds
+* [`mus.hcdf`](https://github.com/olivierlar/miningsuite/wiki/mus.hcdf): Harmonic Change Detection Function
