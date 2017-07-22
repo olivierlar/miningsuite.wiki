@@ -1,6 +1,7 @@
 Estimates whether the musical excerpt is major or minor. The result is returned as a numerical value between -1 and +1: the closer it is to +1, the more major the given excerpt is predicted to be, the closer the value is to -1, the more minor the excerpt might be.
 
 mus.majorness accepts either:
+* mus.Keystrength objects, where peaks have been already extracted or not,
 * mus.Chromagram objects,
 * sig.Spectrum objects,
 * sig.signal objects (same as for mus.key) or
