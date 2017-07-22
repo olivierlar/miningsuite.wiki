@@ -52,3 +52,4 @@ Music analysis package
 * [`mus.keystrength`](https://github.com/olivierlar/miningsuite/wiki/mus.keystrength): key candidate scores
 * [`mus.key`](https://github.com/olivierlar/miningsuite/wiki/mus.key): tonal center positions and clarity
 * [`mus.majorness`](https://github.com/olivierlar/miningsuite/wiki/mus.majorness): major/minor mode clarity
+* [`mus.keysom`](https://github.com/olivierlar/miningsuite/wiki/mus.keysom): key self-organizing map projection
