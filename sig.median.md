@@ -1,0 +1,1 @@
+sig.mean(f) returns the median along frames of the feature f.
