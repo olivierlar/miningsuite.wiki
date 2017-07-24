@@ -1,0 +1,1 @@
+sig.mean(f) returns the mean along frames of the feature f.
