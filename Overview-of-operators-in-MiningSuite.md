@@ -25,6 +25,10 @@ Signal processing package
 * [`sig.entropy`](https://github.com/olivierlar/miningsuite/wiki/sig.entropy): Shannon entropy of distribution
 * [`sig.simatrix`](https://github.com/olivierlar/miningsuite/wiki/sig.simatrix): self-similarity matrix
 * [`sig.novelty`](https://github.com/olivierlar/miningsuite/wiki/sig.novelty): transition between states
+* [`sig.mean`](https://github.com/olivierlar/miningsuite/wiki/sig.mean): average along frames
+* [`sig.std`](https://github.com/olivierlar/miningsuite/wiki/sig.std): standard deviation along frames
+* [`sig.median`](https://github.com/olivierlar/miningsuite/wiki/sig.median): median along frames
+* [`sig.hist`](https://github.com/olivierlar/miningsuite/wiki/sig.median): histogram
 
 # Aud.Minr
 Auditory modelling package
