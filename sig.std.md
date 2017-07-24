@@ -1,0 +1,1 @@
+sig.mean(f) returns the standard deviation along frames of the feature f.
