@@ -4,9 +4,9 @@ This tour is still under construction, but the aim is to offer a panorama of all
 
 Choose a domain of interest below:
 
-## General-purpose signal processing
+## Signal processing
 
-[Start the tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-General-signal-processing)
+[Start the tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Signal-processing)
 
 ## Audio analysis ##
 
