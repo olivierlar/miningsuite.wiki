@@ -1,26 +1,31 @@
-This is a part of the [_MiningSuite_ GuidedTour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
+This is a part of the [_MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
 
-## Non music-specific analyses ##
+First of all, familiarise yourself with the general capabilities of the MiningSuite for signal processing by checking the [Guided Tour on Signal Processing](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Signal-processing).
 
-First of all, [have a look at the audio-based methods](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-General-signal-processing) that were not conceived for music in the first place, but that can be of high interest anyway.
+# Specialization of audio processing operators to music
 
-## Tempo estimation ##
+Five audio processing operators available in AudMinr are specialised in MusMinr for music:
 
+* whereas [`sig.spectrum`](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum) provides the general mechanisms for spectrum decomposition and [`aud.spectrum`](https://github.com/olivierlar/miningsuite/wiki/aud.spectrum) includes auditory models, [`mus.spectrum`](https://github.com/olivierlar/miningsuite/wiki/mus.spectrum) adds two music-related operations:
+  * subdivision of the frequency axis into cents: `mus.spectrum('ragtime.wav','Cents')`,
+  * when FFT spectrum is computed on envelope curves for tempo extraction, an emphasis on a range of periodicities best adapted for music can be put:
 ```
-t = mus.tempo('ragtime.wav')
-t.getdata
-```
-Estimates tempo.
-
-```
-t = mus.tempo('ragtime.wav','FrameSize',2)
+e = aud.envelope('ragtime.wav');
+mus.spectrum(e,'Resonance','Max',30)
 ```
 
+* similarly, whereas [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor) provides the general mechanisms for autocorrelation function, [`mus.autocor`](https://github.com/olivierlar/miningsuite/wiki/mus.autocor) adds the same music-related operation:
+  * when FFT spectrum is computed on envelope curves for tempo extraction, an emphasis on a range of periodicities best adapted for music can be put:
 ```
-mus.tempo('laksin.mid')
+mus.autocor(e,'Resonance','Freq')
 ```
-Estimates tempo from a MIDI file, using the same audio-based method as for the audio file.
 
-## To be continued... ##
+* similarly, whereas [`aud.tempo`](https://github.com/olivierlar/miningsuite/wiki/aud.tempo) and [`aud.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/aud.pulseclarity) estimate tempo and pulse clarity for general audio applications, [`mus.tempo`](https://github.com/olivierlar/miningsuite/wiki/mus.tempo) and [`mus.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/mus.pulseclarity) specialize in music by adding the same 'Resonance' emphasis.
 
-You can [go back to the _MiningSuite_ GuidedTour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
+* whereas [`and.pitch`](https://github.com/olivierlar/miningsuite/wiki/and.pitch) extracts pitch for general audio applications, [`mus.pitch`](https://github.com/olivierlar/miningsuite/wiki/mus.pitch) specialize in music by representing the results in Cents.
+
+# Specific musical descriptions
+
+Other operators specific to audio descriptions are included in MusMinr. Check the full list [here](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite).
+
+You can [go back to the _MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
