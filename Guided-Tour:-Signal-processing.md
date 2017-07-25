@@ -1,6 +1,6 @@
 This is a part of the [_MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
 
-Here are **examples** of operations that can be performed using the SigMinr module in the MiningSuite.
+Here are **examples** of operations that can be performed using the SigMinr module in the MiningSuite. In this tutorial, we are using an audio file as example, but these experiments can be carried out on any kind of signal.
 
 ```
 a = sig.input('ragtime.wav','Extract',0,3,'s')
@@ -116,7 +116,8 @@ sig.segment('ragtime.wav',p)
 ```
 detects peaks from the novelty curve and **segments** the waveform at the temporal positions of those peaks.
 
-
 Each operator accepts a set of options. There is a large list of operators available in SigMinr. Check the list of operators [here](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite) and learn more about each operator by clicking on the links.
+
+SigMinr is dedicated solely to general-purpose signal processing. The AudMinr package includes specializations of some of the operators (such as envelope, spectrum, etc.) to audio and auditory modeling. Check the [Guided Tour related to audio and auditory modeling](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Audio-and-auditory-modelling).
 
 You can [go back to the _MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
