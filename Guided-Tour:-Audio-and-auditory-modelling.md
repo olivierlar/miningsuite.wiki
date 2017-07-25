@@ -1,3 +1,5 @@
+This is a part of the [_MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
+
 First of all, familiarise yourself with the general capabilities of the MiningSuite for signal processing by checking the [Guided Tour on Signal Processing](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Signal-processing).
 
 # Specialization of general-purpose signal processing operators to auditory modeling
@@ -32,3 +34,5 @@ Other operators specific to audio descriptions are included in AudMinr. Check th
 # Music specialization
 
 Some of the operators in AudMinr are further specialized for music analysis in MusMinr. To get an overview, please check the [Guided Tour on Audio based music analysis](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Audio-based-music-analysis).
+
+You can [go back to the _MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
