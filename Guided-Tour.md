@@ -10,7 +10,7 @@ Choose a domain of interest below:
 
 ## Audio analysis ##
 
-Tour not available yet
+[Start the tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Audio-and-auditory-modelling)
 
 ## Music analysis ##
 
