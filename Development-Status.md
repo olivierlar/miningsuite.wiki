@@ -4,7 +4,7 @@ The MiningSuite is a continuation of the [MIRtoolbox](https://www.jyu.fi/hytk/fi
 
 The MiningSuite features among other a complete redesign and rewriting of the architecture that was first attempted in MIRtoolbox, enabling the code to be both much faster and clearer to understand. 
 
-The MiningSuite has been initially conceived in the context of Olivier Lartillot's Academy of Finland research fellowship during the years 2009—2014.
+* The MiningSuite has been initially conceived in the context of Olivier Lartillot's Academy of Finland research fellowship during the years 2009—2014.
 
 * The first version 0.6 committed in the public repository on 28.1.2014 was a very limited sneak peek showing some of the capabilities of the framework. 
 
@@ -19,5 +19,19 @@ The MiningSuite has been initially conceived in the context of Olivier Lartillot
 * Version 0.9 (30.7.2017?) is the second alpha release. It contains bug fixes and general improvements, and the addition of sig.length, aud.events, aud.tempo, aud.pulseclarity, mus.pulseclarity, sig.spread, sig.skewness, sig.kurtosis, sig.flatness, sig.entropy, mus.key, mus.majorness, mus.keysom, mus.tonalcentroid, mus.hcdf, sig.simatrix, sig.novelty, sig.mean, sig.std and sig.median.
 
 # Near-term goals and needs
+
+* Version 0.10 (if possible during Fall 2017):
+  * It would correspond to the first beta version of the audio part of MiningSuite (i.e., what could be considered as MIRtoolbox 2.0). All the operators available in MIRtoolbox 1.x that are deemed eligible to be implemented in the MiningSuite should be completely implemented.
+  * All the operators available in MIDItoolbox that are deemed eligible to be implemented in the MiningSuite should be completely implemented.
+  * All other parts of the MiningSuite (symbolic analysis of music besides MIDItoolbox, PatMinr, etc.) should form a consistent ensemble.
+
+* Version 1.0 (if possible by the end of 2017):
+  * It would correspond to the first public version of the audio part of MiningSuite (hence MIRtoolbox 2.0). A complete test bench ensures that the results given by the operators are correct, at least congruent with the results in MIRtoolbox. **Your help would be highly appreciated: the systematic tests duties could be distributed to a network of contributors.**
+  * Same check for MIDItoolbox integration.
+  * The documentation of all the operators available in the MiningSuite should be extensive and complete. **Your help would be highly appreciated: the online documentation on GitHub is a wiki.**
+  * The documentation concerning the possibility by users to create their own operators should be extensive and complete as well. The code of the operators available in the MiningSuite should be clearly readable, so that the operators implementation should be entirely transparent to the interested users and contributors (hence not a black box). 
+  * The documentation related to the architecture and code of the internal mechanisms of the MiningSuite should be extensive and complete, so that any contributor could understand how the MiningSuite is constructed and could work on its further development.
+
+**We will make sure that the valuable contributions (systematic tests, documentation, development) from all of you is properly identified and acknowledged.**
 
 # Long-term goals
