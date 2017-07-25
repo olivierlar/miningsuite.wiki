@@ -25,7 +25,6 @@ The whole user's manual will be made progressively available online on this site
   * [GuidedTour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour): Guided Tour showing the capabilities of the _MiningSuite_
   * More wiki pages are accessible, from the sidebar at the right of this page.
 
-## Project development history
+## Project development status
 
-The first version 0.6 committed in the repository in January 2014 was a very limited sneak peek showing some of the capabilities of the framework.
-Alpha version 0.8 released at the end of October 2014.
+Documented in [this page](https://github.com/olivierlar/miningsuite/wiki/Development-Status).
