@@ -9,3 +9,5 @@ Audio and symbolic representations and processes are tightly interconnected: The
 The integration of expertise developed in separate areas of study into common modules encourages further reuse of these individual methods and their intermingling into a common framework.
 
 The [Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour) offers a panorama of the capabilities offered in the MiningSuite.
+
+See also the [Development Status](https://github.com/olivierlar/miningsuite/wiki/Development-Status).
