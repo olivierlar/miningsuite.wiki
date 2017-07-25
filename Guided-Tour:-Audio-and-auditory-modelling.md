@@ -26,3 +26,9 @@ aud.flux('ragtime.wav','SubBand')
 ```
 
 # Specific auditory descriptions
+
+Other operators specific to audio descriptions are included in AudMinr. Check the full list [here](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite).
+
+# Music specialization
+
+Some of the operators in AudMinr are further specialized for music analysis in MusMinr. To get an overview, please check the [Guided Tour on Audio based music analysis](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Audio-based-music-analysis).
