@@ -36,3 +36,7 @@ Official announcements also on Twitter: [@MiningSuite](https://twitter.com/Minin
 * [Announcements](https://groups.google.com/d/forum/miningsuite-announce) related to the project. Low-traffic
 * [Discussion list for the users](https://groups.google.com/d/forum/miningsuite-discuss) of the MiningSuite
 * [Discussion list for the developers](https://groups.google.com/d/forum/miningsuite-dev) of the MiningSuite
+
+# Contributing to the project
+
+Please check the [Developer Guidelines](https://github.com/olivierlar/miningsuite/wiki/Developer-Guidelines).
