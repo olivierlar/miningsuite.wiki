@@ -16,7 +16,7 @@ The MiningSuite features among other a complete redesign and rewriting of the ar
 
 * There has been unfortunately a 2-year hiatus in the development of the MiningSuite, between January 2015 and February 2017. The sole developer at that time, Olivier Lartillot, had to work on other projects. These included some further experimental developments of PatMinr and on the symbolic side of MusMinr, but this research has not yet been integrated in the open source repository of the MiningSuite.
 
-* Version 0.9 (30.7.2017?) is the second alpha release. It contains bug fixes and general improvements, and the addition of sig.length, aud.events, aud.tempo, aud.pulseclarity, mus.pulseclarity, sig.spread, sig.skewness, sig.kurtosis, sig.flatness, sig.entropy, mus.key, mus.majorness, mus.keysom, mus.tonalcentroid, mus.hcdf, sig.simatrix, sig.novelty, sig.mean, sig.std and sig.median.
+* Version 0.9 (30.7.2017?) is the second alpha release. It contains bug fixes and general improvements, and the addition of sig.length, aud.events, aud.tempo, aud.pulseclarity, mus.pulseclarity, sig.spread, sig.skewness, sig.kurtosis, sig.flatness, sig.entropy, mus.key, mus.majorness, mus.keysom, mus.tonalcentroid, mus.hcdf, sig.simatrix, sig.novelty, sig.mean, sig.std and sig.median. The correctness of the outputted results has not been checked yet, and it may remain very buggy for the moment.
 
 # Near-term goals and needs
 
