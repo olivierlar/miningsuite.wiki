@@ -28,10 +28,12 @@ The MiningSuite features among other a complete redesign and rewriting of the ar
 * Version 1.0 (if possible by the end of 2017):
   * It would correspond to the first public version of the audio part of MiningSuite (hence MIRtoolbox 2.0). A complete test bench ensures that the results given by the operators are correct, at least congruent with the results in MIRtoolbox. **Your help would be highly appreciated: the systematic tests duties could be distributed to a network of contributors.**
   * Same check for MIDItoolbox integration.
-  * The documentation of all the operators available in the MiningSuite should be extensive and complete. **Your help would be highly appreciated: the online documentation on GitHub is a wiki.**
+  * The documentation of all the operators available in the MiningSuite should be extensive and complete. **Your help would be highly appreciated: the online documentation on GitHub is a wiki.** The whole documentation should be available also as a single HTML page, as well as a document included in the distribution. Besides the documentation of each operator should also be added at the top of the Matlab code, so that it could be accessed directly in the Matlab environment. **Does anyone know how to automate the generation of these redundant documents?**
   * The documentation concerning the possibility by users to create their own operators should be extensive and complete as well. The code of the operators available in the MiningSuite should be clearly readable, so that the operators implementation should be entirely transparent to the interested users and contributors (hence not a black box). 
-  * The documentation related to the architecture and code of the internal mechanisms of the MiningSuite should be extensive and complete, so that any contributor could understand how the MiningSuite is constructed and could work on its further development.
+  * The documentation related to the architecture and code of the internal mechanisms of the MiningSuite should be as extensive as possible as well, so that any developer contributing to the project could understand how the MiningSuite is constructed and could work on its further development.
 
-**We will make sure that the valuable contributions (systematic tests, documentation, development) from all of you is properly identified and acknowledged.**
+**We will make sure that contributions (systematic tests, documentation, development) are properly identified and acknowledged.**
 
 # Long-term goals
+
+Integration of a comprehensive set of tools for symbolic music analysis (in MusMinr) and pattern mining (in PatMinr). Further integration of the audio and symbolic parts within a single paradigm. More to write here...
