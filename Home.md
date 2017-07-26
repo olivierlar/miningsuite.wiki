@@ -1,4 +1,4 @@
-## What is the _MiningSuite_?
+# What is the _MiningSuite_?
 
 _MiningSuite_ is a comprehensive Matlab framework for signal, audio and music analysis, articulating audio and symbolic approaches.
 
@@ -10,14 +10,14 @@ This framework is a continuation of the [_MIRtoolbox_](https://www.jyu.fi/hum/la
 
 A more complete description of the _MiningSuite_ can be found on [this page](https://github.com/olivierlar/miningsuite/wiki/MiningSuite).
 
-## Releases
+# Releases
 
 The following release is available for download:
 
 - MiningSuite 0.8.1 (new alpha version): http://goo.gl/I1ADmJ
 - MiningSuite 0.8 (alpha version for ISMIR 2014 tutorial): http://goo.gl/tTM1Ae
 
-## _MiningSuite_ User's Manual
+# _MiningSuite_ User's Manual
 
 The whole user's manual will be made progressively available online on this site through a wiki environment. First pages to read are the following:
   * [further description of the _MiningSuite_](https://github.com/olivierlar/miningsuite/wiki/MiningSuite)
@@ -25,6 +25,14 @@ The whole user's manual will be made progressively available online on this site
   * [GuidedTour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour): Guided Tour showing the capabilities of the _MiningSuite_
   * More wiki pages are accessible, from the sidebar at the right of this page.
 
-## Project development status
+# Project development status
 
 Documented in [this page](https://github.com/olivierlar/miningsuite/wiki/Development-Status).
+
+Official announcements also on Twitter: [@MiningSuite](https://twitter.com/MiningSuite)
+
+# Mailing lists
+
+* [Announcements](https://groups.google.com/d/forum/miningsuite-announce) related to the project. Low-traffic
+* [Discussion list for the users](https://groups.google.com/d/forum/miningsuite-discuss) of the MiningSuite
+* [Discussion list for the developers](https://groups.google.com/d/forum/miningsuite-dev) of the MiningSuite
