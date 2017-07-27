@@ -5,7 +5,7 @@ Learn more about the MiningSuite in the [Developer Documentation](https://github
 Please register to the [Discussion list for the developers](https://groups.google.com/d/forum/miningsuite-dev) of MiningSuite.
 
 You might also want to subscribe to the [Commit notification list](https://groups.google.com/d/forum/miningsuite-commits): Every commit to the repository — or every push containing a group of commits generates a post to this mailing list. Developers are encouraged to subscribe to the commits list, as it is the most effective way to keep up with what's happening in the project at the code level.
-**In fact, it would be good to also send a notification mail when the wiki is updated, or when a new issue or pull request is created. How can we do that on GitHub?** test
+**In fact, it would be preferable to directly see the diff of the commit in the mail itself, besides it would be preferable to also get a notification mail when the wiki is updated. How can we do that on GitHub?**
 
 The development has so far been the work of a single person, Olivier Lartillot. If you are willing to contribute to the project, you are highly welcome. Possible contributions include systematic tests of the results of the algorithms, help in the documentation, help in the improvement of the development of the operators, conceiving new operators, help in the improvement of the internal architecture of the MiningSuite, etc.
 
