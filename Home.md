@@ -10,12 +10,15 @@ This framework is a continuation of the [_MIRtoolbox_](https://www.jyu.fi/hum/la
 
 A more complete description of the _MiningSuite_ can be found on [this page](https://github.com/olivierlar/miningsuite/wiki/MiningSuite).
 
-# Releases
+# News
+
+[Second alpha version (0.9) released, website significantly extended](https://github.com/olivierlar/miningsuite/wiki/Announcement-%231:-Second-alpha-version-(0.9)-released,-website-significantly-extended)
+
+# Release
 
 The following release is available for download:
 
-- MiningSuite 0.8.1 (new alpha version): http://goo.gl/I1ADmJ
-- MiningSuite 0.8 (alpha version for ISMIR 2014 tutorial): http://goo.gl/tTM1Ae
+- [MiningSuite 0.9 (second alpha version)](https://github.com/olivierlar/miningsuite/releases/tag/v0.9)
 
 # _MiningSuite_ User's Manual
 
