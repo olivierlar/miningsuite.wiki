@@ -2,9 +2,9 @@ This operations is a specialisation of the general signal processing operator [s
 
 # Resonance curve
 
-`aud.spectrum(…,'Resonance',`_r_`)` multiplies the spectrum curve with a resonance curve that emphasizes pulsations that are more easily perceived. Two resonance curves are available:
-* _r_ = `'ToiviainenSnyder'` (Toiviainen & Snyder 2003), default choice, used for onset detection (cf. SigTempo),
-* _r_ = `'Fluctuation'` : fluctuation strength (Fastl 1982), default choice for frame-decomposed `'sig.spectrum'` objects redecomposed in 'Mel' bands (cf. SigFluctuation).<p></li></ul></li></ul>
+`mus.spectrum(…,'Resonance',`_r_`)` multiplies the spectrum curve with a resonance curve that emphasizes pulsations that are more easily perceived. Two resonance curves are available:
+* _r_ = `'ToiviainenSnyder'` (Toiviainen & Snyder 2003), default choice if 'Resonance' keyword used. Designed for onset detection (cf. mus.tempo),
+* _r_ = `'Fluctuation'` : fluctuation strength (Fastl 1982) (cf. aud.spectrum).<p></li></ul></li></ul>
 
 # Spectrum decomposition into cents
 
@@ -17,7 +17,8 @@ It has to be noticed that this decomposition requires a frequency resolution tha
 If a minimal frequency range for the spectrum representation has been set (using the <code>'Min'</code> parameter), the frequency resolution of the spectrum is automatically set in order to meet that particular requirement.<p></li></ul>
 
 ![https://miningsuite.googlecode.com/svn/wiki/SigSpectrum_ex5.png](https://miningsuite.googlecode.com/svn/wiki/SigSpectrum_ex5.png)
-`_sig.spectrum('ragtime','Cents','Min',100)_`
+
+`sig.spectrum('ragtime','Cents','Min',100)`
 
 By increasing the frequency resolution of the spectrum (for instance by using the `'Res'` or `'MinRes'` parameters), the frequency range will be increased accordingly.
 
