@@ -18,7 +18,7 @@ A more complete description of the _MiningSuite_ can be found on [this page](htt
 
 The following release is available for download:
 
-- [MiningSuite 0.9 (second alpha version)](https://github.com/olivierlar/miningsuite/releases/tag/v0.9)
+- [MiningSuite 0.9 (second alpha version)](https://github.com/olivierlar/miningsuite/releases/tag/v0.9.1)
 
 # _MiningSuite_ User's Manual
 
