@@ -1,6 +1,8 @@
-Please register to the [Discussion list for the developers](https://groups.google.com/d/forum/miningsuite-dev) of MiningSuite.
-
 Please report bugs by filling in an issue in the [Issues](https://github.com/olivierlar/miningsuite/issues) section.
+
+Learn more about the MiningSuite in the [Developer Documentation](https://github.com/olivierlar/miningsuite/wiki/Developer-Documentation).
+
+Please register to the [Discussion list for the developers](https://groups.google.com/d/forum/miningsuite-dev) of MiningSuite.
 
 The development has so far been the work of a single person, Olivier Lartillot. If you are willing to contribute to the project, you are highly welcome. Possible contributions include systematic tests of the results of the algorithms, help in the documentation, help in the improvement of the development of the operators, conceiving new operators, help in the improvement of the internal architecture of the MiningSuite, etc.
 
