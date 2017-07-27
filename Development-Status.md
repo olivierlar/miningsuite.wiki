@@ -32,7 +32,13 @@ The MiningSuite features among other a complete redesign and rewriting of the ar
   * The documentation concerning the possibility by users to create their own operators should be extensive and complete as well. The code of the operators available in the MiningSuite should be clearly readable, so that the operators implementation should be entirely transparent to the interested users and contributors (hence not a black box). 
   * The documentation related to the architecture and code of the internal mechanisms of the MiningSuite should be as extensive as possible as well, so that any developer contributing to the project could understand how the MiningSuite is constructed and could work on its further development.
 
+Other desirable features to add:
+* Figures showing graphical output of all different operators.
+* less-than-4-minute videos demoing particular capabilities.
+
 **We will make sure that contributions (systematic tests, documentation, development) are properly identified and acknowledged.**
+
+Before starting working on a particular aspect, please join the [Developers discussion group](https://groups.google.com/d/forum/miningsuite-dev) and make sure that there is no overlap with other contributors' tasks.
 
 # Long-term goals
 
