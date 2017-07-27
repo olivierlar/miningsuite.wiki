@@ -32,9 +32,9 @@ Official announcements also on Twitter: [@MiningSuite](https://twitter.com/Minin
 
 # Mailing lists
 
-* [Announcements](https://groups.google.com/d/forum/miningsuite-announce) related to the project. Low-traffic
-* [Discussion list for the users](https://groups.google.com/d/forum/miningsuite-discuss) of the MiningSuite
-* [Discussion list for the developers](https://groups.google.com/d/forum/miningsuite-dev) of the MiningSuite
+* [Announcements](https://groups.google.com/d/forum/miningsuite-announce) related to the project. Low-traffic. Announcements of new releases and occasional other news items of interest, addressed to the entire MiningSuite community
+* [Discussion list for the users](https://groups.google.com/d/forum/miningsuite-discuss) of the MiningSuite. Discussion about using the MiningSuite, suggestions of possible improvements, etc.
+* [Discussion list for the developers](https://groups.google.com/d/forum/miningsuite-dev) of the MiningSuite. Discussion about developing the MiningSuite. Maintainers and contributors are subscribed to this list
 
 # Contributing to the project
 
