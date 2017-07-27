@@ -32,6 +32,11 @@ The Mel-scale transformation requires a sufficient frequency resolution of the s
 
 <blockquote><img src='https://miningsuite.googlecode.com/svn/wiki/SigSpectrum_ex7.png' /></blockquote>
 
-<h2>Accessible Output</h2>
+# Resonance curve
+
+aud.spectrum(…,'Resonance') multiplies the spectrum curve with a fluctuation strength resonance curve (Fastl 1982) that emphasizes pulsations that are more easily perceived.
+<p></li></ul></li></ul>
+
+# Accessible Output
 
 Same as in <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>.
