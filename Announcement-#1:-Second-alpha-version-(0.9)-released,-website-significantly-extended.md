@@ -1,4 +1,4 @@
-Version 0.9 of the MiningSuite has been released, and can be accessed [from this address](https://github.com/olivierlar/miningsuite/releases/tag/v0.9).
+Version 0.9 of the MiningSuite has been released, and can be accessed [from this address](https://github.com/olivierlar/miningsuite/releases/tag/v0.9.1).
 
 This corresponds to the second alpha version. The audio part of the MiningSuite contains most of the operators available in MIRtoolbox, although this should still be considered as an experimental version, where the results cannot be trusted, and where many of the options related to the different operators have not been implemented yet.
 
