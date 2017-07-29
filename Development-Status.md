@@ -10,7 +10,7 @@ The MiningSuite features among other a complete redesign and rewriting of the ar
 
 * Version 0.7 (19.9.2014) is a little more developed, with bug fixes and general improvements, and the addition of sig.filterbank, aud.filterbank, aud.envelope, sig.spectrum, aud.spectrum, mus.spectrum and sig.cepstrum, as well as a large range of changes on the symbolic side.
 
-* Version 0.8 (27.8.2014) is the first alpha release, in the context of the [ISMIR 2014 tutorial](http://www.terasoft.com.tw/conf/ismir2014/tutorialschedule.html). It contains bug fixes and general improvements, and the addition of sig.flux, aud.flux, sig.sum, sig.segment, sig.frame, aud.fluctuation, aud.eventdensity, sig.zerocross, sig.rolloff, sig.centroid, aud.mfcc, aud.roughness, aud.pitch, mus.chromagram, mus.keystrength, aud.score, and mus.score.
+* Version 0.8 (27.10.2014) is the first alpha release, in the context of the [ISMIR 2014 tutorial](http://www.terasoft.com.tw/conf/ismir2014/tutorialschedule.html). It contains bug fixes and general improvements, and the addition of sig.flux, aud.flux, sig.sum, sig.segment, sig.frame, aud.fluctuation, aud.eventdensity, sig.zerocross, sig.rolloff, sig.centroid, aud.mfcc, aud.roughness, aud.pitch, mus.chromagram, mus.keystrength, aud.score, and mus.score.
 
 * Version 0.8.1 (3.12.2014) contains improvements of the PatMinr module and of the symbolic part of MusMinr.
 
