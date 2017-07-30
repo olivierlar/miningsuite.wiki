@@ -2,7 +2,7 @@ This is a part of the [_MiningSuite_ Guided Tour](https://github.com/olivierlar/
 
 "Symbolic" music analysis here means the analysis of either MIDI files or text representations of scores.
 
-## Representing scores ##
+# Representing scores
 
 Load and display a MIDI file:
 ```
@@ -20,6 +20,27 @@ mus.score('laksin.mid','EndTime',5)
 ```
 
 Try with other MIDI files.
+
+# Signal processing of score
+
+## Pitch analysis
+
+Represent the score as a succession of pitch values.
+```
+p = mus.pitch('laksin.mid')
+```
+
+Compute the pitch histogram of the result.
+```
+sig.hist(p)
+```
+
+Similarly, compute pitch interval histogram.
+```
+p = mus.pitch('laksin.mid','Inter')
+sig.hist(p)
+```
+# Score analysis
 
 ## Pitch spelling ##
 
