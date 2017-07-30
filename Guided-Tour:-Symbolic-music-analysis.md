@@ -62,6 +62,8 @@ From that point, harmonic analysis can be performed in the same way as for an au
 ```
 mus.keystrength('laksin.mid')
 mus.key('laksin.mid')
+mus.majorness('laksin.mid')
+mus.keysom('laksin.mid')
 ```
 
 # Symbolic analysis of scores
