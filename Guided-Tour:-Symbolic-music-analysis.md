@@ -51,6 +51,19 @@ This regular sampling enables to use `sig.autocor` to detect periodicity.
 sig.autocor(p)
 ```
 
+# Harmonic analysis
+
+The distribution of pitches can be shown also as a chromagram.
+```
+mus.chromagram('laksin.mid')
+```
+
+From that point, harmonic analysis can be performed in the same way as for an audio file:
+```
+mus.keystrength('laksin.mid')
+mus.key('laksin.mid')
+```
+
 # Symbolic analysis of scores
 
 ## Pitch spelling ##
