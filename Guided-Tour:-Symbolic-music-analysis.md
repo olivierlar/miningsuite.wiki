@@ -21,7 +21,7 @@ mus.score('laksin.mid','EndTime',5)
 
 Try with other MIDI files.
 
-# Signal processing of score
+# Signal processing of scores
 
 ## Pitch analysis
 
@@ -40,7 +40,7 @@ Similarly, compute pitch interval histogram.
 p = mus.pitch('laksin.mid','Inter')
 sig.hist(p)
 ```
-# Score analysis
+# Symbolic analysis of scores
 
 ## Pitch spelling ##
 
