@@ -36,9 +36,10 @@ Hence when the lag <i>j</i> corresponds to a period of the signal, the signal is
 <ul><li><code>sig.autocor(…,'Min',</code><i>mi,'s'</i><code>)</code> (default unit)<br>
 </li><li><code>sig.autocor(…,'Min',</code><i>mi,'Hz'</i><code>)</code></li></ul></li></ul>
 
-<ul><li><code>sig.autocor(…,'Max',</code><i>ma</i><code>)</code> indicates the highest delay taken into consideration. The unit can be specified as for <code>'Min'</code>. Default value:<br>
-<ul><li>if the input is an audio waveform, the highest delay is by default 0.05 s (corresponding to a minimum frequency of 20 Hz).<br>
-</li><li>if the input is an envelope, the highest delay is by default 2 s.</li></ul></li></ul>
+* <code>sig.autocor(…,'Max',</code><i>ma</i><code>)</code> indicates the highest delay taken into consideration. The unit can be specified as for <code>'Min'</code>. Default value:
+  * if the input is an audio waveform, the highest delay is by default 0.05 s (corresponding to a minimum frequency of 20 Hz).
+  * input has a resolution lower than 1000 Hz, there is no highest delay by default.
+  * if the input is an envelope, the highest delay is by default 2 s.
 
 <ul><li><code>sig.autocor(…,</code><i>n</i><code>)</code> specifies a normalization option for the cross-correlation (<code>'biased', 'unbiased', 'coeff', 'none'</code>). This corresponds exactly to the normalization options in <i>Matlab xcorr</i> function, as <code>sig.autocor</code> actually calls <i>xcorr</i> for the actual computation. The default value is <i>'coeff'</i>,  corresponding to a normalization so that the autocorrelation at zero lag is identically 1. If the data is multi-channel, the normalization is such that the sum over channels at zero lag becomes identically 1. Note however that the <code>'coeff'</code> routine is not used when the compression (<code>'Compres'</code>) factor <i>k</i> is not equal to 2 (see below).</li></ul>
 
@@ -47,7 +48,7 @@ Hence when the lag <i>j</i> corresponds to a period of the signal, the signal is
 <ul><li><code>sig.autocor(…,'Freq')</code> represents the autocorrelation function in the frequency domain: the periods are expressed in Hz instead of seconds (see the last curve in the figure below for an illustration).</li></ul>
 
 <ul><li><code>sig.autocor(…,'NormalWindow')</code> divides the autocorrelation by the autocorrelation of the window. Boersma (1993) shows that by default the autocorrelation function gives higher coefficients for small lags, since the summation is done on more samples. Thus by dividing by the autocorrelation of the window, we normalize all coefficients in such a way that this default is completely resolved. At first sight, the window should simply be a simple rectangular window. But Boersma (1993) shows that it is better to use <code>'hanning'</code> window in particular, in order to obtain better harmonic to noise ratio.<br>
-<ul><li><code>sig.autocor(…,'NormalWindow',</code><i>w</i><code>)</code> specifies the window to be used, which can be any window available in the Signal Processing Toolbox. Besides w = 'rectangular' will not perform any particular windowing (corresponding to a rectangular (“invisible”) window), but the normalization of the autocorrelation by the autocorrelation of the invisible window will be performed nonetheless. The default value is <i>w</i> = <code>'hanning'</code>.<br>
+<ul><li><code>sig.autocor(…,'NormalWindow',</code><i>w</i><code>)</code> specifies the window to be used, which can be any window available in the Signal Processing Toolbox. Besides w = 'rectangular' will not perform any particular windowing (corresponding to a rectangular (“invisible”) window), but the normalization of the autocorrelation by the autocorrelation of the invisible window will be performed nonetheless. The default value is <i>w</i> = <code>'hanning'</code>. except when the input is an envelope or if the resolution is below 1000 Hz, in which case there is no windowing.<br>
 </li><li><code>sig.autocor(…,'NormalWindow','off')</code> toggles off this normalization (which is <code>'on'</code> by default).</li></ul></li></ul>
 
 <ul><li><code>sig.autocor(…,'Halfwave')</code> performs a half-wave rectification on the result, in order to just show the positive autocorrelation coefficients.</li></ul>
