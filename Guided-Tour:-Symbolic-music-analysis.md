@@ -40,6 +40,12 @@ Similarly, compute pitch interval histogram.
 p = mus.pitch('laksin.mid','Inter')
 sig.hist(p)
 ```
+
+In the previous examples, the pitch curve contains one number for each successive note. It is also possible to generate a curve regularly sampled, for instead every .1 second.
+```
+p = mus.pitch('laksin.mid','Sampling',.1)
+```
+
 # Symbolic analysis of scores
 
 ## Pitch spelling ##
