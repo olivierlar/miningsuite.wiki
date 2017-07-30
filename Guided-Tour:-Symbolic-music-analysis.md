@@ -46,6 +46,11 @@ In the previous examples, the pitch curve contains one number for each successiv
 p = mus.pitch('laksin.mid','Sampling',.1)
 ```
 
+This regular sampling enables to use `sig.autocor` to detect periodicity.
+```
+sig.autocor(p)
+``
+
 # Symbolic analysis of scores
 
 ## Pitch spelling ##
