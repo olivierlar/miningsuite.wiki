@@ -66,6 +66,12 @@ mus.majorness('laksin.mid')
 mus.keysom('laksin.mid')
 ```
 
+The analysis can be performed on a moving window using frame decomposition:
+```
+mus.chromagram('laksin.mid','Frame')
+mus.key('laksin.mid','Frame','FrameSize',3,'FrameHop',.5)
+```
+
 # Symbolic analysis of scores
 
 ## Pitch spelling ##
