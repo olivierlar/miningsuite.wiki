@@ -6,7 +6,7 @@ aud.events('ragtime')
 
 ![https://miningsuite.googlecode.com/svn/wiki/SigOnsets_ex1.png](https://miningsuite.googlecode.com/svn/wiki/SigOnsets_ex1.png)
 
-# Flowchart Interconnections
+# From audio signal
 
 The onset detection curve can be computed in various ways:
 
@@ -46,6 +46,10 @@ aud.events accepts as input data type either:
     * if the audio waveform is not decomposed into frames, the default detection curve will be based on the envelope;
 * file name or the ‘Folder’ keyword,
 * any other object: it is decomposed into frames (if not already decomposed) using the parameters specified by the ‘Frame’ option; the flux will be automatically computed by default.
+
+# From symbolic sequence
+
+Each event in the sequence generates a burst in the signal. They are summed together.
 
 # Event detection
 
