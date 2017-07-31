@@ -86,14 +86,14 @@ sig.autocor(e)
 
 This correspond to the estimation of tempo and pulse clarity:
 ```
-aud.tempo('laksin.mid')
-aud.pulseclarity('laksin.mid')
+mus.tempo('laksin.mid')
+mus.pulseclarity('laksin.mid')
 ```
 
 Tempo can be tracked on a moving window:
 ```
-aud.tempo('laksin.mid','Frame')
-aud.pulseclarity('laksin.mid','Frame')
+mus.tempo('laksin.mid','Frame')
+mus.pulseclarity('laksin.mid','Frame')
 ```
 
 # Symbolic analysis of scores
