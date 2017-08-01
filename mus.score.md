@@ -12,7 +12,7 @@ mus.score('laksin.mid')
 
 * mus.score(...,'Notes',i:j) loads only the notes from indices i to j in the file.
 * mus.score(...,'StartTime',t) loads only the notes from time t on.
-* mus.score(...,'StartTime',t) loads only the notes until time t.
+* mus.score(...,'EndTime',t) loads only the notes until time t.
 
 # Music analysis
 
