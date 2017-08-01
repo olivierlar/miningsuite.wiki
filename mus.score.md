@@ -18,7 +18,7 @@ mus.score('laksin.mid')
 
 ## Pitch spelling
 
-If the input representation's pitch representation is solely chromatic (like in MIDI format), mus.score(...,'Spell') estimates the corresponding diatonic pitch representation (for each note: its letter and accident).
+If the input representation's pitch representation is solely chromatic (like in MIDI format), mus.score(...,'Spell') estimates the corresponding diatonic pitch representation (for each note: its letter and accident). **For the moment, just a naive simple algorithm. Models from the literature should be implemented here.**
 
 ## Local grouping
 
