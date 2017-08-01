@@ -61,4 +61,4 @@ Music analysis package
 * [`mus.keysom`](https://github.com/olivierlar/miningsuite/wiki/mus.keysom): key self-organizing map projection
 * [`mus.tonalcentroid`](https://github.com/olivierlar/miningsuite/wiki/mus.tonalcentroid): projection along circles of fifths and thirds
 * [`mus.hcdf`](https://github.com/olivierlar/miningsuite/wiki/mus.hcdf): Harmonic Change Detection Function
-* `mus.score`: symbolic representation and analysis
+* [`mus.score`](https://github.com/olivierlar/miningsuite/wiki/mus.score): symbolic representation and analysis
