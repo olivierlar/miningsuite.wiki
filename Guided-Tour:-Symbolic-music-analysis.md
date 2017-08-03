@@ -105,7 +105,7 @@ Find the diatonic pitch representation (for each note: its letter and accident) 
 mus.score('laksin.mid','Spell')
 ```
 
-Try with other MIDI files.
+Very rudimentary algorithm integrated for the moment.
 
 ## Local grouping ##
 
@@ -113,8 +113,6 @@ Local grouping based on temporal proximity, shown in blue rectangles:
 ```
 mus.score('laksin.mid','Spell','Group')
 ```
-
-cf. MusGroup for more information.
 
 Try with other MIDI files such as _auclair.mid_ and _mozart.mid_.
 
@@ -125,8 +123,6 @@ Show broderies (in red rectangles) and passing notes (in grey):
 mus.score('laksin.mid','Spell','Group','Broderie','Passing')
 ```
 
-cf. MusGroup for more information.
-
 Try with other MIDI files such as _auclair.mid_ and _mozart.mid_.
 
 ## Motivic analysis ##
@@ -135,8 +131,6 @@ Find the repeated motifs in the MIDI file _auclair.mid_:
 ```
 mus.score('auclair.mid','Motif')
 ```
-
-cf. MusMotif for more information.
 
 In the previous example, the motivic analysis is carried out only on pitch and pitch intervals. Add rhythm:
 ```
