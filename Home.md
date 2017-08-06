@@ -12,13 +12,13 @@ A more complete description of the _MiningSuite_ can be found on [this page](htt
 
 # News
 
-[Second alpha version (0.9) released, website significantly extended](https://github.com/olivierlar/miningsuite/wiki/Announcement-%231:-Second-alpha-version-(0.9)-released,-website-significantly-extended)
+[New alpha version (0.9.2) released, focused on analysis of symbolic input (MIDI)](https://github.com/olivierlar/miningsuite/wiki/Announcement-%232:-New-alpha-version-(0.9.2)-released,-focused-on-analysis-of-symbolic-input-(MIDI))
 
-# Release
+[Previous alpha version (0.9) focused on audio analysis, website significantly extended](https://github.com/olivierlar/miningsuite/wiki/Announcement-%231:-Second-alpha-version-(0.9)-released,-website-significantly-extended)
 
-The following release is available for download:
+# Latest release
 
-- [MiningSuite 0.9 (second alpha version)](https://github.com/olivierlar/miningsuite/releases/tag/v0.9.1)
+[MiningSuite 0.9.2 (third alpha version)](https://github.com/olivierlar/miningsuite/releases/tag/v0.9.2)
 
 # _MiningSuite_ User's Manual
 
