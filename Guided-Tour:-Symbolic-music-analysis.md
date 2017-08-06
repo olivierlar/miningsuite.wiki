@@ -127,7 +127,7 @@ Try with other MIDI files such as _auclair.mid_ and _mozart.mid_.
 
 ## Motivic analysis ##
 
-Find the repeated motifs in the MIDI file _auclair.mid_:
+Find repeated motifs in the MIDI file _auclair.mid_:
 ```
 mus.score('auclair.mid','Motif')
 ```
@@ -151,6 +151,8 @@ The local grouping can be used to construct the syntagmatic network, and find or
 ```
 mus.score('mozart.mid','Motif','Spell','Group')
 ```
+
+The version of the motivic analysis algorithms currently integrated in the MiningSuite are just experimental tests.
 
 ## To be continued... ##
 
