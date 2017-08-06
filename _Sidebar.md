@@ -1,7 +1,7 @@
 * [Home](https://github.com/olivierlar/miningsuite/wiki)
 * [The MiningSuite](https://github.com/olivierlar/miningsuite/wiki/MiningSuite)
 * [News](https://github.com/olivierlar/miningsuite/wiki/News)
-* [Release](https://github.com/olivierlar/miningsuite/releases/tag/v0.9.1)
+* [Releases](https://github.com/olivierlar/miningsuite/releases)
 * [First Steps](https://github.com/olivierlar/miningsuite/wiki/How-to-use-the-MiningSuite%3F)
 * [Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour)
 * [Overview of Operators](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite)
