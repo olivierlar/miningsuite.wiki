@@ -32,7 +32,7 @@ mus.score(...,'Passing') finds passing notes.
 
 ## Motivic analysis
 
-mus.score(...,'Motif') finds the repeated motifs in the score.
+mus.score(...,'Motif') looks for repeated motifs in the score.
 
 By default, it is based solely on pitch and pitch intervals. 
 
