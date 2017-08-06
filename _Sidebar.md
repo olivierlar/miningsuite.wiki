@@ -1,6 +1,6 @@
 * [Home](https://github.com/olivierlar/miningsuite/wiki)
 * [The MiningSuite](https://github.com/olivierlar/miningsuite/wiki/MiningSuite)
-* [News](https://github.com/olivierlar/miningsuite/wiki/Announcement-%231:-Second-alpha-version-(0.9)-released,-website-significantly-extended)
+* [News](https://github.com/olivierlar/miningsuite/wiki/News)
 * [Release](https://github.com/olivierlar/miningsuite/releases/tag/v0.9.1)
 * [First Steps](https://github.com/olivierlar/miningsuite/wiki/How-to-use-the-MiningSuite%3F)
 * [Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour)
