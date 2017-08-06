@@ -44,7 +44,7 @@ sig.mean(c)
 computes the **mean** of `c` along frames.
 
 ```
-sig.mean(c)
+sig.hist(c)
 ```
 computes the **histogram** of `c` along frames.
 
