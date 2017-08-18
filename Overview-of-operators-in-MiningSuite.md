@@ -1,6 +1,6 @@
 The MiningSuite is decomposed into packages:
 
-# _Sig.Minr_: Signal processing
+# _SigMinr_: Signal processing
 
 * [`sig.input`](https://github.com/olivierlar/miningsuite/wiki/sig.input): signal waveform
 * [`sig.frame`](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option): frame decomposition
@@ -31,7 +31,7 @@ The MiningSuite is decomposed into packages:
 * [`sig.median`](https://github.com/olivierlar/miningsuite/wiki/sig.median): median along frames
 * [`sig.hist`](https://github.com/olivierlar/miningsuite/wiki/sig.median): histogram
 
-# _Aud.Minr_: Auditory modelling
+# _AudMinr_: Auditory modelling
 
 * [`aud.filterbank`](https://github.com/olivierlar/miningsuite/wiki/aud.filterbank): filterbank decomposition
 * [`aud.envelope`](https://github.com/olivierlar/miningsuite/wiki/aud.envelope): envelope extraction
@@ -46,7 +46,7 @@ The MiningSuite is decomposed into packages:
 * [`aud.roughness`](https://github.com/olivierlar/miningsuite/wiki/aud.roughness): sensory dissonance
 * [`aud.pitch`](https://github.com/olivierlar/miningsuite/wiki/aud.pitch): stable fundamental frequencies
 
-# _Mus.Minr_: Music analysis
+# _MusMinr_: Music analysis
 
 * [`mus.spectrum`](https://github.com/olivierlar/miningsuite/wiki/mus.spectrum): spectrum decomposition
 * [`mus.autocor`](https://github.com/olivierlar/miningsuite/wiki/mus.autocor): autocorrelation function
