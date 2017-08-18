@@ -62,6 +62,6 @@ The MiningSuite is decomposed into packages:
 * [`mus.hcdf`](https://github.com/olivierlar/miningsuite/wiki/mus.hcdf): Harmonic Change Detection Function
 * [`mus.score`](https://github.com/olivierlar/miningsuite/wiki/mus.score): symbolic representation and analysis
 
-# _Vid.Video_: Video analysis
+# _VidMinr_: Video analysis
 
 * [`vid.video`](https://github.com/olivierlar/miningsuite/wiki/vid.video): video processing
