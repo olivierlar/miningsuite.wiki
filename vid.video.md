@@ -13,4 +13,4 @@ Make sure that you include the file extension when specifying the file name.
 
 # Transformation
 
-* vid.video(..., 'Motion') computes the motion video, by simply computing the difference between successive images.
+* vid.video(..., 'Motion') computes the motion video, by simply differentiating successive images.
