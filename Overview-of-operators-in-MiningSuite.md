@@ -2,7 +2,7 @@ The MiningSuite is decomposed into packages:
 
 # _SigMinr_: Signal processing
 
-* [`sig.input`](https://github.com/olivierlar/miningsuite/wiki/sig.input): signal waveform
+* [`sig.signal`](https://github.com/olivierlar/miningsuite/wiki/sig.signal): signal waveform
 * [`sig.frame`](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option): frame decomposition
 * [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank): filterbank decomposition
 * [`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope): envelope extraction
