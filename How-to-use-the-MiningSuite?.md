@@ -11,70 +11,70 @@ To use the toolbox, simply add the folder `miningsuite` to your _Matlab_ path.
 The list of operators available in the _MiningSuite_, stored in file `Contents.m`, can also be displayed by typing **`help miningsuite`** in _Matlab_.
 
 A short documentation for each operator is available using the same `help` command. For instance, type:
-**`help sig.input`**
+**`help sig.signal`**
 
 # Basic syntax
 
 The _MiningSuite_ is decomposed into a certain number of packages (_SigMinr_, _AudMinr_, etc.) and in order to call an operator of a given package, you need to specify its corresponding package by adding the proper prefix.
 
-For instance `sig.input` is an operator from the _SigMinr_ package, as indicated by the prefix **`sig.`**
+For instance `sig.signal` is an operator from the _SigMinr_ package, as indicated by the prefix **`sig.`**
 
-Each operator is related to a particular data type: for instance, `sig.input` is related to the loading, transformation and display of signals. A signal, let's say a WAV file of name mysong.wav, can be loaded simply by writing the command:
-**`sig.input('mysong.wav')`**
+Each operator is related to a particular data type: for instance, `sig.signal` is related to the loading, transformation and display of signals. A signal, let's say a WAV file of name mysong.wav, can be loaded simply by writing the command:
+**`sig.signal('mysong.wav')`**
 
-The extension of the file should be indicated explicitly. `sig.input('mysong')` would return an error.
+The extension of the file should be indicated explicitly. `sig.signal('mysong')` would return an error.
 
 Operations and options to be applied are indicated by particular keywords, expressed as arguments of the functions. 
 
 For instance, the waveform can be centered using the `'Center'` keyword:
-**`sig.input('mysong.wav','Center')`**
+**`sig.signal('mysong.wav','Center')`**
 which is equivalent to any of these parameters:
-**`sig.input('mysong.wav','Center','yes')`**
-**`sig.input('mysong.wav','Center','on')`**
-**`sig.input('mysong.wav','Center', 1)`**
+**`sig.signal('mysong.wav','Center','yes')`**
+**`sig.signal('mysong.wav','Center','on')`**
+**`sig.signal('mysong.wav','Center', 1)`**
 whereas the opposite set of parameters
-**`sig.input('mysong.wav','Center','no')`**
-**`sig.input('mysong.wav','Center','off')`**
-**`sig.input('mysong.wav','Center',0)`**
-are not necessary in the case of the `'Center'` options as it is toggle off by default in `sig.input`.
+**`sig.signal('mysong.wav','Center','no')`**
+**`sig.signal('mysong.wav','Center','off')`**
+**`sig.signal('mysong.wav','Center',0)`**
+are not necessary in the case of the `'Center'` options as it is toggle off by default in `sig.signal`.
 
 It should be noted also that keywords are not case-sensitive:
-**`sig.input('mysong.wav','center','YES')`**
+**`sig.signal('mysong.wav','center','YES')`**
 
 Other options accept numerical particular parameters. For instance, a signal can be resampled to any sampling rate, which is indicated by a value in Hertz (Hz.) indicated after the `'Sampling'` keyword. For instance, to resample at 11025 Hz., we just write:
-**`sig.input('mysong.wav','Sampling',11025)`**
+**`sig.signal('mysong.wav','Sampling',11025)`**
 
 Finally the different options can be combined in one single command line:
-**`sig.input('mysong.wav','Center','Sampling',11025)`**
+**`sig.signal('mysong.wav','Center','Sampling',11025)`**
 
 ## Batch analysis
 
 Folder of files can be analyzed in exactly the same way. For that, the file name, which was initially the first argument of the functions, can be replaced by the `'Folder'` keyword. A folder of files can be loaded like this:
-**`sig.input('Folder')`**
+**`sig.signal('Folder')`**
 
 Each file in the folder is considered. For the moment, only audio file reading capabilities offered by Matlab's in-house `audioread` function are taken into account. Any file that cannot be processed is further ignored.
 
 Subfolders can be analyzed recursively as well, using the `'Folders'` keyword:
-**`miraudio('Folders')`**
+**`sig.signal('Folders')`**
 
 ## Output
 
 After entering one command, such as
-**`sig.input('mysong.wav')`**
+**`sig.signal('mysong.wav')`**
 the computation is carried out, and when it is completed, a text is written in the Command Window:
 > The audio is displayed in Figure 1.
 
 And a graphical representation of the result is displayed in the figure.
 
 The execution of the command and the display of the result can be avoided, if necessary, by adding a semi-colon at the end of the command:
-**`sig.input('mysong.wav');`**
+**`sig.signal('mysong.wav');`**
 
 # Threading of data flow
 
 The result of one operation can be used for subsequent operations. For that purpose, it is better to store each result in a variable. 
 
 For instance, the loaded waveform can be stored in one variable `a`:
-**`a = sig.input('mysong.wav');`**
+**`a = sig.signal('mysong.wav');`**
 
 The actual output is stored in an object, hidden by default to the users, which contains all the information related to the data, such as the numerical values of the waveform amplitudes, the temporal dates of the bins, the sampling rate, the name of the file, etc. In this way we avoid the traditional interface in Matlab, not quite user-friendly in this respect, were results are directly displayed in the Command Window by a huge list of numbers.
 
@@ -95,11 +95,11 @@ If we now analyze a folder of file, using the `'Folder'` keyword, the results re
 ## Successive operations on one same data format
 
 When some data has been computed on a given format, let's say a signal is loaded using `sig.signal`:
-**`a = sig.input('mysong.wav');`**
+**`a = sig.signal('mysong.wav');`**
 it is possible to apply options related to that format in one or several subsequent step(s). For instance, we can center the waveform in a second step:
-**`a = sig.input(a,'Center');`**
+**`a = sig.signal(a,'Center');`**
 which could more efficiently be written in one single line:
-**`a = sig.input('mysong.wav','Center');`**
+**`a = sig.signal('mysong.wav','Center');`**
 
 # Getting numerical data
 
