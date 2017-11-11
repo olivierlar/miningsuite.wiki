@@ -1,0 +1,13 @@
+This page documents all the features in _MIRtoolbox_ 1.x features that have not been integrated into _MiningSuite_. For each missing feature, it is explained why the feature has not been implemented and whether its addition is planned or not.
+
+# _miraudio_
+
+- `'Extract'`: Additional optional arguments 'Middle' and 'End'. Will be integrated whenever the need arises
+
+- `'Normal'`: The necessity of normalising the audio waveform needs to be discussed extensively before implementing this eventually.
+
+- `'Label'`: _mirclassify_ is not integrated into _MiningSuite_.
+
+- Summation of waveforms using `+`. Marginal use
+
+# Document incomplete, work in progress...
