@@ -4,4 +4,4 @@ The following pages document the transition from _MIRtoolbox_ 1.0 to _MiningSuit
 
 - New features added to _MIRtoolbox_ 1.0 in _MiningSuite_ (not available yet)
 - Difference of syntax between _MIRtoolbox_ 1.0 and _MiningSuite_ (not available yet)
-- _MIRtoolbox_ 1.0 features not integrated in _MiningSuite_
+- _MIRtoolbox_ 1.0 features not integrated into _MiningSuite_
