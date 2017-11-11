@@ -5,6 +5,7 @@
 * [First Steps](https://github.com/olivierlar/miningsuite/wiki/How-to-use-the-MiningSuite%3F)
 * [Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour)
 * [Overview of Operators](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite)
+* [Transition from MIRtoolbox](https://github.com/olivierlar/miningsuite/wiki/Transition-from-MIRtoolbox)
 * [Development Status](https://github.com/olivierlar/miningsuite/wiki/Development-Status)
 * [Developer Documentation](https://github.com/olivierlar/miningsuite/wiki/Developer-Documentation)
 * [Developer Guidelines](https://github.com/olivierlar/miningsuite/wiki/Developer-Guidelines)
