@@ -1,4 +1,4 @@
-This page documents all the features in _MIRtoolbox_ 1.x features that have not been integrated into _MiningSuite_. For each missing feature, it is explained why the feature has not been implemented and whether its addition is planned or not.
+This page documents all the features in _MIRtoolbox_ 1.x features that have not been integrated into _MiningSuite_. For each missing feature, it is explained why the feature has not been implemented. It is also indicated if its addition is planned.
 
 # _miraudio_
 
