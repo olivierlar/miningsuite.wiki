@@ -30,6 +30,6 @@ Alternative keyword: `‘Excerpt’`.
 
 * `sig.signal(…,‘Trim’)` trims the pseudo-silence beginning and end off the audio file.
 
-`sig.signal(…,‘TrimThreshold’, t)` specifies the trimming threshold `t`. Silent frames are frames with RMS energy below `t` times the medium RMS of the whole audio file. Default value: `t` = 0.06.
+   * `sig.signal(…,‘TrimThreshold’, t)` specifies the trimming threshold `t`. Silent frames are frames with RMS energy below `t` times the medium RMS of the whole audio file. Default value: `t` = 0.06.
 
-`sig.signal(…, w)` specifies where to trim. Possible keywords for `w`: `’BothEnds’` (default), `’JustStart’`, `’JustEnd’`.
+   * `sig.signal(…, w)` specifies where to trim. Possible keywords for `w`: `’BothEnds’` (default), `’JustStart’`, `’JustEnd’`.
