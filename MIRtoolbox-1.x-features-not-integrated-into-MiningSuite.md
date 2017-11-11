@@ -10,4 +10,6 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 - Summation of waveforms using `+`. Marginal use
 
+- `'Centered'` and `'NBits'` output fields: useless
+
 # Document incomplete, work in progress...
