@@ -2,7 +2,7 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 # _miraudio_
 
-- `'Extract'`: Additional optional arguments 'Middle' and 'End'. Will be integrated whenever the need arises
+- `'Extract'`: Additional optional arguments `'Middle'` and `'End'`: Will be integrated whenever the need arises
 
 - `'Normal'`: The necessity of normalising the audio waveform needs to be discussed extensively before implementing this eventually.
 
