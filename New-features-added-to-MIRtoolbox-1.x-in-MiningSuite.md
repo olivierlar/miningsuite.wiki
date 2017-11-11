@@ -1,0 +1,3 @@
+- There can be several layers of channel decomposition in a given signal. For instance, a stereo waveform can be further decomposed into channels using `sig.filterbank`.
+
+Document incomplete. Work in progress...
