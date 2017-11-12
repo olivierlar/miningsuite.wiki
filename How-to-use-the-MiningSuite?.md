@@ -86,10 +86,6 @@ In this way, all the information necessary for the computation of the spectrum c
 Alternatively, the spectrum can be directly computed from a given audio file by indicating the file name as argument of the `sig.spectrum` function:
 **`s = sig.spectrum('mysong.wav')`**
 
-**This second syntax, more compact, is generally recommended, because it avoids the decomposition of the computation in several steps (`a`, then `s`, etc.), which might cause significant problems for long audio files or for folder of files.**
-
-It is possible to devise more subtle datacharts that take into account memory management problems in a more efficient way [link].
-
 If we now analyze a folder of file, using the `'Folder'` keyword, the results related to each file is displayed in a different figure. However, the actual output is stored in one single object, that contains the information related to all the different audio files.
 
 ## Successive operations on one same data format
@@ -100,6 +96,12 @@ it is possible to apply options related to that format in one or several subsequ
 **`a = sig.signal(a,'Center');`**
 which could more efficiently be written in one single line:
 **`a = sig.signal('mysong.wav','Center');`**
+
+# Higher-level operators with control of the low-level options
+
+Reversely, it is possible to call directly a operator of higher-level than `sig.signal` while still controlling some options related to `sig.signal` itself: namely `'Mix'` and `'Center'`. For instance:
+**`sig.filterbank('mysong.wav','Mix');`**
+performs the filterbank decomposition on the audio waveform that has been first mixed into a mono channel.
 
 # Getting numerical data
 
