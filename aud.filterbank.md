@@ -25,7 +25,7 @@ Two basic types of filterbanks are proposed:
 
 * `aud.filterbank(…,'NbChannels',`_N_`)` specifies the number of channels in the bank. By default: _N_ = 10. This option is useless for `'2Channels'`.
 
-* `aud.filterbank(…,'Channel',`_c_`)` – or `sig.filterbank(…,'Channels',`_c_`)` – only output the channels whose ranks are indicated in the array _c_ (default: _c_ = (1:_N_) )
+* `aud.filterbank(…,'Channel',`_c_`)` – or `aud.filterbank(…,'Channels',`_c_`)` – only output the channels whose ranks are indicated in the array _c_ (default: _c_ = (1:_N_) )
 
 # Preselected filterbanks
 
