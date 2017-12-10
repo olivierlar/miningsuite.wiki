@@ -60,7 +60,7 @@ If the signal is in the real domain, the next step consists in a full-wave recti
 <pre><code>sig.envelope(…,'PostDecim',N)<br>
 </code></pre></li></ul>
 
-<blockquote>Alternatively, any sampling rate <i>r</i> (in Hz) can be specified using the post-processing option <code>'Sampling'</code>.</blockquote>
+Alternatively, any sampling rate <i>r</i> (in Hz) can be specified using the post-processing option <code>'Sampling'</code>.
 
 <h3><code>'Spectro'</code></h3>
 
