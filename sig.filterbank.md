@@ -22,6 +22,8 @@ sig.filterbank accepts as input data type either:
   * If _h_ = 2, the filters are half-overlapping.
   * If _h_ = 3, the spectral hop factor between successive filters is a third of the whole frequency region, etc.
 
+`sig.filterbank(…,'Channel',`_c_`)` – or `sig.filterbank(…,'Channels',`_c_`)` – only output the channels whose ranks are indicated in the array _c_ (default: _c_ = (1:_N_), where _N_ is the number of channels )
+
 # Auditory model
 
 Auditory modelling of filterbank decomposition is available in [aud.filterbank](https://github.com/olivierlar/miningsuite/wiki/aud.filterbank).
