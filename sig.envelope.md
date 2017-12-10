@@ -42,17 +42,19 @@ If the signal is in the real domain, the next step consists in a full-wave recti
 
 <ul><li><code>sig.envelope(…,'PreDecim',</code><i>N</i><code>)</code> down-samples by a factor <i>N</i>>1, where <i>N</i> is an integer, before the low-pass filtering (Klapuri, 1999). <b>Default value: <i>N</i> = 1, corresponding to no down-sampling.</b></li></ul>
 
-<ul><li>The next step consists in a low-pass filter than retain from the signal only the long-term evolution, by removing all the more rapid oscillations. This is performed through a filtering of the signal. Two types of filters are available, either a simple autoregressive coefficient, with Infinite Impulse Response (<code>'IIR'</code> default value in <code>'FilterType'</code> option), or a half-Hanning (raised cosine) filter (<code>'HalfHann'</code> value in <code>'FilterType'</code> option).<br>
-<ul><li><code>sig.envelope(…,'FilterType','IIR')</code> extract the envelope using an auto-regressive filter of infinite impulse response (IIR). <b>This is the default method.</b> The range of frequencies to be filtered can be controlled by selecting a proper value for the a parameter. Another way of expressing this parameter is by considering its time constant. If we feed the filter with a step function (i.e. 0 before time 0, and 1 after time 0), the time constant will correspond to the time it will take for the output to reach 63 % of the input. Hence higher time constant means smoother filtering. <b>The default time constant is set to .02 seconds</b> and can be changed using the option:<br>
+<ul><li>The next step consists in a low-pass filter than retain from the signal only the long-term evolution, by removing all the more rapid oscillations. This is performed through a filtering of the signal. Three types of filters are available:<br>
+<ul><li><code>sig.envelope(…,'FilterType','IIR')</code> extracts the envelope using an auto-regressive filter of infinite impulse response (IIR). <b>This is the default method.</b> The range of frequencies to be filtered can be controlled by selecting a proper value for the a parameter. Another way of expressing this parameter is by considering its time constant. If we feed the filter with a step function (i.e. 0 before time 0, and 1 after time 0), the time constant will correspond to the time it will take for the output to reach 63 % of the input. Hence higher time constant means smoother filtering. <b>The default time constant is set to .02 seconds</b> and can be changed using the option:<br>
 <pre><code>sig.envelope(…,'Tau',t)<br>
-</code></pre></li></ul></li></ul>
+</code></pre></li></ul>
 
 <img src='https://miningsuite.googlecode.com/svn/wiki/SigEnvelope_ex3.png' />
 <blockquote><i>Detail of the ‘IIR’ envelope extraction process</i></blockquote>
 
-<table><thead><th> <b>Remarks</b> </th></thead><tbody>
-<tr><td>  As low-pass filters actually lead to a shifting of the phases of the signal. This is counteracted using a second filtering of the reverse signal. The time constant <i>t</i> is the time constant of each separate filter, therefore <i>the resulting time constant is around twice bigger</i>. </td></tr>
-<tr><td>  The reverse filtering is not performed using Matlab <code>filtfilt</code> function because this would not work in the case of chunk decomposition (cf. ChunkDecomposition) – but has been partly re-implemented. In particular, contrary to <code>filtfilt</code>, care is not yet taken to minimize startup and ending transients by matching initial conditions. </td></tr></tbody></table>
+<ul><li><code>sig.envelope(…,'FilterType','HalfHann')</code> extracts the envelope using a half-Hanning (raised cosine) filter. </li></ul>
+
+<ul><li><code>sig.envelope(…,'FilterType','Butter')</code> extracts the envelope using a Butterworth filter.
+
+<ul><li><code>sig.envelope(…,'CutOff',c)</code> controls the cut-off frequency, by default set to 37 Hz (Nymoen et al., 2017). </li></ul></li></ul></li></ul>
 
 <ul><li>Once the signal has been smoothed, as there is a lot of redundancy between the successive samples, the signal can be down-sampled. The default parameter related to down-sampling is the down-sampling rate <i>N</i>, i.e. the <i>integer</i> ratio between the old and the new sampling rate. <b><i>N</i> is set by default to 16</b>, and can be changed using the option:<br>
 <pre><code>sig.envelope(…,'PostDecim',N)<br>
