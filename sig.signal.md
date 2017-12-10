@@ -13,7 +13,7 @@ Make sure that you include the file extension when specifying the file name.
 
 # Transformation
 
-* `sig.signal(…,‘Mix’)` sums the multiple channels (for instance in a stereo track) into one single mono channel.
+* `sig.signal(…,‘Mix’)` sums the multiple channels (for instance in a stereo track) into one single mono channel. **This option can also be called by any other signal-based operator, such as `sig.spectrum`, etc.**
 
 * `sig.signal(…,‘Center’)` centers the waveform.
 
