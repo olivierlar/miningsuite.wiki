@@ -79,13 +79,13 @@ Each frequency (or band) is considered as a specific channel of a multichannel r
 
 <ul><li><code>sig.envelope(…,'UpSample',</code><i>N</i><code>)</code> upsamples by a factor <i>N</i> > 1, where <i>N</i> is an integer. Default value if <code>'UpSample'</code> called: <i>N</i> = 2</li></ul>
 
-<ul><li><code>sig.envelope(…,'Complex')</code> toggles on the <code>'Complex'</code> method for the spectral flux computation (cf. SigFlux).</li></ul>
+<ul><li><code>sig.envelope(…,'Complex')</code> toggles on the <code>'Complex'</code> method for the spectral flux computation (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.flux'>sig.flux</a>).</li></ul>
 
 <ul><li><code>sig.envelope(…,'PowerSpectrum',0)</code> turns off the computation of the power of the spectrum.</li></ul>
 
-<ul><li><code>sig.envelope(…,'Terhardt')</code> toggles on the <code>'Terhardt'</code> operation (cf. SigSpectrum).</li></ul>
+<ul><li><code>sig.envelope(…,'Terhardt')</code> toggles on the <code>'Terhardt'</code> operation (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>).</li></ul>
 
-<ul><li><code>sig.envelope(…,'TimeSmooth',0)</code> toggles on and controls the <code>'TimeSmooth'</code> operation. (cf. SigSpectrum).</li></ul>
+<ul><li><code>sig.envelope(…,'TimeSmooth',0)</code> toggles on and controls the <code>'TimeSmooth'</code> operation. (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>)</li></ul>
 
 
 <br>
