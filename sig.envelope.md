@@ -75,7 +75,7 @@ Each frequency (or band) is considered as a specific channel of a multichannel r
 </li><li><i>b</i> = <code>'Bark'</code>: Bark-band decomposition,<br>
 </li><li><i>b</i> = <code>'Cents'</code>: decompositions into cents.</li></ul></li></ul>
 
-<ul><li><code>sig.envelope(…,’InnerFrame’,fl,fh)</code> modifies the default frame configuration, where fl is the length is seconds and fh the hop factor as a value from 0 to 1.</li></ul>
+<ul><li><code>sig.envelope(…,’Frame’,fl,fh)</code> modifies the default frame configuration, where fl is the length is seconds and fh the hop factor as a value from 0 to 1.</li></ul>
 
 <ul><li><code>sig.envelope(…,'UpSample',</code><i>N</i><code>)</code> upsamples by a factor <i>N</i> > 1, where <i>N</i> is an integer. Default value if <code>'UpSample'</code> called: <i>N</i> = 2</li></ul>
 
