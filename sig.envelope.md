@@ -67,6 +67,7 @@ Alternatively, any sampling rate <i>r</i> (in Hz) can be specified using the pos
 <code>sig.envelope(…,'Spectro')</code> extracts the envelope through the computation of a power spectrogram, with frame size 100 ms, hop factor 10% and the use of Hanning windowing:<br>
 <pre><code>sig.spectrum(…,'Frame',.1,'s',.1,'/1','Window','hanning',b,'Power')<br>
 </code></pre>
+Each frequency (or band) is considered as a specific channel of a multichannel representation. As such, channels can be summed back using `sig.sum` (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.sum'>sig.sum</a>).
 
 <ul><li><code>sig.envelope(…,</code><i>b</i><code>)</code> specifies whether the frequency range is further decomposed into bands (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>). Possible values:<br>
 <ul><li><i>b</i> = <code>'Freq'</code>: no band decomposition (default value),<br>
