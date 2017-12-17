@@ -64,11 +64,11 @@ Alternatively, any sampling rate <i>r</i> (in Hz) can be specified using the pos
 
 <h3><code>'Spectro'</code></h3>
 
-<code>sig.envelope(…,'Spectro')</code> extracts the envelope through the computation of a spectrogram, with frame size 100 ms, hop factor 10% and the use of Hanning windowing:<br>
-<pre><code>sig.spectrum(…,'Frame',.1,'s',.1,'/1','Window','hanning',b)<br>
+<code>sig.envelope(…,'Spectro')</code> extracts the envelope through the computation of a power spectrogram, with frame size 100 ms, hop factor 10% and the use of Hanning windowing:<br>
+<pre><code>sig.spectrum(…,'Frame',.1,'s',.1,'/1','Window','hanning',b,'Power')<br>
 </code></pre>
 
-<ul><li><code>sig.envelope(…,</code><i>b</i><code>)</code> specifies whether the frequency range is further decomposed into bands (cf. SigSpectrum). Possible values:<br>
+<ul><li><code>sig.envelope(…,</code><i>b</i><code>)</code> specifies whether the frequency range is further decomposed into bands (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>). Possible values:<br>
 <ul><li><i>b</i> = <code>'Freq'</code>: no band decomposition (default value),<br>
 </li><li><i>b</i> = <code>'Mel'</code>: Mel-band decomposition,<br>
 </li><li><i>b</i> = <code>'Bark'</code>: Bark-band decomposition,<br>
