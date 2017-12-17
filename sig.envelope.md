@@ -69,12 +69,6 @@ Alternatively, any sampling rate <i>r</i> (in Hz) can be specified using the pos
 </code></pre>
 Each frequency (or band) is considered as a specific channel of a multichannel representation. As such, channels can be summed back using `sig.sum` (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.sum'>sig.sum</a>).
 
-<ul><li><code>sig.envelope(…,</code><i>b</i><code>)</code> specifies whether the frequency range is further decomposed into bands (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>). Possible values:<br>
-<ul><li><i>b</i> = <code>'Freq'</code>: no band decomposition (default value),<br>
-</li><li><i>b</i> = <code>'Mel'</code>: Mel-band decomposition,<br>
-</li><li><i>b</i> = <code>'Bark'</code>: Bark-band decomposition,<br>
-</li><li><i>b</i> = <code>'Cents'</code>: decompositions into cents.</li></ul></li></ul>
-
 <ul><li><code>sig.envelope(…,’Frame’,fl,fh)</code> modifies the default frame configuration, where fl is the length is seconds and fh the hop factor as a value from 0 to 1.</li></ul>
 
 <ul><li><code>sig.envelope(…,'UpSample',</code><i>N</i><code>)</code> upsamples by a factor <i>N</i> > 1, where <i>N</i> is an integer. Default value if <code>'UpSample'</code> called: <i>N</i> = 2</li></ul>
@@ -82,8 +76,6 @@ Each frequency (or band) is considered as a specific channel of a multichannel r
 <ul><li><code>sig.envelope(…,'Complex')</code> toggles on the <code>'Complex'</code> method for the spectral flux computation (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.flux'>sig.flux</a>).</li></ul>
 
 <ul><li><code>sig.envelope(…,'PowerSpectrum',0)</code> turns off the computation of the power of the spectrum.</li></ul>
-
-<ul><li><code>sig.envelope(…,'Terhardt')</code> toggles on the <code>'Terhardt'</code> operation (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>).</li></ul>
 
 <ul><li><code>sig.envelope(…,'TimeSmooth',0)</code> toggles on and controls the <code>'TimeSmooth'</code> operation. (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>)</li></ul>
 
