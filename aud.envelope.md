@@ -13,8 +13,6 @@ Particular defaults are set for the following parameters:
 
 # Post-processing options
 
-* `sig.envelope(…,'Mu',`_mu_`)` computes the logarithm of the envelope, before the eventual differentiation, using a mu-law compression.. Default value for _mu_: 100
-
 * `sig.envelope(…,'Lambda',`_l_`)` sums the half-wave rectified envelope with the non-differentiated envelope, using the respective weight 0<l<1 and (1-l). Default value for _lambda_: .8
 
 (+ Adjacent channel fusion)
