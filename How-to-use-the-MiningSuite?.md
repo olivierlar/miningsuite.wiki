@@ -106,14 +106,9 @@ By default, when calling `sig.signal` on a multi-channel file (such as a stereo 
 All other operators also accept the `'Mix'` option. If they are called with a file name as first input, the channels are first summed together. For instance:
 `sig.spectrum('ragtime.wav','Mix')`
 
-# Getting numerical data
+# Advanced use
 
-The numerical data encapsulated in the output objects can be recuperated if necessary. In particular, the main numerical data (such as the amplitudes of the waveform) are obtained using the `sig.getdata` command:
-**`v = sig.getdata(a);`**
-
-Alternatively, this can be written **`a.getdata`**
-
-To retrieve other data from the result, cf. advanced use.
+Besides the graphical representation of the results, you can access the data in traditional Matlab formats (arrays, matrices, etc.). This is explained in the [advanced use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use) page.
 
 # Guided Tour
 
