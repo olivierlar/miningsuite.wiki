@@ -2,16 +2,21 @@
 
 The numerical data encapsulated in the output objects can be recuperated if necessary. 
 
-## Main data
+## sig.getdata
 
 The main numerical data (such as the amplitudes of the waveform) are obtained using the `sig.getdata` command:
 **`v = sig.getdata(a);`**
 
 Alternatively, this can be written **`a.getdata`**
 
-## Other fields
+## get method
 
-to be completed
+To access other fields stored in your output object, use the `get` method. For instance, you can get the phase data from `sig.spectrum` by using the following syntax:
+
+    s = sig.spectrum('ragtime.wav')
+    p = get(s,'Phase')
+
+The list of available fields are indicated at the end of the documentation of each operator. For the previous example, this is documented [here](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum#accessible-output).
 
 # Design and evaluation
 
