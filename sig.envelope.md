@@ -131,9 +131,7 @@ Auditory modelling of envelope extraction is available in <a href='https://githu
 <br>
 <br>
 <h2>Accessible Output</h2>
-
-Specific fields:<br>
+<a href=https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method'>Accessible using the 'get' method.</a>
 <br>
-<ul><li><code>method</code>: the value of the <code>'Method'</code> option,<p>
 </li><li><code>log</code>: whether the envelope has been logged using the <code>'Log'</code> option (1) or not (0),<p>
 </li><li><code>diff</code>: whether the envelope has been differentiated (1) or not (0).
