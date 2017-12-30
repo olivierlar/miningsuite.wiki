@@ -1,0 +1,26 @@
+# Getting numerical data
+
+The numerical data encapsulated in the output objects can be recuperated if necessary. In particular, the main numerical data (such as the amplitudes of the waveform) are obtained using the `sig.getdata` command:
+**`v = sig.getdata(a);`**
+
+Alternatively, this can be written **`a.getdata`**
+
+# Design and evaluation
+
+The _Mining Suite_ features a very particular architecture that enables to easily design complex pipelines by writing a simple succession of operators, for instance:
+
+    a = sig.signal('ragtime.wav','Sampling',11025);
+    b = sig.spectrum(a,'Max',5000);
+    c = sig.centroid(b)
+
+It should be noted however that the output variables (here `a`, `b` and `c`) are not actual data, but merely the description of the analytical process itself (they are instances of `sig.design` class). As such, each time one of this variable is called and the result displayed, the whole process is performed once again. For instance, if we add an additional operation:
+
+    d = aud.mfcc(c)
+The operations indicated in `a`, `b` and `c` are performed once again. This is due to technical optimisations, and in particular an optimised use of memory consumption.
+
+It is possible to force one operation to be performed once for good, by using the `eval` method. For instance:
+
+    b = b.eval
+The `eval` method output a cell array. The main data is the first element of this array, which can be obtained by using the following syntax:
+
+    b = b{1}
