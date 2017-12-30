@@ -6,7 +6,7 @@ The _MiningSuite_ requires _Matlab_ 7.6 (r2008a) or newer versions. However vers
 
 The _MiningSuite_ also requires that the _Signal Processing Toolbox_, one of the optional sub-packages of _Matlab_, be properly installed. But actually, a certain number of operators can adapt to the absence of this toolbox, and can produce more or less reliable results. But for serious use of the _MiningSuite_, we strongly recommend a proper installation of the _Signal Processing Toolbox_.
 
-To use the toolbox, simply add the folder `miningsuite` to your _Matlab_ path.
+To use the toolbox, simply add the folder _miningsuite_ to your _Matlab_ path.
 
 The list of operators available in the _MiningSuite_, stored in file `Contents.m`, can also be displayed by typing **`help miningsuite`** in _Matlab_.
 
@@ -23,6 +23,8 @@ Each operator is related to a particular data type: for instance, `sig.signal` i
 **`sig.signal('mysong.wav')`**
 
 The extension of the file should be indicated explicitly. `sig.signal('mysong')` would return an error.
+
+## Options
 
 Operations and options to be applied are indicated by particular keywords, expressed as arguments of the functions. 
 
@@ -69,7 +71,7 @@ And a graphical representation of the result is displayed in the figure.
 The execution of the command and the display of the result can be avoided, if necessary, by adding a semi-colon at the end of the command:
 **`sig.signal('mysong.wav');`**
 
-# Threading of data flow
+# Pipeline
 
 The result of one operation can be used for subsequent operations. For that purpose, it is better to store each result in a variable. 
 
@@ -97,11 +99,12 @@ it is possible to apply options related to that format in one or several subsequ
 which could more efficiently be written in one single line:
 **`a = sig.signal('mysong.wav','Center');`**
 
-# Higher-level operators with control of the low-level options
+## 'Mix' option
 
-Reversely, it is possible to call directly a operator of higher-level than `sig.signal` while still controlling some options related to `sig.signal` itself: namely `'Mix'` and `'Center'`. For instance:
-**`sig.filterbank('mysong.wav','Mix');`**
-performs the filterbank decomposition on the audio waveform that has been first mixed into a mono channel.
+By default, when calling `sig.signal` on a multi-channel file (such as a stereo audio file), the channels are considered separately in parallel. The `'Mix'` option in `sig.signal` forces the channels to be summed together.
+
+All other operators also accept the `'Mix'` option. If they are called with a file name as first input, the channels are first summed together. For instance:
+`sig.spectrum('ragtime.wav','Mix')`
 
 # Getting numerical data
 
