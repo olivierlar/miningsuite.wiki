@@ -19,6 +19,10 @@ To access other fields stored in your output object, use the `get` method.
 
 `get(...,'Sdata')` returns the sampling positions.
 
+`get(...,'Frate')` returns the frame rate.
+
+`get(...,'Flength')` returns the frame length.
+
 `get(...,'Fstarts')` returns the temporal position of the start of each successive frame.
 
 `get(...,'Fends')` returns the temporal position of the end of each successive frame.
