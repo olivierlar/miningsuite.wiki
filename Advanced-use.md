@@ -29,6 +29,6 @@ The operations indicated in `a`, `b` and `c` are performed once again. This is d
 It is possible to force one operation to be performed once for good, by using the `eval` method. For instance:
 
     b = b.eval
-The `eval` method output a cell array. The main data is the first element of this array, which can be obtained by using the following syntax:
+The `eval` method outputs a cell array. The main data is the first element of this array, which can be obtained by using the following syntax:
 
     b = b{1}
