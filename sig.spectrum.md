@@ -116,6 +116,7 @@ Music-theory transformations related to spectrum decomposition are available in 
 <br>
 <br>
 <h1>Accessible Output</h1>
+<a href=https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method'>Accessible using the `get` method.</a>
 
 <ul><li><code>phase</code>: the phase associated to each bin,</li></ul>
 
