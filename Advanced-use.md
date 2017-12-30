@@ -11,7 +11,17 @@ Alternatively, this can be written **`a.getdata`**
 
 ## get method
 
-To access other fields stored in your output object, use the `get` method. For instance, you can get the phase data from `sig.spectrum` by using the following syntax:
+To access other fields stored in your output object, use the `get` method. 
+
+### Fields available to all signal operators
+
+`get(...,'Sampling')` returns the sampling rate.
+
+More to come...
+
+### Fields specific to particular operators
+
+For instance, you can get the phase data from `sig.spectrum` by using the following syntax:
 
     s = sig.spectrum('ragtime.wav')
     p = get(s,'Phase')
