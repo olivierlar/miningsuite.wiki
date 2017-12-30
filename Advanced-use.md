@@ -19,6 +19,10 @@ To access other fields stored in your output object, use the `get` method.
 
 `get(...,'Sdata')` returns the sampling positions.
 
+`get(...,'Fstarts')` returns the temporal position of the start of each successive frame.
+
+`get(...,'Fends')` returns the temporal position of the end of each successive frame.
+
 More to come...
 
 ### Fields specific to particular operators
