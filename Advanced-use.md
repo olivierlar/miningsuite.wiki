@@ -16,7 +16,7 @@ To access other fields stored in your output object, use the `get` method. For i
     s = sig.spectrum('ragtime.wav')
     p = get(s,'Phase')
 
-The list of available fields are indicated at the end of the documentation of each operator. For the previous example, this is documented [here](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum#accessible-output).
+The list of available fields are indicated at the end of the documentation of each operator in a section called "Accessible output". For the previous example, this is documented [here](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum#accessible-output).
 
 # Design and evaluation
 
