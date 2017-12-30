@@ -15,7 +15,9 @@ To access other fields stored in your output object, use the `get` method.
 
 ### Fields available to all signal operators
 
-`get(...,'Sampling')` returns the sampling rate.
+`get(...,'Srate')` returns the sampling rate.
+
+`get(...,'Sdata')` returns the sampling positions.
 
 More to come...
 
