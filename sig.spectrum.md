@@ -24,10 +24,9 @@ We can also obtain for each frequency the actual phase position (i.e., the phase
 
 <br>
 <h1>Frame decomposition</h1>
-<code>sig.spectrum(…,'Frame',…)</code> performs first a frame decomposition, with by default a frame length of 50 ms and half overlapping. For the specification of other frame configuration using additional parameters, cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option'>this page</a>.
-<br>
-<br>
-<br>
+
+`sig.spectrum(…,'Frame',…)` performs first a frame decomposition, with by default a frame length of 50 ms and half overlapping. For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
+
 <h1>Parameters specification</h1>
 The range of frequencies, in Hz, can be specified by the options:<br>
 <br>
