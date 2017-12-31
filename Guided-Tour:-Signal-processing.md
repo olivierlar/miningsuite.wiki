@@ -61,7 +61,7 @@ e = sig.envelope('ragtime.wav')
 extracts the energy **envelope** from the audio waveform.
 
 ```
-ac = sig.autocor(e,'Max',5)
+ac = sig.autocor(e,'Max',2)
 ```
 computes autocorrelation function **on the envelope curve**.
 
@@ -71,7 +71,7 @@ sig.peaks(ac)
 detects **peaks** on the autocorrelation function.
 
 ```
-ac = sig.autocor(e,'Max',5,'FrameSize',3,'FrameHop',.5)
+ac = sig.autocor(e,'Max',2,'FrameSize',3,'FrameHop',.5)
 sig.peaks(ac)
 ```
 Same operation as before, but this time **computed frame by frame**, using a 3-second time window moving progressively with a 50% hop factor.
