@@ -8,6 +8,10 @@ sig.filterbank accepts as input data type either:
 
   * file name(s), `'Folder'` or `'Folders'` keywords, etc.
 
+# Frame decomposition
+
+`sig.filterbank('Frame',…)` performs a frame decomposition after filterbank decomposition, with by default a frame length of 500 ms and 10% overlapping. For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
+
 # Filterbank specification
 
 `sig.filterbank(…,'CutOff',`_f_`)` specifies a set of non-overlapping low-pass, band-pass and high- pass eliptic filters (Scheirer, 1998). The series of cut-off frequencies _f_ has to be specified as next parameter. **This parameter needs to be specified.**
