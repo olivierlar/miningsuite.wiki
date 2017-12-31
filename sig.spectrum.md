@@ -8,7 +8,7 @@ This decomposition is performed using a Fast Fourier Transform by the `sig.spect
 
 We can also obtain for each frequency the actual phase position (i.e., the phase of <i>Xk</i>), which indicates the exact position of each frequency component at the instant <i>t = 0</i>. If the result of the spectrum decomposition is s, the phase spectrum is obtained by using the command:<br>
 <br>
-<pre><code>s.phase<br>
+<pre><code>get(s,'Phase')<br>
 </code></pre>
 
 <br>
