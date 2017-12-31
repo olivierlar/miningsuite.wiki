@@ -11,16 +11,16 @@ We can also obtain for each frequency the actual phase position (i.e., the phase
 <pre><code>get(s,'Phase')<br>
 </code></pre>
 
-<br>
-<h1>Flowchart Interconnections</h1>
+# Flowchart Interconnections
 
-<code>sig.spectrum</code> accepts as input data type either:<br>
-<br>
-<ul><li><code>sig.signal</code> objects, where the waveform can be segmented (using <code>sig.segment</code>), decomposed into channels (using <code>sig.filterbank</code>), and/or decomposed into frames (using <code>sig.frame</code>);<p>
-</li><li>file name(s) or the <code>'Folder'</code> keyword;<p>
-</li><li>data in the onset detection curve category (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/aud.events'>aud.events</a>):<p>
-</li><li>fluxes (cf. SigFlux), frame-decomposed or not;<p>
-</li><li><code>sig.spectrum</code> frame-decomposed objects: by calling again <code>sig.spectrum</code> with the <code>'AlongBands'</code> option, Fourier transforms are computed this time on each temporal signal related to each separate frequency bin (or frequency band, cf. below).</li></ul>
+`sig.spectrum` accepts as input data type either:
+
+* `sig.signal` objects, where the waveform can be segmented (using `sig.segment`), decomposed into channels (using `sig.filterbank`), and/or decomposed into frames (using `sig.frame`);
+* file name(s) or the <code>'Folder'</code> keyword;<p>
+* data in the onset detection curve category (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/aud.events'>aud.events</a>):
+   * `sig.Envelope` objects, frame-decomposed or not;
+   * fluxes (cf. `sig.flux`), frame-decomposed or not;
+* <code>sig.spectrum</code> frame-decomposed objects: by calling again <code>sig.spectrum</code> with the <code>'AlongBands'</code> option, Fourier transforms are computed this time on each temporal signal related to each separate frequency bin (or frequency band, cf. below).</li></ul>
 
 <br>
 <h1>Frame decomposition</h1>
