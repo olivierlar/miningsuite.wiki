@@ -8,6 +8,8 @@ a = sig.input('ragtime.wav','Extract',0,3,'s')
 **loads** file 'ragtime.wav', **extracts** the first 3 seconds, and stores the result in variable `a`.
 Note that if you add a semi-colon (';') at the end, the operation is not performed but the data flow is simply designed.
 
+**!!WARNING: In upcoming release 0.10 (and current repository), sig.input is now called sig.signal**
+
 ```
 b = sig.spectrum(a,'Power')
 ```
