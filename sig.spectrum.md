@@ -38,7 +38,6 @@ The list of possible window arguments can be found in the <i>window</i> document
 </code></pre>
 
 Default value: <i>w</i> = <code>'Hamming'</code>, the Hamming window being a particular good window for Fourier Transform.<p>
-</li><li><code>sig.spectrum(…,'NormalInput')</code> normalizes the waveform between 0 and 1 before computing the Fourier Transform.<p>
 </li><li><code>sig.spectrum(…,'Phase','No')</code> does not compute the related FFT phase. The FFT phase is not computed anyway whenever another option that will make the phase information irrelevant (such as <code>'Log','dB'</code>, etc.) is specified.<br>
 
 <br>
