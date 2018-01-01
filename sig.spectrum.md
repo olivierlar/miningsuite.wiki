@@ -115,8 +115,10 @@ Music-theory transformations related to spectrum decomposition are available in 
 <h1>Accessible Output</h1>
 <a href=https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method'>Accessible using the `get` method.</a>
 
-<ul><li><code>phase</code>: the phase associated to each bin,</li></ul>
+* `'Frequency'`: the frequency (in Hz.) associated to each bin (same as `'Xdata'`),
 
-<ul><li><code>power</code>: whether the spectrum has been squared (1) or not (0),</li></ul>
+* `'Phase'`: the phase associated to each bin,
 
-<ul><li><code>log</code>: whether the spectrum is in log-scale (1) or in linear scale (0).
+* `'Power'`: whether the spectrum has been squared (1) or not (0),
+
+* `'Log'`: whether the spectrum is in log-scale (1) or in linear scale (0).
