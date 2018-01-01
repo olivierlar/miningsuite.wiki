@@ -27,6 +27,8 @@ To access other fields stored in your output object, use the `get` method.
 
 `get(...,'Fends')` returns the temporal position of the end of each successive frame.
 
+`get(...,'Xdata')` returns the successive positions stored in the `'element'` dimension.
+
 More to come...
 
 ### Fields specific to particular operators
