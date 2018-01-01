@@ -17,10 +17,10 @@ We can also obtain for each frequency the actual phase position (i.e., the phase
 
 * `sig.Signal` objects, where the waveform can be segmented (using `sig.segment`), decomposed into channels (using `sig.filterbank`), and/or decomposed into frames (using `sig.frame`);
 * file name(s) or the <code>'Folder'</code> keyword;<p>
-* data in the onset detection curve category (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/aud.events'>aud.events</a>):
+* data in the onset detection curve category (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/aud.events'>`aud.events`</a>):
    * `sig.Envelope` objects, frame-decomposed or not;
    * fluxes (cf. `sig.flux`), frame-decomposed or not;
-* `sig.Spectrum` frame-decomposed objects, with frequency redistributed into bands (`'Mel'`, `'Bark'`, cf. below): by calling again `sig.spectrum` with the `'AlongBands'` option, Fourier transforms are computed this time on each temporal signal related to each separate band.
+* `sig.Spectrum` frame-decomposed objects, with frequency redistributed into bands (`'Mel'`, `'Bark'`, cf. [`aud.spectrum`](https://github.com/olivierlar/miningsuite/wiki/aud.spectrum)): by calling again `sig.spectrum` with the `'AlongBands'` option, Fourier transforms are computed this time on each temporal signal related to each separate band.
 
 <h1>Frame decomposition</h1>
 
