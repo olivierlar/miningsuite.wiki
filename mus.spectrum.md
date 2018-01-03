@@ -1,4 +1,4 @@
-This operations is a specialisation of the general signal processing operator [sig.spectrum](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum) focused on music-theory.
+This operator is a specialisation of the auditory modelling operator [aud.spectrum](https://github.com/olivierlar/miningsuite/wiki/aud.spectrum) focused on music-theory.
 
 # Resonance curve
 
