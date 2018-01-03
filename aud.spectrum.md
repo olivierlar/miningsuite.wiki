@@ -1,4 +1,4 @@
-This operations is a specialisation of the general signal processing operator [sig.spectrum](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum) focused on auditory models.
+This operator is a specialisation of the general signal processing operator [sig.spectrum](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum) focused on auditory models.
 
 # Flowchart Interconnections
 
@@ -36,6 +36,10 @@ The Mel-scale transformation requires a sufficient frequency resolution of the s
 
 aud.spectrum(…,'Resonance') multiplies the spectrum curve with a fluctuation strength resonance curve (Fastl 1982) that emphasizes pulsations that are more easily perceived.
 <p></li></ul></li></ul>
+
+# Music-theory based model
+
+Music-theory transformations related to spectrum decomposition are available in <a href='https://github.com/olivierlar/miningsuite/wiki/mus.spectrum'>`mus.spectrum`</a>.
 
 # Accessible Output
 
