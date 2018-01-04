@@ -42,4 +42,6 @@ Music-theory transformations related to spectrum decomposition are available in 
 
 # Accessible Output
 
-Same as in <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>.
+Besides those available in <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>sig.spectrum</a>:
+
+* `'Scale'`:  whether the frequency scale has been redistributed into mels (`'Mel bands'`), barks (`'Bark bands'`), or not redistributed at all (`'Frequency'`)
