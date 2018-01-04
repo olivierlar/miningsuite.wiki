@@ -34,8 +34,7 @@ The Mel-scale transformation requires a sufficient frequency resolution of the s
 
 # Resonance curve
 
-aud.spectrum(…,'Resonance') multiplies the spectrum curve with a fluctuation strength resonance curve (Fastl 1982) that emphasizes pulsations that are more easily perceived.
-<p></li></ul></li></ul>
+`aud.spectrum(…,'Resonance')` multiplies the spectrum curve with a fluctuation strength resonance curve (Fastl 1982) that emphasizes pulsations that are more easily perceived.
 
 # Music-theory based model
 
