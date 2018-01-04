@@ -31,6 +31,8 @@ To access other fields stored in your output object, use the `get` method.
 
 `get(...,'Xname')` describes the type of the values stored in the `'element'` dimension.
 
+`get(...,'Ydata')` returns the actual data in Matlab format.
+
 More to come...
 
 ### Fields specific to particular operators
