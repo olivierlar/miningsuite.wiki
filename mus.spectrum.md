@@ -3,8 +3,8 @@ This operator is a specialisation of the auditory modelling operator [aud.spectr
 # Resonance curve
 
 `mus.spectrum(…,'Resonance',`_r_`)` multiplies the spectrum curve with a resonance curve that emphasizes pulsations that are more easily perceived. Two resonance curves are available:
-* _r_ = `'ToiviainenSnyder'` (Toiviainen & Snyder 2003), default choice if 'Resonance' keyword used. Designed for onset detection (cf. mus.tempo),
-* _r_ = `'Fluctuation'` : corresponds to the fluctuation strength curve (Fastl 1982) used when calling aud.spectrum(..., 'Resonance').<p></li></ul></li></ul>
+* _r_ = `'ToiviainenSnyder'` (Toiviainen & Snyder 2003), default choice if `'Resonance'` keyword used. Designed for onset detection (cf. mus.tempo),
+* _r_ = `'Fluctuation'` : corresponds to the fluctuation strength curve (Fastl 1982) used when calling `aud.spectrum(..., 'Resonance')`.
 
 # Spectrum decomposition into cents
 
