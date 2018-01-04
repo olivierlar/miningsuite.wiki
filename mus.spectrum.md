@@ -35,4 +35,7 @@ Particular default is set for the following parameter:
 
 # Accessible Output
 
-Same as in [sig.spectrum](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum).
+Same as <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>aud.spectrum</a>:
+
+* `'Scale'` also mentions whether the frequency scale has been redistributed into cents (`'cents'`) and collapsed 
+(`'cents (collapsed)'`)
