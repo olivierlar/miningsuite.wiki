@@ -44,5 +44,8 @@ In this case, the phase of the spectrum is not computed.<br>
 </li><li><code>sig.cepstrum(…,'Complex')</code> computes the cepstrum using the complex spectrum. By default, the cepstrum is computed from the spectrum amplitude only.</li></ul>
 
 # Accessible Output
+[Accessible using the `get` method.](https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method)
 
-<ul><li><code>Phase</code>: the phase related to the magnitude.
+* `'Phase'`: the phase associated to each bin (only if `'Complex'` option is used)
+
+* To obtain the frequency or quefrency values associated to each bin, we recommend using `'Xdata'`, and using also `'Xname'` to check if those values are of type `'Frequency'` or `'Quefrency'`
