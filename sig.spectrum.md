@@ -109,11 +109,10 @@ Auditory models related spectrum decomposition are available in <a href='https:/
 <br>
 <h1>Music-theory based model</h1>
 
-Music-theory transformations related to spectrum decomposition are available in <a href='https://github.com/olivierlar/miningsuite/wiki/mus.spectrum'>`mus.spectrum`</a>.<br>
-<br>
-<br>
-<h1>Accessible Output</h1>
-<a href=https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method'>Accessible using the `get` method.</a>
+Music-theory transformations related to spectrum decomposition are available in <a href='https://github.com/olivierlar/miningsuite/wiki/mus.spectrum'>`mus.spectrum`</a>.
+
+# Accessible Output
+[Accessible using the `get` method.](https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method)
 
 * `'Frequency'`: the frequency (in Hz.) associated to each bin (same as `'Xdata'`),
 
