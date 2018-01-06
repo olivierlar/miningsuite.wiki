@@ -28,7 +28,7 @@ Hence when the lag <i>j</i> corresponds to a period of the signal, the signal is
 
 # Frame decomposition
 
-<code>sig.autocor(…,'Frame',…)</code> performs first a frame decomposition, with by default a frame length of 50 ms and half overlapping. For the specification of other frame configuration using additional parameters, cf. the previous SigFrame vs. 'Frame' section.<br>
+<code>sig.autocor(…,'Frame',…)</code> performs first a frame decomposition, with by default a frame length of 50 ms and half overlapping.  For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
 
 # Parameters specification
 
