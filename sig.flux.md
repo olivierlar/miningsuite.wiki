@@ -34,14 +34,14 @@ sig.flux(c)
 # Flowchart Interconnections
 
 <code>sig.flux</code> usually accepts either:<br>
-<ul><li><code>sig.spectrum</code> frame-decomposed objects.<p>
-</li><li><code>sig.input</code> objects, where the audio waveform can be segmented (using <code>sig.segment</code>), decomposed into channels (using <code>sig.filterbank</code>). The audio waveform is decomposed into frames if it was not decomposed yet. If the input is a <i>sig.input</i> object, the default flux is a spectral flux: i.e., the audio waveform is passed to the <i>sig.spectrum</i> operator before being fed into <i>sig.flux</i>.<p>
+<ul><li><code>sig.Spectrum</code> frame-decomposed objects.<p>
+</li><li><code>sig.Signal</code> objects, where the audio waveform can be segmented (using <code>sig.segment</code>), decomposed into channels (using <code>sig.filterbank</code>). The audio waveform is decomposed into frames if it was not decomposed yet. If the input is a <I>sig.Signal</i> object, the default flux is a spectral flux: i.e., the audio waveform is passed to the <i>sig.spectrum</i> operator before being fed into <i>sig.flux</i>.<p>
 </li><li>file name(s) or the <code>'Folder'</code> keyword: same behavior as for <code>sig.input</code> objects;<p>
-</li><li><code>sig.autocor</code> frame-decomposed objects;<p>
-</li><li><code>sig.cepstrum</code> frame-decomposed objects;<p>
-</li><li><code>sig.mfcc</code> frame-decomposed objects;<p>
-</li><li><code>sig.chromagram</code> frame-decomposed objects;<p>
-</li><li><code>sig.keystrength</code> frame-decomposed objects.</li></ul>
+</li><li><code>sig.Autocor</code> frame-decomposed objects;<p>
+</li><li><code>sig.Cepstrum</code> frame-decomposed objects;<p>
+</li><li><code>sig.Mfcc</code> frame-decomposed objects;<p>
+</li><li><code>sig.Chromagram</code> frame-decomposed objects;<p>
+</li><li><code>sig.Keystrength</code> frame-decomposed objects.</li></ul>
 
 # Frame decomposition
 
