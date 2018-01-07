@@ -50,7 +50,7 @@ sig.flux(c)
 # Parameters specification
 
 <ul><li><code>sig.flux(</code><i>x</i><code>,'Dist',</code><i>d</i><code>)</code> specifies the distance between successive frames, among the list of distances available in pdist (cf. <code>help pdist</code>). Default distance: <code>'Euclidean'</code>.<p>
-</li><li><code>sig.flux(…,'Inc')</code>: Only positive difference between frames are summed, in order to focus on increase of energy solely. If toggled on, <code>'Dist'</code> parameter can only accept <code>'Euclidean'</code>, <code>'Cosine'</code> or 'City'`.<p>
+</li><li><code>sig.flux(…,'Inc')</code>: Only positive difference between frames are summed, in order to focus on increase of energy solely. If toggled on, <code>'Dist'</code> parameter can only accept <code>'Euclidean'</code> or <code>'City'</code>.<p>
 </li><li><code>sig.flux(…,'Complex')</code>, for spectral flux, combines the use of both energy and phase information (Bello et al, 2004).<p></li></ul>
 
 # Auditory model
