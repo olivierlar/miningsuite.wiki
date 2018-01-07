@@ -17,4 +17,6 @@ Resonance curves <code>'ToiviainenSnyder'</code> (left) and <code>'vanNoorden'</
 
 # Accessible Output
 
-Same as in [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor).
+Besides those available in [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor):
+
+* `'Resonance'`: indicates the resonance curve that has been applied, or empty string if no resonance curve has been applied.
