@@ -98,11 +98,10 @@ See the figure below for an example of enhanced autocorrelation when computing t
 Music-theory representation of autocorrelation function is available in <a href='https://github.com/olivierlar/miningsuite/wiki/mus.autocor'>mus.autocor</a>.
 
 # Accessible Output
+[Accessible using the `get` method.](https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method)
 
-Specific fields:<br>
-<ul><li><code>'Coeff'</code>: the autocorrelation coefficients (same as <code>'Data'</code>),<p>
-</li><li><code>'Lag'</code>: the lags (same as <code>'Pos'</code>),<p>
-</li><li><code>'FreqDomain'</code>: whether the lags are in s. (0) or in Hz. (1),<p>
-</li><li><code>'OfSpectrum'</code>: whether the input is a temporal signal (0), or a spectrum (1),<p>
-</li><li><code>'Window'</code>: contains the complete envelope signal used for the windowing,<p>
-</li><li>`'Resonance': indicates the resonance curve that has been applied, or empty string if no resonance curve has been applied.
+* To obtain the lag or frequency values associated to each bin, we recommend using `'Xdata'`, and using also `'FreqDomain'` to check if those values are lags (`'FreqDomain'` = 0) or frequencies (`'FreqDomain'` = 1)
+
+* `'OfSpectrum'`: whether the input is a temporal signal (0), or a spectrum (1)
+
+* `'Window'`: contains the complete envelope signal used for the windowing
