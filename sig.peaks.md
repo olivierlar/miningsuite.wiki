@@ -33,9 +33,6 @@ If _x_ is a frame-decomposed matrix, peaks are represented by crosses:
 <ul><li><i>i</i> = <code>'', 'no', 'off', 0</code>: no interpolation<br>
 </li><li><i>i</i> = <code>'Quadratic'</code>: quadratic interpolation. (default value).<p>
 </li></ul></li><li><code>sig.peaks(…,'Reso',</code><i>r</i><code>)</code> removes peaks whose abscissa distance to one or several higher peaks is lower than the threshold <i>r</i>. By default, out of two conflicting peaks, the higher peak remains. If the keyword <code>'First'</code> is added, the peak with lower abscissa value remains instead.<p>
-</li><li><code>sig.peaks(…,'Pref',</code><i>c</i><code>,</code><i>std</i><code>)</code> indicates a region of preference for the peak picking, centered on the abscissa value <i>c</i>, with a standard deviation of <i>std</i>.<p>
-</li><li><code>sig.peaks(…,'Nearest',</code><i>t</i><code>,</code><i>s</i><code>)</code> takes the peak nearest a given abscissa values <i>t</i>. The distance is computed either on a linear scale (<i>s</i> = <code>'Lin'</code>) or logarithmic scale (<i>s</i> = <code>'Log'</code>). When using the <code>'Nearest'</code> option, only one peak is extracted.<p>
-The <code>'Total'</code> parameter can then be used to indicate the number of peaks to preselect before the <code>'Nearest'</code> selection. If <code>'Total'</code> was still set to 1, it is then ignored – i.e., forced to Inf – in order to preselect all possible peaks.<p>
 </li><li><code>sig.peaks(…,'Normalize',</code><i>n</i><code>)</code> specifies whether frames are normalized globally or individually.<br>
 <ul><li><i>n</i> = <code>'Global'</code> normalizes across the whole frames (as well as across the whole segments) of each audio file from 0 to  1 (default choice).<br>
 </li><li><i>n</i> = <code>'Local'</code>: normalizes each segment, each frame, from 0 to 1 separately.<p></li></ul></ul>
