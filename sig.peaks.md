@@ -17,9 +17,9 @@ If _x_ is a frame-decomposed matrix, peaks are represented by crosses:
 
 <ul><li><code>sig.peaks(…,'Total',</code><i>m</i><code>)</code>: only the <i>m</i> highest peaks are selected. If <i>m = Inf</i>, no limitation of number of peaks. Default value: <i>m = Inf</i><p>
 </li><li>Border effects can be specified:<br>
-<ul><li><code>sig.peaks(…,'NoBegin')</code> does not consider the first sample as a possible peak candidate.<br>
-</li><li><code>sig.peaks(…,'NoEnd')</code> does not consider the last sample as a possible peak candidate.<p>
-</li></ul></li><li><code>sig.peaks(…,'Order',</code><i>o</i><code>)</code> specifies the ordering of the peaks.<br>
+<ul><li><code>sig.peaks(…,'NoBegin')</code> does not consider the first sample as a possible peak candidate. If a <code>'Contrast'</code> parameter <i>cthr</i> is specified (cf. below), we will not consider either the first local maximum if the difference of amplitude with the beginning of the curve is below <i>cthr</i>.<br>
+</li><li><code>sig.peaks(…,'NoEnd')</code> does not consider the last sample as a possible peak candidate. If a <code>'Contrast'</code> parameter <i>cthr</i> is specified (cf. below), we will not consider either the last local maximum if the difference of amplitude with the end of the curve is below <i>cthr</i>.<p>
+</li></ul></li><li><code>sig.peaks(…,'Order',</code><i>o</i><code>)</code> specifies the ordering of the peaks.  <br>
 <ul><li><i>o</i> = <code>'Amplitude'</code> orders the peaks from highest to lowest (Default choice.)<br>
 </li><li><i>o</i> = <code>'Abscissa'</code> orders the peaks along the abscissa axis.<p>
 </li></ul></li><li><code>sig.peaks(…,'Valleys')</code> detects valleys (local minima) instead of peaks.<p>
