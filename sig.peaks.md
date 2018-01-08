@@ -8,7 +8,7 @@ If _x_ is a curve, peaks are represented by red circles:
 
 ![https://miningsuite.googlecode.com/svn/wiki/SigPeaks_ex1.png](https://miningsuite.googlecode.com/svn/wiki/SigPeaks_ex1.png)
 
-If _x_ is a frame-decomposed matrix, peaks are represented by white crosses:
+If _x_ is a frame-decomposed matrix, peaks are represented by crosses:
 
 ![https://miningsuite.googlecode.com/svn/wiki/SigPeaks_ex2.png](https://miningsuite.googlecode.com/svn/wiki/SigPeaks_ex2.png)
 
