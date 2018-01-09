@@ -37,21 +37,6 @@ If _x_ is a frame-decomposed matrix, peaks are represented by crosses:
 <ul><li><i>n</i> = <code>'Global'</code> normalizes across the whole frames (as well as across the whole segments) of each audio file from 0 to  1 (default choice).<br>
 </li><li><i>n</i> = <code>'Local'</code>: normalizes each segment, each frame, from 0 to 1 separately.<p></li></ul></ul>
 
-<ul><li>￼<code>sig.peaks(…,'Only')</code>, keeps from the original curve only the data corresponding to the peaks, and zeroes the remaining data.<p>
-<pre><code> sig.peaks(ac,'Only')<br>
-</code></pre></li></ul>
-
-<img src='https://miningsuite.googlecode.com/svn/wiki/SigPeaks_ex7.png' />
-
-<ul><li><code>sig.peaks(…,'Track',</code><i>t</i><code>)</code>, where the input is some frame-decomposed vectorial data – such as spectrogram, for instance –, tracks peaks along time using McAulay & Quatieri's (1986) method: lines are drawn between contiguous temporal series of peaks that are sufficiently aligned. If a value <i>t</i> is specified, the variation between successive frames is tolerated up to <i>t</i>, expressed using the abscissae unit. For instance, the figure below shows the result (zoomed) of the following commands:<p>
-<pre><code> s=sig.spectrum('trumpet','Frame');<br>
-   sig.peaks(s,'Track', 25)<br>
-</code></pre></li></ul>
-
-<img src='https://miningsuite.googlecode.com/svn/wiki/SigPeaks_ex8.png' />
-
-<ul><li><code>sig.peaks(…,'CollapseTracks',</code><i>ct</i><code>)</code>, collapses tracks into one single track, and remove small track transitions, of length shorter than <i>ct</i> samples. Default value: <i>ct</i> = 7.</li></ul>
-
 <br>
 <h1>Accessible Output</h1>
 
