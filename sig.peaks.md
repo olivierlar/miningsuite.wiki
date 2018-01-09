@@ -40,22 +40,14 @@ If _x_ is a frame-decomposed matrix, peaks are represented by crosses:
 <br>
 <h1>Accessible Output</h1>
 
-cf. §5.2 for an explanation of the use of the get method. Specific fields:<br>
+[Accessible using the `get` method.](https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method)
 <br>
-<ul><li><code>'PeakPos'</code>: the abscissae position of the detected peaks, in sample index,</li></ul>
+<ul><li><code>'PeakIndex'</code>: the abscissae position of the detected peaks, in sample index</li></ul>
 
-<ul><li><code>'PeakPosUnit'</code>: the abscissae position of the detected peaks, in the default abscissae representation,</li></ul>
+<ul><li><code>'PeakPost'</code>: the abscissae position of the detected peaks, in the default abscissae representation</li></ul>
 
-<ul><li><code>'PeakPrecisePos'</code>: a more precise estimation of the abscissae position of the detected peaks computed through interpolation, in the default abscissae representation,</li></ul>
+<ul><li><code>'PeakPrecisePos'</code>: a more precise estimation of the abscissae position of the detected peaks computed through interpolation, in the default abscissae representation</li></ul>
 
-<ul><li><code>'PeakVal'</code>: the ordinate values associated to the detected peaks,</li></ul>
+<ul><li><code>'PeakVal'</code>: the ordinate values associated to the detected peaks</li></ul>
 
-<ul><li><code>'PeakPreciseVal'</code>: a more precise estimation of the ordinate values associated to the detected peaks, computed through interpolation,</li></ul>
-
-<ul><li><code>'PeakMode'</code>: the mode values associated to the detected peaks,</li></ul>
-
-<ul><li><code>'TrackPos'</code>: the abscissae position of the peak tracks, in sample index,</li></ul>
-
-<ul><li><code>'TrackPosUnit'</code>: the abscissae position of the peak tracks, in the default abscissae representation,</li></ul>
-
-<ul><li><code>'TrackVal'</code>: the ordinate values of the peak tracks.
+<ul><li><code>'PeakPreciseVal'</code>: a more precise estimation of the ordinate values associated to the detected peaks, computed through interpolation</li></ul>
