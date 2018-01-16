@@ -14,7 +14,7 @@ Here is an example of audio file with its envelope:<p>
 
 
 <br>
-<h2>Flowchart Interconnections</h2>
+<h1>Flowchart Interconnections</h1>
 
 <code>sig.envelope</code> accepts as input data type either:<br>
 <ul><li><code>sig.signal</code> objects, where the audio waveform can be segmented (using <code>sig.segment</code>) and/or decomposed into channels (using <code>sig.filterbank</code>),<p>
@@ -22,11 +22,16 @@ Here is an example of audio file with its envelope:<p>
 </li><li>any scalar object (i.e., where there is one numerical value associated to each successive frame, such as <i>sig.flux, sig.novelty</i>, etc.): in this case, the mirscalar object is simply converted into a <code>sig.envelope</code> object. The advantages of this operation is that the resulting <i>sig.envelope</i> can be further decomposed into frames, which would not have been possible using the mirscalar object as it is already decomposed into frames.</li></ul>
 
 <br>
-<h2>Parameters Specification</h2>
+<h1>Frame decomposition</h1>
+
+`sig.spectrum(…,'Frame',…)` performs a frame decomposition of the resulting envelope curve, with by default a frame length of 1 s and half overlapping. For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
+
+<br>
+<h1>Parameters Specification</h1>
 
 The envelope extraction is based on two alternate strategies: either based on a filtering of the signal (<code>'Filter'</code> option, used by default), or on a decomposition into frames via a spectrogram computation (<code>'Spectro'</code> option). Each of these strategies accepts particular options:<br>
 <br>
-<h3><code>'Filter'</code></h3>
+<h2><code>'Filter'</code></h2>
 
 <code>sig.envelope(…,'Filter')</code> extract the envelope through a filtering of the signal. <b>(Default method.)</b>
 
@@ -62,14 +67,14 @@ If the signal is in the real domain, the next step consists in a full-wave recti
 
 Alternatively, any sampling rate <i>r</i> (in Hz) can be specified using the post-processing option <code>'Sampling'</code>.
 
-<h3><code>'Spectro'</code></h3>
+<h2><code>'Spectro'</code></h2>
 
 <code>sig.envelope(…,'Spectro')</code> extracts the envelope through the computation of a power spectrogram, with frame size 100 ms, hop factor 10% and the use of Hanning windowing:<br>
 <pre><code>sig.spectrum(…,'Frame',.1,'s',.1,'/1','Window','hanning',b,'Power')<br>
 </code></pre>
 Each frequency (or band) is considered as a specific channel of a multichannel representation. As such, channels can be summed back using `sig.sum` (cf. <a href='https://github.com/olivierlar/miningsuite/wiki/sig.sum'>sig.sum</a>).
 
-<ul><li><code>sig.envelope(…,’Frame’,fl,fh)</code> modifies the default frame configuration, where fl is the length is seconds and fh the hop factor as a value from 0 to 1.</li></ul>
+<ul><li><code>sig.envelope(…,’SpectroFrame’,fl,fh)</code> modifies the default frame configuration, where fl is the length is seconds and fh the hop factor as a value from 0 to 1.</li></ul>
 
 <ul><li><code>sig.envelope(…,'UpSample',</code><i>N</i><code>)</code> upsamples by a factor <i>N</i> > 1, where <i>N</i> is an integer. Default value if <code>'UpSample'</code> called: <i>N</i> = 2</li></ul>
 
@@ -81,7 +86,7 @@ Each frequency (or band) is considered as a specific channel of a multichannel r
 
 
 <br>
-<h2>Post-processing options</h2>
+<h1>Post-processing options</h1>
 
 Different operations can be performed on the envelope curve:<br>
 <br>
@@ -125,12 +130,12 @@ Different operations can be performed on the envelope curve:<br>
 <ul><li><code>sig.envelope(…,‘Gauss’,</code><i>o</i><code>)</code> smooths the envelope using a gaussian of standard deviation <i>o</i> samples. The default value when the option is toggled on: <i>o</i> = 30</li></ul>
 
 <br>
-<h2>Auditory model</h2>
+<h1>Auditory model</h1>
 
 Auditory modelling of envelope extraction is available in <a href='https://github.com/olivierlar/miningsuite/wiki/aud.envelope'>aud.envelope</a>.<br>
 <br>
 <br>
-<h2>Accessible Output</h2>
+<h1>Accessible Output</h1>
 <a href=https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method'>Accessible using the 'get' method.</a>
 <br>
 </li><li><code>log</code>: whether the envelope has been logged using the <code>'Log'</code> option (1) or not (0),<p>
