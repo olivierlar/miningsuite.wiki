@@ -8,7 +8,7 @@ The global amplitude of the signal _x_ can be computed simply by taking the root
 
 * `sig.input` objects, where the audio waveform can be segmented (using `sig.segment`), decomposed into channels (using `sig.filterbank`), and/or decomposed into frames (using `sig.frame`),<p>
 * file name(s) or the `'Folder'` keyword,<p>
-* other vectorial objects, such as `sig.spectrum`, are accepted as well.
+* other objects, such as `sig.Spectrum`, are accepted as well.
 
 The following command orders the computation of the RMS related to a given audio file:
 `sig.rms('ragtime')`
@@ -30,3 +30,7 @@ https://miningsuite.googlecode.com/svn/wiki/SigRms_ex1.png
 We can note that this energy curve is very close to the envelope:
 
 https://miningsuite.googlecode.com/svn/wiki/SigRms_ex2.png
+
+# Options
+
+`sig.rms(…,'Median')` replaces the mean by the median, corresponding to what could be called a “root-median-square”.
