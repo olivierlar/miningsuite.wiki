@@ -15,7 +15,7 @@ s=aud.spectrum(…,'Frame',.023,'s',hr,'Hz','Power','Terhardt',b,'Mask','dB')
 
 where _b_ is either `'Bark'` or `'Mel`'.
 
-2. Then a FFT is computed on each band:*
+2. Then a FFT is computed on each band:
 * Frequencies range from 0 to m Hz, where m is set by default to 10 Hz can be controlled by a `'Max'` option:<br>`aud.fluctuation(…,'Max',`_m_`)`<p>
 * The frequency resolution of the FFT mr is set by default to .01 Hz and can also be controlled by a `'MinRes'` option:<br>`aud.fluctuation(…,'MinRes',`_mr_`)`<p>
 * The amplitude modulation coefficients are weighted based on the psychoacoustic model of the fluctuation strength (Fastl, 1982).
@@ -28,7 +28,7 @@ f=aud.spectrum(s,'AlongBands','Max',m,'MinRes',mr,'Window',0,…
 
 We can see in the matrix the rhythmic periodicities for each different Bark band.
 
-3. `aud.fluctuation(…,'Summary')`* subsequently sums the resulting spectrum across bands, leading to a spectrum summary, showing the global repartition of rhythmic periodicities:
+3. `aud.fluctuation(…,'Summary')` subsequently sums the resulting spectrum across bands, leading to a spectrum summary, showing the global repartition of rhythmic periodicities:
 `
 sig.sum(f)
 `
@@ -38,8 +38,8 @@ sig.sum(f)
 
 `aud.fluctuation` accepts as input data type either:
 * `sig.Spectrum` frame-decomposed objects (i.e., spectrograms),<p>
-* `sig.signal` objects, where the audio waveform can be segmented (using `sig.segment`). The audio waveform is decomposed into frames if it was not decomposed yet.<p>
-* file name(s) or the `'Folder'` keyword: same behavior than for `sig.signal` objects.
+* `sig.Signal` objects, where the audio waveform can be segmented (using `sig.segment`). The audio waveform is decomposed into frames if it was not decomposed yet.<p>
+* file name(s) or the `'Folder'` keyword: same behavior than for `sig.Signal` objects.
 
 # Frame decomposition
 
