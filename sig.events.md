@@ -17,9 +17,9 @@ The onset detection curve can be computed in various ways:
   * ‘Inc’ (toggled on by default here),
   * ‘Halfwave’ (toggled on by default here),
   * ‘Complex’ (toggled off by default as usual),
-  * ‘Median’ (toggled on by default here, with same default parameters than in mirflux)
+  * ‘Median’ (toggled on by default here, with same default parameters than in sig.flux)
 
-Whatever the chosen method, the detection curve is finally converted into an envelope (using sigenvelope), and further operations are performed in this order:
+Whatever the chosen method, the detection curve is finally converted into an envelope (using sig.envelope), and further operations are performed in this order:
 * 'Center' (performed if 'Center' was specified while calling sig.events).
 * 'Normal' (always performed by default).
 
