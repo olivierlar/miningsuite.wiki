@@ -11,7 +11,6 @@ The onset detection curve can be computed in various ways:
   * or the ‘Filter’ option: Related options in mirenvelope can be specified: ‘FilterType’, ‘Tau’, ‘CutOff’, ’PreDecim’, ‘Hilbert’ with same default value than for mirenvelope.
     * `sig.events(..., ‘PreSilence’)` adds further silence at the beginning of the audio sequence.
     * `sig.events(..., ‘PostSilence’)` adds further silence at the end of the audio sequence.
-  * `sig.events(..., ‘Sum’, ‘off’)` toggles off the channel summation (sig.sum) that is performed by default.
   * Other available options, related to sig.envelope: ‘HalfwaveCenter’, ‘Log’, ‘MinLog’, ‘Power’, ‘Diff’, ‘HalfwaveDiff’, ‘Center’, ‘Smooth’, ‘PostDecim’, ‘Sampling’, ‘UpSample’, all with same default as in sig.envelope. In addition, sig.envelope’s ‘Normal’ option can be controlled as well, with a default set to 1.
 * `sig.events(..., ‘SpectralFlux’)` computes a spectral flux. Options related to sig.flux can be passed here as well: 
   * ‘Inc’ (toggled on by default here),
