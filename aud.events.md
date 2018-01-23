@@ -63,6 +63,46 @@ Options associated to the mirpeaks function can be specified as well. In particu
 * aud.events(..., ‘Threshold’, t) with default value here t = 0.
 * aud.events(..., ‘Single’) selects only the highest peak.
 
+# Attack and decay
+
+The `'Attack'` and `'Decay'` options estimate the beginning and end of the attack and decay phases of each event.
+
+* `aud.events(..., 'Attack', `_meth_`)` (or `'Attacks',` _meth_) detects attack phases using the method _meth_, which can be either `'Derivate'` (default) or `'Effort'`.
+
+```
+aud.events('pianoA4.wav', 'Attacks')
+```
+
+The `'Derivate'` method works as follows:
+   * A _slow_ detection curve is computed in order to find the events, defined here as the local maxima in the curve. More precisely, for each event we only consider the local minimum preceding the local maximum: it gives a rough estimation of the onset time of the note. This curve is computed using the method chosen by the user (`'Spectro'` (default), `'Filter'`, etc.) and with other options set by default (for instance fl = .1 s., fh = .1 for the `'Spectro'` method) but with `'PreSilence'` and `'PostSilence'` options set as specified by the user.
+
+   * A _fast_ detection curve is computed in order to find the first local maximum of each note, and to estimate precisely the attack phase. This is this curve that can be controlled by the options when calling `aud.events`, with some changes in the default parameters:
+      * If the method `'Spectro'` (default) is chosen, the default frame sizes are this time fl = .03 s. and fh = .02 (Nymoen et al. 2017).
+      * If the chosen method is `'Filter'` instead, the default `'FilterType'` is set to `'Butter'`, the `'FilterBank'` option is turned off and the `'Hilbert'` transform is turned on.
+
+   * The attack phase is searched for in the temporal region between the onset time (given by the slow curve) and the first local maximum (given by the fast curve). More precisely, in order to reject any low-amplitude peak preceding the attack phase, the search for the attack phase starts at the earliest temporal position where the amplitude of the curve is at 20% of the amplitude of the local maximum.
+
+   * The _onset_ time, where the attack phase begins, is set at the instant where the rate of the curve (i.e., the value of the first derivate of the curve) is _o_% the maximal rate of the curve in the attack phase, where _o_ is set by default to 10%, but can be modified using the parameter `'OnsetThreshold'` (expressed as a value between 0 and 1).
+
+   * The _attack_ time, where the attach phase ends, is set at the instant where the rate of the curve is _a_% the maximal rate of the curve in the attack phase, where _a_ is set by default to 7.5%, but can be modified using the parameter `'AttackThreshold'` (expressed as a value between 0 and 1).
+
+The `'Effort'` method comes from _Timbre Toolbox_ (Peeters et al., 2011). The parameter `'Alpha'`, by default set to 3.75, controls the multiplicative effort ratio. To get the same results as in _Timbre Toolbox_, use the following options:
+```
+aud.events(…, ‘Attack’, ‘Effort’, ‘Filter’, ‘CutOff’, 5, ‘Down’, 0, ‘Alpha’, 3)
+```
+
+* `aud.events(..., ‘Decay’, `_r_`)` (or `'Decays'`) detects decay phases, using the `'Derivate'` method.
+
+```
+aud.events(‘pianoA4.wav’, ‘Decays’)
+```
+
+   * The decay phase is searched for in the temporal region between the last local maximum (given by the fast curve) and the offset time (given by the slow curve). More precisely, in order to reject any low-amplitude peak succeeding the decay phase, the search for the decay phase starts at the latest temporal position where the amplitude of the curve is at 20% of the amplitude of the local maximum.
+
+   * The _offset_ time, where the decay phase ends, is set at the instant where the rate of the curve (i.e., the value of the first derivate of the curve) is _o_% the maximal rate of the curve in the decay phase, where _o_ is set by default to 10%, but can be modified using the parameter `'OffsetThreshold'` (expressed as a value between 0 and 1).
+
+   * The _decay_ time, where the decay phase starts, is set at the instant where the rate of the curve is _d_% the maximal rate of the curve in the attack phase, where _d_ is set by default to 20%, but can be modified using the parameter `'DecayThreshold'` (expressed as a value between 0 and 1).
+
 # Segmentation
 
 The temporal localization of events can be used for segmentation of the initial waveform:
