@@ -122,3 +122,12 @@ Complete (or nearly complete) models are available:
 ```
 aud.events(..., ‘Filter’, ’FilterbankType’, ‘Scheirer’, ‘FilterType’, ‘HalfHann’, ‘Sampling’, 200, ‘HalfwaveDiff’, ‘Sum’, 0, ‘Detect’, 0)
 ```
+
+# Accessible Output
+[Accessible using the 'get' method.](https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method)
+
+If `'Attacks'` or `'Decays'` options are toggled on, the output is in the `aud.Envelope`class, which adds the following output:
+* `'Onsets'`: the abscissae position of the starting attack phases, in sample index,
+* `'Attacks'`: the abscissae position of the ending attack phases, in sample index,
+* `'Decays'`: the abscissae position of the starting decay phases, in sample index,
+* `'Offsets'`: the abscissae position of the ending attack phases, in sample index,
