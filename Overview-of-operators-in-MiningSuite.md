@@ -40,6 +40,7 @@ The MiningSuite is decomposed into packages:
 * [`aud.flux`](https://github.com/olivierlar/miningsuite/wiki/aud.flux): subband flux
 * [`aud.fluctuation`](https://github.com/olivierlar/miningsuite/wiki/aud.fluctuation): rhythmic periodicities along auditory channels
 * [`aud.events`](https://github.com/olivierlar/miningsuite/wiki/aud.events): event detection curve
+* [`aud.eventdensity`](https://github.com/olivierlar/miningsuite/wiki/aud.eventdensity): average frequency of events
 * [`aud.tempo`](https://github.com/olivierlar/miningsuite/wiki/aud.tempo): temporal periodicity of events
 * [`aud.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/aud.pulseclarity): pulse clarity, beat strength
 * [`aud.brightness`](https://github.com/olivierlar/miningsuite/wiki/aud.brightness): high-frequency ratio
