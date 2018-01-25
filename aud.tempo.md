@@ -15,11 +15,11 @@ Tempo estimation is carried out in several steps:
 Other options related to mirevents can be specified:
   * ‘Filterbank’, with same default value than for mirevents,
   * (..., 'Sum’, w) specifies when to sum the channels. Possible values:
-    * w = 'Before’: sum before the autocorrelation or spectrum computation.
+    * w = 'Before’: sum before the autocorrelation or spectrum computation (default).
     * w = 'After’: autocorrelation or spectrum computed for each band, and summed into a "summary".
     * w = 0: tempo estimated for each band separately, with no channel recombination.
 
-* aud.tempo(..., ‘Frame’, ...) optionally performs a frame decomposition of the detection curve, with by default a frame length of 3 s and a hop factor of 10% (0.3 s). For the specification of other frame configuration using additional parameters, cf. the previous mirframe vs. ‘Frame’ section.
+* aud.tempo(..., ‘Frame’, ...) optionally performs a frame decomposition of the detection curve, with by default a frame length of 3 s and a hop factor of 10% (0.3 s). For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
 
 * Periodicities are detected on the detection curve based on several possible strategies:  
   * aud.tempo(..., ‘Autocor’) computes an autocorrelation function of the detection curve, using sig.autocor (default choice). Options related to sig.autocor can be specified:
