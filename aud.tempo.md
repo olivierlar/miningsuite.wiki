@@ -48,3 +48,7 @@ and all the input data accepted by aud.events.
 aud.tempo can return several outputs:
 * the tempo itself (or set of tempi) and
 * the sig.Spectrum or  sig.Autocor data, where is highlighted the (set of) peak(s) corresponding to the estimated tempo (or set of tempi).
+
+# Specialization to music 
+
+Cf. [mus.tempo](https://github.com/olivierlar/miningsuite/wiki/mus.tempo)
