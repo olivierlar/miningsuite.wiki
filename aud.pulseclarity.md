@@ -36,3 +36,7 @@ aud.pulseclarity can return several outputs:
 # Frame Decomposition
 
 aud.pulseclarity(..., ‘Frame’, ...) performs first a frame decomposition, with by default a frame length of 5 s and a hop factor of 10% (0.5 s). For the specification of other frame configuration using additional parameters, cf. the previous mirframe vs. ‘Frame’ section.
+
+# Specialization to music 
+
+Cf. [mus.pulseclarity](https://github.com/olivierlar/miningsuite/wiki/mus.pulseclarity)
