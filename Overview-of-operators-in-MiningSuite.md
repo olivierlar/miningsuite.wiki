@@ -43,6 +43,7 @@ The MiningSuite is decomposed into packages:
 * [`aud.eventdensity`](https://github.com/olivierlar/miningsuite/wiki/aud.eventdensity): average frequency of events
 * [`aud.attacktime`](https://github.com/olivierlar/miningsuite/wiki/aud.attacktime): duration of attack phase
 * [`aud.attackslope`](https://github.com/olivierlar/miningsuite/wiki/aud.attackslope): slope of attack phase
+* [`aud.attackleap`](https://github.com/olivierlar/miningsuite/wiki/aud.attackleap): amplitude of attack phase
 * [`aud.tempo`](https://github.com/olivierlar/miningsuite/wiki/aud.tempo): temporal periodicity of events
 * [`aud.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/aud.pulseclarity): pulse clarity, beat strength
 * [`aud.brightness`](https://github.com/olivierlar/miningsuite/wiki/aud.brightness): high-frequency ratio
