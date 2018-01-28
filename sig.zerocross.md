@@ -1,4 +1,6 @@
-Counting the number of times the waveform crosses the X-axis (or, in other words, changes sign).
+Counting the number of times the input signal crosses the X-axis (or, in other words, changes sign).
+
+If used directly on audio waveform, this offers a simple indicator of noisiness of the sound. But actually `sig.zerocross` accepts any input data type.
 
 # Frame decomposition
 
