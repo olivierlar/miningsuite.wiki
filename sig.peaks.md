@@ -44,7 +44,7 @@ If _x_ is a frame-decomposed matrix, peaks are represented by crosses:
 <br>
 <ul><li><code>'PeakIndex'</code>: the abscissae position of the detected peaks, in sample index</li></ul>
 
-<ul><li><code>'PeakPost'</code>: the abscissae position of the detected peaks, in the default abscissae representation</li></ul>
+<ul><li><code>'PeakPos'</code>: the abscissae position of the detected peaks, in the default abscissae representation</li></ul>
 
 <ul><li><code>'PeakPrecisePos'</code>: a more precise estimation of the abscissae position of the detected peaks computed through interpolation, in the default abscissae representation</li></ul>
 
