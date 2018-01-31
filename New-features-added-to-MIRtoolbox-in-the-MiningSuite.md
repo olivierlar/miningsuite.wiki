@@ -16,3 +16,6 @@ Multichannel:
 Additional layer of syntax in the code:
 - Matrices imported into, used in, and exported from the MiningSuite have their internal structure clarified: the role of each dimension is made explicit using a systematic formalism provided by the `sig.data` class. All numerical data is represented as objects of the `sig.data` class.
 - Architecture of the toolbox much simpler, allowing faster computation and more transparent and clear code.
+
+
+Back to [Transition from MIRtoolbox](https://github.com/olivierlar/miningsuite/wiki/Transition-from-MIRtoolbox)
