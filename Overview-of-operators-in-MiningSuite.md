@@ -30,7 +30,7 @@ The MiningSuite is decomposed into packages:
 * [`sig.mean`](https://github.com/olivierlar/miningsuite/wiki/sig.mean): average along frames
 * [`sig.std`](https://github.com/olivierlar/miningsuite/wiki/sig.std): standard deviation along frames
 * [`sig.median`](https://github.com/olivierlar/miningsuite/wiki/sig.median): median along frames
-* [`sig.hist`](https://github.com/olivierlar/miningsuite/wiki/sig.median): histogram
+* [`sig.histogram`](https://github.com/olivierlar/miningsuite/wiki/sig.histogram): histogram
 
 # _AudMinr_: Auditory modelling
 
