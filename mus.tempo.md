@@ -12,7 +12,7 @@ This is a specialization of the [aud.tempo](https://github.com/olivierlar/mining
 
 For the periodicity estimation, instead of calling sig.autocor (if the method is 'Autocor') or aud.spectrum (if the method is 'Spectrum'), their specialization to music mus.autocor and mus.spectrum are called. The only reason is to use the 'Resonance' option (available in both mus.autocor and mus.spectrum operators) in order to weight the periodicity representation (autocorrelation function or spectrum distribution) with a resonance curve, which emphasizes the range of BPMs that correspond to pulsations in music.
 
-mus.tempo(..., 'Resonance', r) controls the 'Resonance' option in the way as in mus.autocor and mus.spectrum.
+mus.tempo(..., 'Resonance', r) controls the 'Resonance' option in the same way as in mus.autocor and mus.spectrum.
 
 ## Flowchart Interconnections
 
