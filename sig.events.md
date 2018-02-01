@@ -51,7 +51,7 @@ Options associated to the mirpeaks function can be specified as well. In particu
 The temporal localization of events can be used for segmentation of the initial waveform:
 
 ```
-o = sigevents(‘ragtime.wav’); sig.segment(‘ragtime.wav’, o)
+o = sig.events(‘ragtime.wav’); sig.segment(‘ragtime.wav’, o)
 ```
 
 # Frame decomposition
