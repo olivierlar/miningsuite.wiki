@@ -9,7 +9,7 @@ Input/output:
 
 Multichannel:
 - Multichannel audio input are not summed together by default, but this summation can be performed in a first step by calling `'Mix'` option on any operator.
-- New ways of representing multichannel audio analysis.
+- New type of graphical representation of multichannel data.
 - There can be several layers of channel decomposition in a given signal. For instance, a stereo waveform can be further decomposed into bands using `sig.filterbank`.
 - `sig.filterbank(..., 'Frame')` performs the frame decomposition after the filterbank decomposition.
 
