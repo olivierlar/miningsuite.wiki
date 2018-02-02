@@ -1,3 +1,8 @@
+Audio/symbolic articulation:
+- MIDI files can be loaded and represented using same syntax.
+- Symbolic and audio representations can both be analysed using same methods (for tempo and tonal analysis for instance).
+- Audio can be transcribed into symbolic representation and further analysed based on new methods.
+
 Speed-up:
 - More efficient computation using less RAM.
 - No more display of all the successive steps in the Command Window. Speeds up the computation.
