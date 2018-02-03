@@ -14,4 +14,3 @@ If the input is an audio waveform, a file name, or the ‘Folder’ keyword, the
 # Options
 
 * sig.entropy(..., ‘Center’) centers the input data before half-wave rectification.
-* sig.entropy(..., ‘MinRMS’, m), when the input is an audio waveform, a spectrum or a cepstrum, specifies the threshold m, as a value from 0 to 1, for the detection of quasi-silent frames, for which no value is given. For a given frame, if the RMS of the input (for spectral entropy, the input is each frame of the spectrogram, etc.) is below m times the highest RMS value over the frames, NaN is returned. default value: m = .005
