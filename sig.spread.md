@@ -2,7 +2,7 @@ Statistical description of distributions, such as spectral distribution (sig.spe
 
 sig.spread accepts either:
 * sig.Spectrum objects
-* If the input is a waveform, a file name, or the ‘Folder’ keyword, the centroid is computed on the spectrum (spectral centroid). For quasi-silent frames, as specified by the ‘MinRMS’ option, NaN is returned.
+* If the input is a waveform, a file name, or the ‘Folder’ keyword, the centroid is computed on the spectrum (spectral centroid).
 * any other distribution
 
 # Frame decomposition
