@@ -12,4 +12,3 @@ aud.brightness(..., ‘Frame’, ...) performs first a frame decomposition, with
 # Options
 
 * aud.brightness(..., 'CutOff’, f) specifies the frequency cut-off, in Hz. Default value: 1500 Hz. The value 1000 Hz has been proposed in (Laukka, Juslin and Bresin, 2005), and the value of 3000 Hz has been proposed in (Juslin, 2000).
-* aud.brightness(..., ‘MinRMS’, m) specifies the threshold m, as a value from 0 to 1, for the detection of quasi-silent frames, for which no value is given. For a given frame, if the RMS of the input spectrogram is below m times the highest RMS value over the frames, NaN is returned. default value: m = .005
