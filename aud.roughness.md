@@ -14,7 +14,7 @@ aud.roughness can return several outputs:
 
 # Frame decomposition
 
-aud.roughness(..., ‘Frame’, ...) specifies the frame configuration, with by default a frame length of 50 ms and half overlapping. For the syntax, cf. sig.frame.
+aud.roughness(..., ‘Frame’, ...) specifies the frame configuration, with by default a frame length of 50 ms and half overlapping. For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
 
 # Options
 
