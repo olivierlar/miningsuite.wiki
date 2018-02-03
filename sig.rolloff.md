@@ -12,4 +12,3 @@ sig.rolloff(..., ‘Frame’, ...) performs first a frame decomposition, with by
 # Options
 
 * sig.rolloff(..., 'Threshold’, p) specifies the energy threshold, as a percentage. Default value: .85
-* sig.rolloff(..., ‘MinRMS’, m) specifies the threshold m, as a value from 0 to 1, for the detection of quasi-silent frames, for which no value is given. For a given frame, if the RMS of the input spectrogram is below m times the highest RMS value over the frames, NaN is returned. default value: m = .005
