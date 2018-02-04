@@ -45,7 +45,6 @@ aud.pitch(..., ‘Frame’, ...) performs first a frame decomposition, with by d
 if th is not specified, the default value .1 is used.
 if n is not specified, the default value 3 is used.
 
-# Preset Model 
+# Music-theory based model
 
-aud.pitch((..., 'Tolonen’) implements (part of) the model proposed in (Tolonen & Karjalainen, 2000). It is equivalent to 
-aud.pitch((..., 'Enhanced', 2:10, 'Generalized', .67, '2Channels')
+Music-theory representation of pitch isavailable in [`mus.pitch`](https://github.com/olivierlar/miningsuite/wiki/mus.pitch).
