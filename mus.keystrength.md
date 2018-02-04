@@ -16,4 +16,10 @@ mus.keystrength can return several outputs:
 
 # Frame decomposition
 
-mus.keystrength(..., ‘Frame’, ...) performs first a frame decomposition, with by default a frame length of 200 ms and a hop factor of 5% (10 ms). For the specification of other frame configuration using additional parameters, cf. sig.frame.
+mus.keystrength(..., ‘Frame’, ...) performs first a frame decomposition, with by default a frame length of 200 ms and a hop factor of 5% (10 ms). For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
+
+# Accessible Output
+[Accessible using the `get` method.](https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method)
+
+* `'Strength'`: the key strength value for each key and each temporal position (same as `'Data'`)
+* `'Key'`: the different keys (same as `'Pos'`)
