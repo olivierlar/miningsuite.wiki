@@ -7,7 +7,8 @@ For the moment, only the ‘Weight’ and ‘Triangle’ options used in mus.chr
 mus.keystrength accepts either:
 * mus.Chromagram objects,
 * mus.Spectrum objects,
-* sig.signal objects (same as for mus.chromagram),
+* sig.Signal objects (same as for mus.chromagram),
+* mus.Sequence objects
 * file name or the ‘Folder’ keyword.
 
 mus.keystrength can return several outputs:
