@@ -45,6 +45,12 @@ aud.pitch(..., ‘Frame’, ...) performs first a frame decomposition, with by d
 if th is not specified, the default value .1 is used.
 if n is not specified, the default value 3 is used.
 
+# Accessible Output
+
+[Accessible using the `get` method.](https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method)
+
+* `'Amplitude'`:  the amplitude associated with each pitch component
+
 # Music-theory based model
 
 Music-theory representation of pitch isavailable in [`mus.pitch`](https://github.com/olivierlar/miningsuite/wiki/mus.pitch).
