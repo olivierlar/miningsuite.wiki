@@ -10,8 +10,6 @@ The pitch content can be estimated in various ways:
 * aud.pitch(..., ‘AutocorSpectrum’) computes the autocorrelation (sig.autocor) of the FFT spectrum (sig.spectrum).
 mirpitch(..., ‘Cepstrum’) computes the cepstrum (sig.cepstrum).
 
-These methods can be combined. In this case, the resulting representations (autocorrelation function or cepstral representations) are all expressed in the frequency domain and multiplied altogether.
-
 Then a peak picking is applied to the autocorrelation function or to the cepstral representation. The parameters of the peak picking can be tuned.
 * aud.pitch(..., 'Total’, m) selects only the m best pitches.
 * aud.pitch(..., 'Mono’) only select the best pitch, corresponding hence to mirpitch(..., 'Total’, 1).
