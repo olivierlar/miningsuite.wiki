@@ -23,7 +23,7 @@ mus.chromagram accepts either:
 
 ## Frame decomposition
 
-mus.chromagram(..., ‘Frame’, ...) performs first a frame decomposition, with by default a frame length of 200 ms and a hop factor of 5% (10 ms). For the specification of other frame configuration using additional parameters, cf. sig.frame
+mus.chromagram(..., ‘Frame’, ...) performs first a frame decomposition, with by default a frame length of 200 ms and a hop factor of 5% (10 ms). For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
 
 ## Options
 
@@ -48,3 +48,14 @@ The chromagram shows the distribution of note durations along the pitches or pit
 * c = mus.chromagram(..., 'Pitch’, p) specifies how to label chromas in the figures.
   * p = ‘yes’: chromas are labeled using pitch names (default)
   * p = ‘no’: chromas are labeled using MIDI pitch numbers.
+
+# Accessible Output
+[Accessible using the `get` method.](https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method)
+
+* `'Magnitude'`: same as `'Data'`
+* `'Chroma'`: the chroma related to each magnitude (same as `'Pos'`)
+* `'ChromaClass'`: the chroma class (‘A’, ‘A#’, ‘B’, etc.) related to each chroma
+* `'ChromaFreq'`: the central frequency of each chroma, in the unwrapped representation
+* `'Register'`: the octave position
+* `'PitchLabel'`: whether the chroma are represented as simple numeric positions (0), or as couples (ChromaClass, Register) (1).
+* `'Wrap'`: whether the chromagram is represented along all possible chromas (0), or along the 12 chroma-classes only (1).
