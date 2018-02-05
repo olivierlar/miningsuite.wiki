@@ -16,24 +16,16 @@ sig.spectrum(a)
 ## sig.spectrum
 
 ```
-sig.spectrum('test.wav','Min',10,'Max',100)
+sig.spectrum('test.wav','Min',10,'Max',1000)
 ```
 
 ## sig.frame
 
 ```
-f = sig.frame('test.wav','FrameSize',1,'Hop',.5)
+f = sig.frame('test.wav','FrameSize',1,'Hop',0.5)
 sig.spectrum(f,'Max',1000)
 sig.spectrum('test.wav','Max',1000,'Frame') 
-sig.spectrum('test.wav','Max',1000,'Frame','FrameSize',1,'Hop',.5)
-```
-
-## sig.autocor
-
-```
-sig.autocor('test.wav')
-sig.autocor('test.wav','Min',.1,'Max',.5)
-sig.autocor('test.wav','Freq')
+sig.spectrum('test.wav','Max',1000,'Frame','FrameSize',1,'Hop',0.5)
 ```
 
 ## sig.flux
@@ -42,10 +34,8 @@ sig.autocor('test.wav','Freq')
 s = sig.spectrum('test.wav','Frame')
 sig.flux(s)
 sig.flux('test.wav')
-a = sig.autocor('test.wav','Frame')
-sig.flux(a)
-sig.flux(s,'Dist','Euclidean')
-sig.flux(s,'Dist','City')
+sig.flux('test.wav','Dist','Euclidean')
+sig.flux('test.wav','Dist','City')
 ```
 
 ## sig.rms
@@ -77,5 +67,13 @@ e = sig.sum(e)
 sig.peaks(e)
 sig.peaks(e,'Total',1)
 sig.peaks(e,'Threshold',.5)
-sig.peaks(e,'Contrast',.1)
+sig.peaks(e,'Contrast',0)
+```
+
+## sig.autocor
+
+```
+sig.autocor(e)
+sig.autocor(e,'Freq')
+sig.autocor(e,'Freq','Max',10,'Hz')
 ```
