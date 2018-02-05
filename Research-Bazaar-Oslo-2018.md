@@ -91,8 +91,27 @@ sig.spectrum('Folder')
 ```
 a = sig.spectrum('test.wav')
 a.getdata
-get(a,'Ydata')
+get(a,'Data')
 p = sig.peaks(e)
 get(p,'PeakPos')
 get(p,'PeakVal')
+```
+
+## show design
+
+```
+f = sig.filterbank('test.wav','CutOff',[-Inf,1000,5000]);
+e = sig.envelope(f);
+s = sig.sum(e);
+p = sig.peaks(s);
+
+p.show
+```
+
+## sig.Signal
+
+```
+c = rand(100,1)
+sig.Signal(c)
+sig.Signal(c,'Srate',100)
 ```
