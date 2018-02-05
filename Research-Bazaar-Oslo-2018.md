@@ -115,3 +115,14 @@ c = rand(100,1)
 sig.Signal(c)
 sig.Signal(c,'Srate',100)
 ```
+
+# AudMinr
+
+## mono/stereo
+
+```
+sig.signal('ragtime.wav')
+sig.envelope('ragtime.wav')
+sig.signal('ragtime.wav','Mix')
+sig.envelope('ragtime.wav','Mix')
+```
