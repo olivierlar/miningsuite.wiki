@@ -11,7 +11,7 @@ sig.play(a)
 sig.spectrum(a)
 ```
 
-# Sig.Minr, Part I
+# SigMinr, Part I
 
 ## sig.spectrum
 
