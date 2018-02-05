@@ -77,3 +77,22 @@ sig.autocor(e)
 sig.autocor(e,'Freq')
 sig.autocor(e,'Freq','Max',10,'Hz')
 ```
+
+# Useful general tricks
+
+## 'Folder'
+
+```
+sig.spectrum('Folder')
+```
+
+## get data
+
+```
+a = sig.spectrum('test.wav')
+a.getdata
+get(a,'Ydata')
+p = sig.peaks(e)
+get(p,'PeakPos')
+get(p,'PeakVal')
+```
