@@ -4,6 +4,7 @@
 * [Releases](https://github.com/olivierlar/miningsuite/releases)
 * [First Steps](https://github.com/olivierlar/miningsuite/wiki/How-to-use-the-MiningSuite%3F)
 * [Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour)
+* [_**RESEARCH BAZAAR**_](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018)
 * [Overview of Operators](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite)
 * [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use)
 * [Transition from MIRtoolbox](https://github.com/olivierlar/miningsuite/wiki/Transition-from-MIRtoolbox)
