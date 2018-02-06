@@ -234,7 +234,7 @@ mus.keystrength('song.mid')
 
 ```
 ks = mus.keystrength('ragtime.wav');
-sig.peaks(ks)
+sig.peaks(ks,'Total',1)
 mus.key('ragtime.wav')
 mus.key('ragtime.wav','Frame')
 mus.key('song.mid')
