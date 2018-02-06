@@ -5,7 +5,9 @@ This operator basically loads **waveform** files, and displays and performs oper
 * file name:
 Make sure that you include the file extension when specifying the file name.
 
-`sig.signal` uses Matlab’s `audioread`, which accepts a large range of audio file format. They are listed in [this page](http://se.mathworks.com/help/matlab/ref/audioread.html#inputarg_filename).
+`sig.signal` can read:
+* text files, using Matlab's `readtable`, which can accept .txt, .dat, or .csv for delimited text files and .xls, .xlsb, .xlsm, .xlsx, .xltm, .xltx, or .ods for spreadsheet files
+* audio files, using Matlab's `audioread`, which can accept .wav, .ogg, .flac, .au, .aiff, .aif, .aifc, as well as .mp3, .m4a and .mp4 for Windows® 7 (or later), Macintosh, and Linux®
 
 * `sig.Signal` object: for further transformations.
 
