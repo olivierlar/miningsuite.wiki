@@ -126,3 +126,46 @@ sig.envelope('ragtime.wav')
 sig.signal('ragtime.wav','Mix')
 sig.envelope('ragtime.wav','Mix')
 ```
+
+## aud.pitch
+
+```
+aud.pitch('voice.wav','Frame')
+aud.pitch('voice.wav','Frame','Max',300)
+aud.pitch('voice.wav','Frame','Total',1)
+aud.pitch('chord.wav','Frame')
+```
+
+## aud.brightness
+
+```
+aud.brightness('beethoven.wav','Frame')
+aud.brightness('beethoven.wav','Frame','CutOff',3000)
+```
+
+## aud.mfcc
+
+```
+aud.mfcc('george.wav','Frame')
+```
+
+## aud.events
+
+```
+aud.events('voice.wav')
+aud.events('test.wav')
+aud.events('test.wav','Attacks','Decays')
+aud.attacktime('test.wav')
+aud.attackslope('test.wav')
+aud.attackleap('test.wav')
+aud.decaytime('test.wav')
+aud.decayslope('test.wav')
+aud.decayleap('test.wav')
+```
+
+## aud.fluctuation
+
+```
+aud.fluctuation('test.wav')
+aud.fluctuation('test.wav','Summary')
+```
