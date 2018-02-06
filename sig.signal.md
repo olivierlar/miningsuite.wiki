@@ -6,8 +6,8 @@ This operator basically loads **waveform** files, and displays and performs oper
 Make sure that you include the file extension when specifying the file name.
 
 `sig.signal` can read:
-* text files: .txt, .dat, or .csv 
-* spreadsheet files: .xls, .xlsb, .xlsm, .xlsx, .xltm, .xltx, or .ods for spreadsheet files
+* text files: .txt, .dat, .csv 
+* spreadsheet files: .xls, .xlsb, .xlsm, .xlsx, .xltm, .xltx, .ods
 * audio files: .wav, .ogg, .flac, .au, .aiff, .aif, .aifc, as well as .mp3, .m4a and .mp4 for Windows® 7 (or later), Macintosh, and Linux®
 
 * `sig.Signal` object: for further transformations.
