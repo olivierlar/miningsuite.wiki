@@ -169,3 +169,102 @@ aud.decayleap('test.wav')
 aud.fluctuation('test.wav')
 aud.fluctuation('test.wav','Summary')
 ```
+
+# MusMinr
+
+## mus.score
+
+```
+mus.score('test.wav')
+mus.score('song.mid')
+mus.score('song.mid','Notes',1:10)
+mus.score('song.mid','EndTime',5)
+```
+
+## Signal analysis of score
+
+```
+p = mus.pitch('song.mid')
+sig.histogram(p)
+p = mus.pitch('song.mid','Inter')
+sig.histogram(p)
+p = mus.pitch('song.mid','Sampling',.1)
+sig.autocor(p)
+```
+
+## mus.tempo
+
+```
+mus.tempo('test.wav')
+o = aud.events('test.wav','Filter')
+do = aud.events(o,'Diff')
+ac = mus.autocor(do,'Resonance')
+pa = sig.peaks(ac,'Total',1)
+mus.tempo('test.wav','Frame')
+mus.tempo('song.mid','Frame')
+```
+
+## mus.pulseclarity
+
+```
+mus.pulseclarity('test.wav')
+mus.pulseclarity('test.wav','Frame')
+mus.pulseclarity('song.mid')
+```
+
+## mus.chromagram
+
+```
+mus.chromagram('ragtime.wav')
+mus.chromagram('ragtime.wav','Frame')
+mus.chromagram('ragtime.wav','Wrap')
+mus.chromagram('ragtime.wav','Wrap','Frame')
+mus.chromagram('song.mid')
+```
+
+## mus.keystrength
+
+```
+mus.keystrength('ragtime.wav')
+mus.keystrength('ragtime.wav','Frame')
+mus.keystrength('song.mid')
+```
+
+## mus.key
+
+```
+ks = mus.keystrength('ragtime.wav');
+sig.peaks(ks)
+mus.key('ragtime.wav')
+mus.key('ragtime.wav','Frame')
+mus.key('song.mid')
+```
+
+## mus.mode
+
+```
+mus.mode('ragtime.wav')
+mus.mode('ragtime.wav','Frame')
+mus.mode('song.mid')
+```
+
+## mus.keysom
+
+```
+mus.keysom('ragtime.wav')
+mus.keysom('ragtime.wav','Frame')
+mus.keysom('song.mid')
+```
+
+## Musicological analysis
+
+```
+mus.score('song.mid','Spell')
+mus.score('song.mid','Spell','Group')
+mus.score('song.mid','Spell','Group','Broderie','Passing')
+mus.score('auclair.mid','Motif')
+mus.score('auclair.mid','Motif','Onset')
+mus.score('mozart.mid','Motif')
+mus.score('mozart.mid','Motif','Spell')
+mus.score('mozart.mid','Motif','Spell','Group')
+```
