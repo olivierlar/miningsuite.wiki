@@ -6,17 +6,17 @@ This is a part of the [_MiningSuite_ Guided Tour](https://github.com/olivierlar/
 
 Load and display a MIDI file:
 ```
-mus.score('laksin.mid')
+mus.score('song.mid')
 ```
 
 Load only the first ten notes of the MIDI file:
 ```
-mus.score('laksin.mid','Notes',1:10)
+mus.score('song.mid','Notes',1:10)
 ```
 
 Load only the first five seconds of the MIDI file.
 ```
-mus.score('laksin.mid','EndTime',5)
+mus.score('song.mid','EndTime',5)
 ```
 
 Try with other MIDI files.
@@ -27,23 +27,23 @@ Try with other MIDI files.
 
 Represent the score as a succession of pitch values.
 ```
-p = mus.pitch('laksin.mid')
+p = mus.pitch('song.mid')
 ```
 
 Compute the pitch histogram of the result.
 ```
-sig.hist(p)
+sig.histogram(p)
 ```
 
 Similarly, compute pitch interval histogram.
 ```
-p = mus.pitch('laksin.mid','Inter')
-sig.hist(p)
+p = mus.pitch('song.mid','Inter')
+sig.histogram(p)
 ```
 
 In the previous examples, the pitch curve contains one number for each successive note. It is also possible to generate a curve regularly sampled, for instead every .1 second.
 ```
-p = mus.pitch('laksin.mid','Sampling',.1)
+p = mus.pitch('song.mid','Sampling',.1)
 ```
 
 This regular sampling enables to use `sig.autocor` to detect periodicity.
@@ -55,28 +55,28 @@ sig.autocor(p)
 
 The distribution of pitches can be shown also as a chromagram.
 ```
-mus.chromagram('laksin.mid')
+mus.chromagram('song.mid')
 ```
 
 From that point, harmonic analysis can be performed in the same way as for an audio file:
 ```
-mus.keystrength('laksin.mid')
-mus.key('laksin.mid')
-mus.majorness('laksin.mid')
-mus.keysom('laksin.mid')
+mus.keystrength('song.mid')
+mus.key('song.mid')
+mus.majorness('song.mid')
+mus.keysom('song.mid')
 ```
 
 The analysis can be performed on a moving window using frame decomposition:
 ```
-mus.chromagram('laksin.mid','Frame')
-mus.key('laksin.mid','Frame','FrameSize',3,'FrameHop',.5)
+mus.chromagram('song.mid','Frame')
+mus.key('song.mid','Frame','FrameSize',3,'FrameHop',.5)
 ```
 
 ## Metrical analysis
 
 The sequence of notes can be turned into a regularly sampled onset "detection" curve:
 ```
-e = aud.events('laksin.mid')
+e = aud.events('song.mid')
 ```
 
 Periodicities can be detected in this curve:
@@ -86,14 +86,14 @@ sig.autocor(e)
 
 This correspond to the estimation of tempo and pulse clarity:
 ```
-mus.tempo('laksin.mid')
-mus.pulseclarity('laksin.mid')
+mus.tempo('song.mid')
+mus.pulseclarity('song.mid')
 ```
 
 Tempo can be tracked on a moving window:
 ```
-mus.tempo('laksin.mid','Frame')
-mus.pulseclarity('laksin.mid','Frame')
+mus.tempo('song.mid','Frame')
+mus.pulseclarity('song.mid','Frame')
 ```
 
 # Symbolic analysis of scores
@@ -102,7 +102,7 @@ mus.pulseclarity('laksin.mid','Frame')
 
 Find the diatonic pitch representation (for each note: its letter and accident) corresponding to the MIDI sequence:
 ```
-mus.score('laksin.mid','Spell')
+mus.score('song.mid','Spell')
 ```
 
 Very rudimentary algorithm integrated for the moment.
@@ -111,7 +111,7 @@ Very rudimentary algorithm integrated for the moment.
 
 Local grouping based on temporal proximity, shown in blue rectangles:
 ```
-mus.score('laksin.mid','Spell','Group')
+mus.score('song.mid','Spell','Group')
 ```
 
 Try with other MIDI files such as _auclair.mid_ and _mozart.mid_.
@@ -120,7 +120,7 @@ Try with other MIDI files such as _auclair.mid_ and _mozart.mid_.
 
 Show broderies (in red rectangles) and passing notes (in grey):
 ```
-mus.score('laksin.mid','Spell','Group','Broderie','Passing')
+mus.score('song.mid','Spell','Group','Broderie','Passing')
 ```
 
 Try with other MIDI files such as _auclair.mid_ and _mozart.mid_.
