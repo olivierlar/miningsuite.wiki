@@ -62,9 +62,18 @@ Various options are available, as detailed in the [`sig.signal` online documenta
 
 ## sig.spectrum
 
+To see all the frequencies contained in your signal, use `sig.spectrum`:
+```
+sig.spectrum('test.wav')
+```
+
+You can select a particular range of frequencies:
+
 ```
 sig.spectrum('test.wav','Min',10,'Max',1000)
 ```
+
+To learn more about the maths behind this transformation, and all the possible options, check the [`sig.spectrum` online documentation](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum).
 
 ## sig.frame
 
