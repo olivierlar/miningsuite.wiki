@@ -1,10 +1,10 @@
 Overview:
 * [Basic principles](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#basic-principles)
-* [SigMinr Part I](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018/_edit#sigminr-part-i)
-* [Useful general tricks](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018/_edit#useful-general-tricks)
-* [AudMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018/_edit#audminr)
-* [MusMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018/_edit#musminr)
-* [SigMinr Part II](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018/_edit#sigminr-part-ii)
+* [SigMinr Part I](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#sigminr-part-i)
+* [Useful general tricks](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#useful-general-tricks)
+* [AudMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#audminr)
+* [MusMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#musminr)
+* [SigMinr Part II](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#sigminr-part-ii)
 
 # Basic principles
 
