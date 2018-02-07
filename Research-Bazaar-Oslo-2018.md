@@ -161,12 +161,26 @@ sig.play(e)
 
 ## sig.filterbank
 
+Something more technical, not necessarily useful for you, but of interest for experts in signal processing. Here is an example of more complex operation that can be performed: the decomposition of the signal into different channels corresponding to different frequency regions:
 ```
 f = sig.filterbank('test.wav','CutOff',[-Inf,1000,5000])
+```
+
+You can play each channel separately:
+```
 sig.play(f)
+```
+
+You can then compute any operation on each channel separately, for instance:
+```
 e = sig.envelope(f)
+```
+And you can finally sum back all the channels together:
+```
 e = sig.sum(e)
 ```
+
+For more information about [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.rms), click on the link.
 
 ## sig.peaks
 
