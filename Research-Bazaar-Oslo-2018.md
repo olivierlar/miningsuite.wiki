@@ -145,10 +145,19 @@ For more information about [`sig.rms`](https://github.com/olivierlar/miningsuite
 
 ## sig.envelope
 
+From a signal can be computed the _envelope_, which shows the global outer shape of the signal.
 ```
 e = sig.envelope('test.wav')
+```
+
+It is particularly useful in order to show the long term evolution of the signal, and has application in particular to the detection of events. So it is very closely related to `sig.rms` that we just saw.
+
+You can listen to the envelope itself. This is played by a simple noise that follows exactly the same envelope.
+```
 sig.play(e)
 ```
+
+[`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope) can be estimated using a large range of techniques, and with a lot of parameters that can be tuned. For more information, click on the link.
 
 ## sig.filterbank
 
