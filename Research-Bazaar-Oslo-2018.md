@@ -1,13 +1,43 @@
 # Basic principles
 
+## Installation
+
+Download the latest public version of MiningSuite, available in the [Release](https://github.com/olivierlar/miningsuite/wiki#releases) section of the wiki home page.
+
+Add the folder _miningsuite_ to your _Matlab_ path.
+
 ## Syntax
 
+The _MiningSuite_ is decomposed into a certain number of packages (_SigMinr_, _AudMinr_, etc.) and in order to call an operator of a given package, you need to specify the package it belong to, by adding the proper prefix.
+
+For instance `sig.signal` is an operator from the _SigMinr_ package, as indicated by the prefix **`sig.`**
+
+Each operator is related to a particular data type: for instance, `sig.signal` is related to the loading, transformation and display of signals. Let's first load a WAV file of name test.wav:
 ```
 sig.signal('test.wav')
+```
+
+Operations and options to be applied are indicated by particular keywords, expressed as arguments of the functions. For instance, we can just extract a part of the file, for instance from 1 to 2 seconds:
+```
 sig.signal('test.wav','Extract',1,2)
+```
+
+Let's try another operator `sig.spectrum`, which will be explained in the next section:
+```
 sig.spectrum('test.wav')
+```
+
+We can store the result of one operation into a variable, for instance:
+```
 a = sig.signal('test.wav','Extract',1,2)
+```
+
+In this way, we can perform further operations on that result. For instance, playing the audio:
+```
 sig.play(a)
+```
+or computing `sig.spectrum` on that result:
+```
 sig.spectrum(a)
 ```
 
