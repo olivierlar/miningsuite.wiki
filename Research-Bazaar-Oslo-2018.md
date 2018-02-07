@@ -159,6 +159,28 @@ sig.play(e)
 
 [`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope) can be estimated using a large range of techniques, and with a lot of parameters that can be tuned. For more information, click on the link.
 
+## sig.peaks
+
+For any kind of representation (curve, spectrogram, etc.) you can easily find the peaks showing the local maxima by calling `sig.peaks`. For instance, on the envelope we just computed:
+```
+sig.peaks(e)
+```
+
+You can specify that you just want the highest peak:
+```
+sig.peaks(e,'Total',1)
+```
+set some threshold, for instance selecting all peaks higher than half the maximum value:
+```
+sig.peaks(e,'Threshold',.5)
+```
+You can see that by default `sig.peaks` selects some peaks in a kind of adaptive way. You can turn off this adaptive peak picking by toggling off the `'Contrast'` option:
+```
+sig.peaks(e,'Contrast',0)
+```
+
+For more information about [`sig.peaks`](https://github.com/olivierlar/miningsuite/wiki/sig.peaks), click on the link.
+
 ## sig.filterbank
 
 Something more technical, not necessarily useful for you, but of interest for experts in signal processing. Here is an example of more complex operation that can be performed: the decomposition of the signal into different channels corresponding to different frequency regions:
@@ -180,16 +202,7 @@ And you can finally sum back all the channels together:
 e = sig.sum(e)
 ```
 
-For more information about [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.rms), click on the link.
-
-## sig.peaks
-
-```
-sig.peaks(e)
-sig.peaks(e,'Total',1)
-sig.peaks(e,'Threshold',.5)
-sig.peaks(e,'Contrast',0)
-```
+For more information about [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank), click on the link.
 
 ## sig.autocor
 
