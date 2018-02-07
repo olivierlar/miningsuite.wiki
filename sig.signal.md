@@ -5,7 +5,7 @@ This operator basically loads **waveform** files, and displays and performs oper
 * file name:
 Make sure that you include the file extension when specifying the file name.
 `sig.signal` can read:
-   * text files: .txt, .dat, .csv 
+   * delimited text files: .txt, .dat, .csv 
    * spreadsheet files: .xls, .xlsb, .xlsm, .xlsx, .xltm, .xltx, .ods
    * audio files: .wav, .ogg, .flac, .au, .aiff, .aif, .aifc, as well as .mp3, .m4a and .mp4 for Windows® 7 (or later), Macintosh, and Linux®
 
