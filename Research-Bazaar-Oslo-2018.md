@@ -225,20 +225,41 @@ For more information about [`sig.filterbank`](https://github.com/olivierlar/mini
 
 ## 'Folder'
 
+You can perform any operation to a whole folder of files. For instance, if you would like to analyse all the audio and text files available in the mining suite distribution, first select the `miningsuite` folder as your _Current Folder_ in Matlab. Then Instead of writing the name of a particular file, write the `'Folder'` keyword instead. For instance:
 ```
 sig.spectrum('Folder')
 ```
 
 ## get data
 
+This paragraph requires some basic knowledge of Matlab. If you are not familiar with Matlab, you can skip this for the moment.
+
+You have noticed that every time you perform a command, you obtain either a graphic on a new window, or the display of a single value directly in Matlab's Command Window. But you can of course get the actual numerical results in a Matlab structure (an array, for instance).
+
+For instance, if you store the result of your analysis in a variable:
 ```
 a = sig.spectrum('test.wav')
+```
+
+Then you can use the following syntax to output the actual results in Matlab.
+```
 a.getdata
-get(a,'Data')
+```
+
+When extracting peaks:
+```
 p = sig.peaks(e)
+```
+you can get the position of each peak:
+```
 get(p,'PeakPos')
+```
+and the value associated to each peak:
+```
 get(p,'PeakVal')
 ```
+
+More information in the [Advanced use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use) page.
 
 ## show design
 
