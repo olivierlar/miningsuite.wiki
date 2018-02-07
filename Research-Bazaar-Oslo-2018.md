@@ -128,10 +128,20 @@ The flux can be computed from other representations that the spectrum. For more 
 
 ## sig.rms
 
+You can get an average of the amplitude of the signal by computing its _Root Mean Square_ (or RMS):
 ```
 sig.rms('test.wav')
+```
+But this gives a single numerical value, which is not very informative (although you can compared different signals in this way).
+
+You can also see the temporal evolution of this averaged amplitude by computing RMS frame by frame:
+```
 sig.rms('test.wav','Frame')
 ```
+
+We have now seen two ways to detect new events in the signal: `sig.flux` considers the changes in the spectrum while `sig.rms` considers the contrasts in the amplitude of the signal.
+
+For more information about [`sig.rms`](https://github.com/olivierlar/miningsuite/wiki/sig.rms), click on the link.
 
 ## sig.envelope
 
