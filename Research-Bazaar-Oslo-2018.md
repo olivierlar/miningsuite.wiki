@@ -2,7 +2,7 @@
 
 ## Installation
 
-Download the latest public version of MiningSuite, available in the [Release](https://github.com/olivierlar/miningsuite/wiki#releases) section of the wiki home page.
+Download the latest public version of the _MiningSuite_, available in the [Release](https://github.com/olivierlar/miningsuite/wiki#releases) section of the wiki home page.
 
 Add the folder _miningsuite_ to your _Matlab_ path.
 
@@ -40,6 +40,8 @@ or computing `sig.spectrum` on that result:
 ```
 sig.spectrum(a)
 ```
+
+For more details about the basic principles of the _MiningSuite_, check [this page](https://github.com/olivierlar/miningsuite/wiki/How-to-use-the-MiningSuite%3F).
 
 # SigMinr, Part I
 
