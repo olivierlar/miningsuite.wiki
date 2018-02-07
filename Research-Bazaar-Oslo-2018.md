@@ -293,12 +293,24 @@ I have not yet added a proper documentation of those classes in the MiningSuite.
 
 # AudMinr
 
+So far we have considered the analysis of any kind of signals. Let's now focus on the analysis of audio files.
+
 ## mono/stereo
 
+The file `test.wav` we were using previously turns out to be a mono file. If we load now a stereo file:
 ```
 sig.signal('ragtime.wav')
+```
+We actually can see the left and right channels separately. Any type of analysis can then be performed on each channel separately:
+```
 sig.envelope('ragtime.wav')
+```
+But if you prefer considering the audio file as a simple signal, you can mix altogether the left and right channels into a single mono signal by using the `'Mix'` option:
+```
 sig.signal('ragtime.wav','Mix')
+```
+The `'Mix'` option can be used for any command:
+```
 sig.envelope('ragtime.wav','Mix')
 ```
 
