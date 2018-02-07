@@ -181,6 +181,23 @@ sig.peaks(e,'Contrast',0)
 
 For more information about [`sig.peaks`](https://github.com/olivierlar/miningsuite/wiki/sig.peaks), click on the link.
 
+## sig.autocor
+
+We saw that we can find all the frequencies in a signal by computing `sig.spectrum`. But it is actually focused on finding sinusoids. More generally, if you want to find any kind of periodicities in a signal, for instance our envelope we just computed, we can compute an _autocorrelation function_ by using `sig.autocor`: 
+```
+sig.autocor(e)
+```
+Each peak in the autocorrelation function indicates periodicities. But these periodicities are expressed as _lags_, which corresponds to the duration of one period. If you want to see instead periodicities as frequencies (similar to `sig.spectrum`), use the `'Freq'` option:
+```
+sig.autocor(e,'Freq')
+```
+And again you can specify the range of frequencies. For instance:
+```
+sig.autocor(e,'Freq','Max',10,'Hz')
+```
+
+For more information about [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor), click on the link.
+
 ## sig.filterbank
 
 Something more technical, not necessarily useful for you, but of interest for experts in signal processing. Here is an example of more complex operation that can be performed: the decomposition of the signal into different channels corresponding to different frequency regions:
@@ -203,14 +220,6 @@ e = sig.sum(e)
 ```
 
 For more information about [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank), click on the link.
-
-## sig.autocor
-
-```
-sig.autocor(e)
-sig.autocor(e,'Freq')
-sig.autocor(e,'Freq','Max',10,'Hz')
-```
 
 # Useful general tricks
 
