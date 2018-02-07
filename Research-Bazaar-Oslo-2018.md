@@ -316,12 +316,23 @@ sig.envelope('ragtime.wav','Mix')
 
 ## aud.pitch
 
+We can extract the fundamental frequency of each sound in the recording by calling `aud.pitch`:
 ```
 aud.pitch('voice.wav','Frame')
+```
+The algorithms used in `aud.pitch` are currently being improved. We see in the example that there are some spurious high frequencies detected that should not be there. One possible way to remove those high frequencies could be to constrain the frequencies to remain below a given threshold:
+```
 aud.pitch('voice.wav','Frame','Max',300)
+```
+Or we can just extract the most dominant pitch in each frame:
+``` 
 aud.pitch('voice.wav','Frame','Total',1)
+```
+It is also theoretically possible to detect multiple pitches, for instance in a chord made of several notes played simultaneously:
+```
 aud.pitch('chord.wav','Frame')
 ```
+But again, please notice that the algorithms need to be improved.
 
 ## aud.brightness
 
