@@ -277,11 +277,19 @@ p.show
 
 ## sig.Signal
 
+Again for Matlab experienced users, you can import in the MiningSuite any data you have already computed in Matlab. For instance let's say we generate an array using this Matlab command:
 ```
 c = rand(100,1)
+```
+Then we can import this array as values of `sig.signal`. Here you need to know that `sig.signal` actually outputs a Matlab object of class `sig.Signal`. So to create your own object, use the `sig.Signal` method:
+```
 sig.Signal(c)
+```
+You can specify the sampling rate:
+```
 sig.Signal(c,'Srate',100)
 ```
+I have not yet added a proper documentation of those classes in the MiningSuite. Please use the discussion list if you have any question meanwhile.
 
 # AudMinr
 
