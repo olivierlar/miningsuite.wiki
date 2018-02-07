@@ -1,4 +1,4 @@
-A **decomposition of the energy** of a signal (be it an audio waveform, or an envelope, etc.) **along frequencies** can be performed using a Discrete Fourier Transform, which, for an audio signal x has for equation:<p>
+A **decomposition** of a signal (be it an audio waveform, or an envelope, etc.) **along frequencies** can be performed using a Discrete Fourier Transform, which, for an audio signal x has for equation:<p>
 
 <blockquote><img src='https://miningsuite.googlecode.com/svn/wiki/SigSpectrum_eq1.png' /></blockquote>
 
