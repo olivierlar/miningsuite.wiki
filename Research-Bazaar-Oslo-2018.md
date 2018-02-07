@@ -332,14 +332,20 @@ It is also theoretically possible to detect multiple pitches, for instance in a 
 ```
 aud.pitch('chord.wav','Frame')
 ```
-But again, please notice that the algorithms need to be improved.
+But again, please notice that the algorithms need to be improved. For more information about [`aud.pitch`](https://github.com/olivierlar/miningsuite/wiki/aud.pitch), click on the link.
 
 ## aud.brightness
 
+One particular timbral quality of sounds is _brightness_, which relates to the relative amount of energy on high frequencies. This can be estimated using `aud.brightness`: 
 ```
 aud.brightness('beethoven.wav','Frame')
+```
+We can specify the frequency threshold, or _cut-off_, used for the estimation:
+```
 aud.brightness('beethoven.wav','Frame','CutOff',3000)
 ```
+
+But again, please notice that the algorithms need to be improved. For more information about [`aud.brightness`](https://github.com/olivierlar/miningsuite/wiki/aud.brightness), click on the link.
 
 ## aud.mfcc
 
