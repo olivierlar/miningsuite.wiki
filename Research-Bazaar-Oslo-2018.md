@@ -94,7 +94,7 @@ Then we can perform any computation on each of the successive frame easily. For 
 ```
 sig.spectrum(f,'Max',1000)
 ```
-What you see in the progressive evolution of the spectrum over time, frame by frame.
+What you see in the progressive evolution of the spectrum over time, frame by frame. This is called a _spectrogram_.
 
 More simply, you can compute the same thing by writing just one command:
 ```
@@ -105,17 +105,26 @@ Here the frame size was chosen by default. You can of course specify the frame s
 sig.spectrum('test.wav','Max',1000,'Frame','FrameSize',1,'Hop',0.5)
 ```
 
-For more information about [`sig.frame`](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option), click on the link. (Same for all the other operators presented below, with links to the corresponding online documentation.)
+For more information about [`sig.frame`](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option), click on the link.
 
 ## sig.flux
 
+Once we have computed the spectrogram
 ```
 s = sig.spectrum('test.wav','Frame')
-sig.flux(s)
-sig.flux('test.wav')
-sig.flux('test.wav','Dist','Euclidean')
-sig.flux('test.wav','Dist','City')
 ```
+we can evaluate how fast the signal changes from one frame to the next one by computing the spectral _flux_:
+```
+sig.flux(s)
+```
+In the resulting curve, you see peaks that indicate particular moments where the spectrum has changed a lot from one frame to the next one. In other words, those peaks indicate that something new has appeared at that particular moment.
+
+You can compute spectral flux directly using the simple command:
+```
+sig.flux('test.wav')
+```
+
+The flux can be computed from other representations that the spectrum. For more information about [`sig.flux`](https://github.com/olivierlar/miningsuite/wiki/sig.flux), click on the link.
 
 ## sig.rms
 
