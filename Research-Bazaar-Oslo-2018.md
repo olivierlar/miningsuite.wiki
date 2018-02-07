@@ -263,12 +263,15 @@ More information in the [Advanced use](https://github.com/olivierlar/miningsuite
 
 ## show design
 
+Let's suppose we compute a series of operations such as the following:
 ```
 f = sig.filterbank('test.wav','CutOff',[-Inf,1000,5000]);
 e = sig.envelope(f);
 s = sig.sum(e);
 p = sig.peaks(s);
-
+```
+Then it is possible to see again the series of operations, with detailed information about all the parameters, by using the `.show` command:
+```
 p.show
 ```
 
