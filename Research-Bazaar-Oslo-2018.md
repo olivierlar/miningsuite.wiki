@@ -268,3 +268,50 @@ mus.score('mozart.mid','Motif')
 mus.score('mozart.mid','Motif','Spell')
 mus.score('mozart.mid','Motif','Spell','Group')
 ```
+
+# SigMinr, Part II
+
+## sig.simatrix
+
+```
+s = sig.spectrum('test.wav','Frame')
+sig.simatrix(s)
+m = sig.mfcc('george.wav','Frame')
+sig.simatrix(m)
+m = sig.mfcc('george.wav','Frame','FrameLength',1,'Hop',.5)
+sig.simatrix(m)
+```
+
+## sig.novelty
+
+```
+s = sig.spectrum('test.wav','Frame')
+sm = sig.simatrix(s)
+sig.novelty(sm)
+sig.novelty(s)
+```
+
+## sig.segment
+
+```
+n = sig.novelty(sm)
+p = sig.peaks(nv)
+sg = sig.segment('test.wav',p)
+sig.play(sg)
+s = aud.mfcc(sg)
+```
+
+## Statistics
+
+```
+s = sig.spectrum('test.wav')
+sig.mean(s)
+sig.std(s)
+sig.histogram(s)
+sig.centroid(s)
+sig.spread(s)
+sig.skewness(s)
+sig.kurtosis(s)
+sig.flatness(s)
+sig.entropy(s)
+```
