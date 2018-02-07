@@ -45,6 +45,21 @@ For more details about the basic principles of the _MiningSuite_, check [this pa
 
 # SigMinr, Part I
 
+## sig.signal
+
+You can load various type of audio files, for instance MP3:
+```
+sig.signal('beethoven.mp3')
+```
+
+You can also load other types of signals, for instance delimited text files or spreadsheet files:
+```
+sig.signal('insurance.csv')
+```
+Only numerical fields are taken into consideration.
+
+Various options are available, as detailed in the [`sig.signal` online documentation](https://github.com/olivierlar/miningsuite/wiki/sig.signal).
+
 ## sig.spectrum
 
 ```
