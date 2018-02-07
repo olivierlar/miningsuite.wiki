@@ -240,12 +240,12 @@ mus.key('ragtime.wav','Frame')
 mus.key('song.mid')
 ```
 
-## mus.mode
+## mus.majorness
 
 ```
-mus.mode('ragtime.wav')
-mus.mode('ragtime.wav','Frame')
-mus.mode('song.mid')
+mus.majorness('ragtime.wav')
+mus.majorness('ragtime.wav','Frame')
+mus.majorness('song.mid')
 ```
 
 ## mus.keysom
