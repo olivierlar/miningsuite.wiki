@@ -8,11 +8,21 @@ Overview:
 
 # Basic principles
 
+## Launch Matlab
+
+If you don't have Matlab and are student or employee at the University of Oslo, you can run Matlab from your internet browser by going to the [ProgramKiosk](http://www.uio.no/tjenester/it/maskin/programvare/programkiosk/).
+
 ## Installation
 
 Download the latest public version of the _MiningSuite_, available [here](https://github.com/olivierlar/miningsuite/releases/tag/v0.10).
 
-Add the folder _miningsuite_ to your _Matlab_ path.
+If you run Matlab via the ProgramKiosk, you need to download MiningSuite using Internet Explorer directly in the ProgramKiosk.
+
+Extract the `miningsuite-0.10.zip` file. You get a `miningsuite-0.10` folder which contains itself another `miningsuite-0.10` subfolder. To avoid confusion, rename that subfolder simply `miningsuite`. You can move that folder anywhere you like in your computer (or in your drive on the ProgramKiosk).
+
+Add that _miningsuite_ folder to your _Matlab_ path. [(Here is how to do that)](https://fr.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
+
+Now if you write `help miningsuite` in the Command Window in Matlab and press enter, you should see the list of operators available in the MiningSuite.
 
 ## Syntax
 
