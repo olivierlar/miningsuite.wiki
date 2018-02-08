@@ -432,12 +432,29 @@ mus.score('test.wav')
 
 ## Signal analysis of score
 
+You can turn a MIDI representation into a signal that can then be further analysed using SigMinr. For instance let's extract the pitch curve from a melody:
 ```
 p = mus.pitch('song.mid')
+```
+We can then compute the histogram of that curve:
+```
 sig.histogram(p)
+```
+
+Similarly, we can compute the pitch-interval between successive notes:
+```
 p = mus.pitch('song.mid','Inter')
+```
+and compute the histogram of this new curve:
+```
 sig.histogram(p)
+```
+If we sample the pitch curve regularly:
+```
 p = mus.pitch('song.mid','Sampling',.1)
+```
+we can then compute the autocorrelation function to detect if there is a periodic repetition in the pitch curve:
+```
 sig.autocor(p)
 ```
 
