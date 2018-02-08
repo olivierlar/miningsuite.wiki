@@ -716,3 +716,20 @@ we can compute various statistics:
 * other description of the flatness of the distribution: `sig.flatness(s)`, `sig.entropy(s)`
 
 More information about all these operators in the [complete documentation](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite)
+
+# VidMinr
+
+We are starting to add video analysis.
+
+## vid.video
+
+We can load and watch a video file:
+```
+vid.video('video.mp4')
+```
+We can detect the changes in the video over time:
+```
+vid.video('video.mp4','Motion')
+```
+
+For more information about [`vid.video `](https://github.com/olivierlar/miningsuite/wiki/vid.video), click on the link.
