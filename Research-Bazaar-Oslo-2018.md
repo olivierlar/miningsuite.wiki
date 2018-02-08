@@ -499,7 +499,7 @@ sig.novelty(s)
 
 ```
 n = sig.novelty(sm)
-p = sig.peaks(nv)
+p = sig.peaks(n)
 sg = sig.segment('test.wav',p)
 sig.play(sg)
 s = aud.mfcc(sg)
