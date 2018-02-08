@@ -10,7 +10,7 @@ Overview:
 
 ## Installation
 
-Download the latest public version of the _MiningSuite_, available in the [Release](https://github.com/olivierlar/miningsuite/releases) section of the GitHub page.
+Download the latest public version of the _MiningSuite_, available [here](https://github.com/olivierlar/miningsuite/releases/tag/v0.10).
 
 Add the folder _miningsuite_ to your _Matlab_ path.
 
