@@ -349,11 +349,15 @@ But again, please notice that the algorithms need to be improved. For more infor
 
 ## aud.mfcc
 
+There are many ways to describe timbre. One common description of timbre used in computer research is based on so called _Mel-Frequency Cepstral Coefficients_ also simply known as MFCCs. It is somewhat tricky to understand what they really mean, but nevertheless it is a good way to _compare_ different sounds or different frames based on their MFCCs. For instance:
 ```
 aud.mfcc('george.wav','Frame')
 ```
 
+For more information about [`aud.mfcc`](https://github.com/olivierlar/miningsuite/wiki/aud.mfcc), click on the link.
+
 ## aud.events
+
 
 ```
 aud.events('voice.wav')
