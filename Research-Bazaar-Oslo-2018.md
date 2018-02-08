@@ -582,18 +582,63 @@ mus.keysom('song.mid')
 
 For more information about [`mus.keysom `](https://github.com/olivierlar/miningsuite/wiki/mus.keysom), click on the link.
 
-## Musicological analysis
+## Symbolic analysis
 
+### Pitch spelling
+
+Find the diatonic pitch representation (for each note: its letter and accident) corresponding to the MIDI sequence:
 ```
 mus.score('song.mid','Spell')
+```
+
+Very rudimentary algorithm integrated for the moment.
+
+### Local grouping
+
+Local grouping based on temporal proximity, shown in blue rectangles:
+```
 mus.score('song.mid','Spell','Group')
+```
+
+Try with other MIDI files such as _auclair.mid_ and _mozart.mid_.
+
+### Ornamentation Reduction
+
+Show broderies (in red rectangles) and passing notes (in grey):
+```
 mus.score('song.mid','Spell','Group','Broderie','Passing')
+```
+
+Try with other MIDI files such as _auclair.mid_ and _mozart.mid_.
+
+### Motivic analysis
+
+Find repeated motifs in the MIDI file _auclair.mid_:
+```
 mus.score('auclair.mid','Motif')
+```
+
+In the previous example, the motivic analysis is carried out only on pitch and pitch intervals. Add rhythm:
+```
 mus.score('auclair.mid','Motif','Onset')
+```
+
+Do the same with the MIDI file _mozart.mid_:
+```
 mus.score('mozart.mid','Motif')
+```
+
+So far, the pitch analysis is made only on the chromatic MIDI pitch information. To add diatonic information, we need to add the pitch spelling:
+```
 mus.score('mozart.mid','Motif','Spell')
+```
+
+The local grouping can be used to construct the syntagmatic network, and find ornamented motifs:
+```
 mus.score('mozart.mid','Motif','Spell','Group')
 ```
+
+The version of the motivic analysis algorithms currently integrated in the MiningSuite are just experimental tests.
 
 # SigMinr, Part II
 
