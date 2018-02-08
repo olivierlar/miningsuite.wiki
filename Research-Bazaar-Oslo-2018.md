@@ -507,11 +507,17 @@ For more information about [`mus.pulseclarity`](https://github.com/olivierlar/mi
 
 ## mus.chromagram
 
+Let's turn now to tonal analysis. We can first get an estimation of the distribution of pitch classes used in the audio recording by computing a _chromagram_:
 ```
 mus.chromagram('ragtime.wav')
+```
+
+As usual this can be computed frame by frame:
+```
 mus.chromagram('ragtime.wav','Frame')
-mus.chromagram('ragtime.wav','Wrap')
-mus.chromagram('ragtime.wav','Wrap','Frame')
+```
+And we can do the same with MIDI files:
+```
 mus.chromagram('song.mid')
 ```
 
