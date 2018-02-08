@@ -358,7 +358,7 @@ For more information about [`aud.mfcc`](https://github.com/olivierlar/miningsuit
 
 ## aud.events
 
-By looking at the envelope of the signal (using `sig.envelope`, cf. above), we can estimate when each new sound event starts, as they usually correspond to peaks in the curve. Event detection can be performed using [`aud.events`](https://github.com/olivierlar/miningsuite/wiki/aud.events), which uses this type of method, but optimised. For instance:
+By looking at the envelope of the signal (using `sig.envelope`, cf. above), we can estimate when each new sound event starts, as they usually correspond to peaks in the curve. Such _event detection curve_ can be performed using [`aud.events`](https://github.com/olivierlar/miningsuite/wiki/aud.events), which uses this type of method, but optimised. For instance:
 ```
 aud.events('voice.wav')
 aud.events('test.wav')
@@ -460,15 +460,35 @@ sig.autocor(p)
 
 ## mus.tempo
 
+We can try to detect the tempo of a piece of music:
 ```
 mus.tempo('test.wav')
+```
+This operations is performed more or less using operators we already studied above. So here is a simplified explanation:
+* First extract the event detection curve using a particular method called `'Filter'`:
+```
 o = aud.events('test.wav','Filter')
+```
+* Compute the temporal differentiation of this curve to emphasise the ascending and descending phases:
+```
 do = aud.events(o,'Diff')
+```
+* Compute an autocorrelation to detect periodicities in the curve. We use a `'Resonance'` option to emphasise particular frequencies that are easier to perceive:
+```
 ac = mus.autocor(do,'Resonance')
+```
+* And finally detect the highest peak, corresponding to the tempo:
+```
 pa = sig.peaks(ac,'Total',1)
+```
+
+We can estimate the temporal evolution of tempo by adding, as usual, the `'Frame'` keyword:
+```
 mus.tempo('test.wav','Frame')
 mus.tempo('song.mid','Frame')
 ```
+
+For more information about [`mus.tempo `](https://github.com/olivierlar/miningsuite/wiki/mus.tempo), click on the link.
 
 ## mus.pulseclarity
 
