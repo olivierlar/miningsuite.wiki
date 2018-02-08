@@ -704,15 +704,15 @@ For more information about [`sig.segment`](https://github.com/olivierlar/minings
 
 ## Statistics
 
+From a given computation in the MiningSuite, for instance:
 ```
 s = sig.spectrum('test.wav')
-sig.mean(s)
-sig.std(s)
-sig.histogram(s)
-sig.centroid(s)
-sig.spread(s)
-sig.skewness(s)
-sig.kurtosis(s)
-sig.flatness(s)
-sig.entropy(s)
 ```
+we can compute various statistics:
+* the average: `sig.mean(s)`
+* the standard deviation: `sig.std(s)`
+* the histogram: `sig.histogram(s)`
+* distribution moments: `sig.centroid(s)`, `sig.spread(s)`, `sig.skewness(s)`, `sig.kurtosis(s)`
+* other description of the flatness of the distribution: `sig.flatness(s)`, `sig.entropy(s)`
+
+More information about all these operators in the [complete documentation](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite)
