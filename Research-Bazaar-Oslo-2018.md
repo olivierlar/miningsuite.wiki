@@ -27,7 +27,7 @@ Now if you write `help miningsuite` in the Command Window in Matlab and press en
 
 ## Syntax
 
-The _MiningSuite_ is decomposed into a certain number of packages (_SigMinr_, _AudMinr_, etc.) and in order to call an operator of a given package, you need to specify the package it belong to, by adding the proper prefix.
+The _MiningSuite_ is decomposed into a certain number of packages (_SigMinr_, _AudMinr_, etc.) and in order to call an operator of a given package, you need to specify the package it belongs to, by adding the proper prefix.
 
 For instance `sig.signal` is an operator from the _SigMinr_ package, as indicated by the prefix **`sig.`**
 
