@@ -406,15 +406,28 @@ aud.fluctuation('test.wav','Summary')
 
 For more information about [`aud.fluctuation `](https://github.com/olivierlar/miningsuite/wiki/aud.fluctuation), click on the link.
 
+To learn about the full list of operators available in AudMinr, click [here](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite#audminr-auditory-modelling).
+
 # MusMinr
 
 ## mus.score
 
+You can load a MIDI file and display a piano-roll representation:
 ```
-mus.score('test.wav')
 mus.score('song.mid')
+```
+You can select particular notes, for instance the first 10 ones:
+```
 mus.score('song.mid','Notes',1:10)
+```
+or the first 5 seconds:
+```
 mus.score('song.mid','EndTime',5)
+```
+
+An audio recording can also be transcribed into a score, although the methods are very simplistic for the moment:
+``` 
+mus.score('test.wav')
 ```
 
 ## Signal analysis of score
