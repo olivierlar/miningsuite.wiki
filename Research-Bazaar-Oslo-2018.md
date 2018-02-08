@@ -1,5 +1,5 @@
 Overview:
-* [Basic principles](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#basic-principles)
+* [First steps](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#basic-principles)
 * [SigMinr Part I](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#sigminr-part-i): signal analysis
 * [Useful general tricks](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#useful-general-tricks)
 * [AudMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#audminr): audio analysis
@@ -7,7 +7,7 @@ Overview:
 * [SigMinr Part II](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#sigminr-part-ii)
 * [VidMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#vidminr): video analysis
 
-# Basic principles
+# First steps
 
 ## Launch Matlab
 
