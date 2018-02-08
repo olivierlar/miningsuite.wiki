@@ -669,12 +669,18 @@ For more information about [`sig.simatrix `](https://github.com/olivierlar/minin
 
 ## sig.novelty
 
+Let's consider again our self-similarity matrix:
 ```
 s = sig.spectrum('test.wav','Frame')
 sm = sig.simatrix(s)
-sig.novelty(sm)
-sig.novelty(s)
 ```
+We can see in the matrix a succession of blocs along the diagonals, indicating successive homogenous sections. We can automatically detect the temporal positions of those change of sections by computing a _novelty curve_:
+```
+n = sig.novelty(sm)
+sig.peaks(n)
+```
+
+For more information about [`sig.novelty `](https://github.com/olivierlar/miningsuite/wiki/sig.novelty), click on the link.
 
 ## sig.segment
 
