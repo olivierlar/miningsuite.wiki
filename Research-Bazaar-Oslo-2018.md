@@ -358,7 +358,7 @@ For more information about [`aud.mfcc`](https://github.com/olivierlar/miningsuit
 
 ## aud.events
 
-By looking at the envelope of the signal (using `sig.envelope`, cf. above), we can estimate when each new sound event starts, as they usually correspond to peaks in the curve. Event detection can be performed using `aud.events`, which uses this type of method, but optimised. For instance:
+By looking at the envelope of the signal (using `sig.envelope`, cf. above), we can estimate when each new sound event starts, as they usually correspond to peaks in the curve. Event detection can be performed using [`aud.events`](https://github.com/olivierlar/miningsuite/wiki/aud.events), which uses this type of method, but optimised. For instance:
 ```
 aud.events('voice.wav')
 aud.events('test.wav')
@@ -390,12 +390,16 @@ aud.attackleap('test.wav')
 aud.decayleap('test.wav')
 ```
 
+More details [here](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite#audminr-auditory-modelling).
+
 ## aud.fluctuation
 
+One way of detecting rhythmical repetitions in an audio recording is based on _fluctuation_.
 ```
 aud.fluctuation('test.wav')
 aud.fluctuation('test.wav','Summary')
 ```
+We can see the frequency of the different repetitions for different registers, from low frequency (bottom line) to high frequency (top line). For more information about [`aud.fluctuation `](https://github.com/olivierlar/miningsuite/wiki/aud.fluctuation), click on the link.
 
 # MusMinr
 
