@@ -358,16 +358,35 @@ For more information about [`aud.mfcc`](https://github.com/olivierlar/miningsuit
 
 ## aud.events
 
-
+By looking at the envelope of the signal (using `sig.envelope`, cf. above), we can estimate when each new sound event starts, as they usually correspond to peaks in the curve. Event detection can be performed using `aud.events`, which uses this type of method, but optimised. For instance:
 ```
 aud.events('voice.wav')
 aud.events('test.wav')
-aud.events('test.wav','Attacks','Decays')
+```
+
+We can also try to detect the attack phase of each event:
+``` 
+aud.events('test.wav','Attacks')
+```
+as well as the decay phase:
+``` 
+aud.events('test.wav','Decays')
+```
+
+We can then characterise these attack and decay phases as they play a role in the timbral characterisation of sounds:
+* Duration of the attack and decay phases:
+```
 aud.attacktime('test.wav')
-aud.attackslope('test.wav')
-aud.attackleap('test.wav')
 aud.decaytime('test.wav')
+```
+* Slope of the phases:
+```
+aud.attackslope('test.wav')
 aud.decayslope('test.wav')
+```
+* Difference of amplitude at the beginning and end of these phases:
+```
+aud.attackleap('test.wav')
 aud.decayleap('test.wav')
 ```
 
