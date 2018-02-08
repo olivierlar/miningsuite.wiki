@@ -562,19 +562,25 @@ For more information about [`mus.key`](https://github.com/olivierlar/miningsuite
 
 ## mus.majorness
 
+From the key strength curve, it is also possible to assess whether the mode is major or minor. _Majorness_ gives a numerical value which is above 0 if it is major, and below 0 if it is minor.
 ```
 mus.majorness('ragtime.wav')
 mus.majorness('ragtime.wav','Frame')
 mus.majorness('song.mid')
 ```
 
+For more information about [`mus.majorness `](https://github.com/olivierlar/miningsuite/wiki/mus.majorness), click on the link.
+
 ## mus.keysom
 
+A more complex representation of tonality is based on a projection on a key-based _Self-Organized Matrix_ (SOM). You can see in the projection that the most probable key is shown in red.
 ```
 mus.keysom('ragtime.wav')
 mus.keysom('ragtime.wav','Frame')
 mus.keysom('song.mid')
 ```
+
+For more information about [`mus.keysom `](https://github.com/olivierlar/miningsuite/wiki/mus.keysom), click on the link.
 
 ## Musicological analysis
 
