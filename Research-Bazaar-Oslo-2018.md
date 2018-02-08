@@ -485,6 +485,10 @@ pa = sig.peaks(ac,'Total',1)
 We can estimate the temporal evolution of tempo by adding, as usual, the `'Frame'` keyword:
 ```
 mus.tempo('test.wav','Frame')
+```
+
+We can perform exactly the same type of operations directly from a MIDI file:
+```
 mus.tempo('song.mid','Frame')
 ```
 
@@ -492,11 +496,14 @@ For more information about [`mus.tempo `](https://github.com/olivierlar/miningsu
 
 ## mus.pulseclarity
 
+Using the method just described, we can also have an estimation whether or not the pulsation is clearly present in the recording or more subtle. This is called _pulse clarity_, represented by a value that is higher when the rhythmic periodicity is clearer.
 ```
 mus.pulseclarity('test.wav')
 mus.pulseclarity('test.wav','Frame')
 mus.pulseclarity('song.mid')
 ```
+
+For more information about [`mus.pulseclarity`](https://github.com/olivierlar/miningsuite/wiki/mus.pulseclarity), click on the link.
 
 ## mus.chromagram
 
