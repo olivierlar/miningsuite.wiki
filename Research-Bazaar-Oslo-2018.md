@@ -5,6 +5,7 @@ Overview:
 * [AudMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#audminr)
 * [MusMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#musminr)
 * [SigMinr Part II](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#sigminr-part-ii)
+* [VidMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#vidminr)
 
 # Basic principles
 
