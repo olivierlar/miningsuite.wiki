@@ -665,7 +665,7 @@ m = aud.mfcc('george.wav','Frame','FrameLength',1,'Hop',.5)
 sig.simatrix(m)
 ```
 
-For more information about [`sig.simatrix `](https://github.com/olivierlar/miningsuite/wiki/sig.simatrix), click on the link.
+For more information about [`sig.simatrix`](https://github.com/olivierlar/miningsuite/wiki/sig.simatrix), click on the link.
 
 ## sig.novelty
 
@@ -680,17 +680,27 @@ n = sig.novelty(sm)
 sig.peaks(n)
 ```
 
-For more information about [`sig.novelty `](https://github.com/olivierlar/miningsuite/wiki/sig.novelty), click on the link.
+For more information about [`sig.novelty`](https://github.com/olivierlar/miningsuite/wiki/sig.novelty), click on the link.
 
 ## sig.segment
 
+The initial audio recording can then be segmented based on those segmentation points we have detected as peaks of the novelty curve:
 ```
 n = sig.novelty(sm)
 p = sig.peaks(n)
 sg = sig.segment('test.wav',p)
+```
+
+We can listen to each successive segment separately:
+```
 sig.play(sg)
+```
+If we perform any of the MiningSuite operations on this segmented signal, the operations will be performed on each successive segment separately:
+```
 s = aud.mfcc(sg)
 ```
+
+For more information about [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment), click on the link.
 
 ## Statistics
 
