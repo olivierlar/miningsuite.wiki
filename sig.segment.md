@@ -24,7 +24,11 @@ The first argument of the `sig.segment` function is the audio file that needs to
 
 # Segmentation based on a particular method
 
-## sig.segment(..., 'RMS')
+## `sig.segment(..., 'Novelty')` (default method)
+
+Peak detection applied to the novelty curve (`sig.novelty`) returns the temporal position of feature discontinuities that can be used for the actual segmentation of the audio sequence. Some parameters related to `sig.novelty` are accessible in `sig.segment`: `'Distance'`, `'Measure'` and `'KernelSize'`. Some parameters related to `sig.peaks` are accessible in `sig.segment`: `'Total'` (set by default to `Inf`) and `'Contrast'` (set to .1). By default the novelty is computed from MFCC (`aud.mfcc`) where the `'Rank'` parameter can be specified. The default frame size is 50 ms and no overlapping.
+
+## `sig.segment(..., 'RMS')`
 
 Segmentation at positions of long silences. A frame decomposed RMS is computed using `sig.rms` (with default options), and segments are selected from temporal positions where the RMS rises to a given `'On'` threshold, until temporal positions where the RMS drops back to a given `'Off'` threshold.
 
