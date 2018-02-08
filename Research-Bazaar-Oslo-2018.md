@@ -397,9 +397,14 @@ More details [here](https://github.com/olivierlar/miningsuite/wiki/Overview-of-o
 One way of detecting rhythmical repetitions in an audio recording is based on _fluctuation_.
 ```
 aud.fluctuation('test.wav')
+```
+
+We can see the frequency of the different repetitions for different registers, from low frequency (bottom line) to high frequency (top line). We can get a simplified representation by summing all the registers together:
+```
 aud.fluctuation('test.wav','Summary')
 ```
-We can see the frequency of the different repetitions for different registers, from low frequency (bottom line) to high frequency (top line). For more information about [`aud.fluctuation `](https://github.com/olivierlar/miningsuite/wiki/aud.fluctuation), click on the link.
+
+For more information about [`aud.fluctuation `](https://github.com/olivierlar/miningsuite/wiki/aud.fluctuation), click on the link.
 
 # MusMinr
 
