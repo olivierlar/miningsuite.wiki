@@ -724,7 +724,7 @@ We are starting to add video analysis.
 
 ## vid.video
 
-We can load and watch a video file:
+We can watch a video file:
 ```
 vid.video('video.mp4')
 ```
