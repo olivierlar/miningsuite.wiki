@@ -492,7 +492,7 @@ We can perform exactly the same type of operations directly from a MIDI file:
 mus.tempo('song.mid','Frame')
 ```
 
-For more information about [`mus.tempo `](https://github.com/olivierlar/miningsuite/wiki/mus.tempo), click on the link.
+For more information about [`mus.tempo`](https://github.com/olivierlar/miningsuite/wiki/mus.tempo), click on the link.
 
 ## mus.pulseclarity
 
@@ -520,24 +520,35 @@ And we can do the same with MIDI files:
 ```
 mus.chromagram('song.mid')
 ```
+For more information about [`mus.chromagram`](https://github.com/olivierlar/miningsuite/wiki/mus.chromagram), click on the link.
 
 ## mus.keystrength
 
+From the chromagram, we can also have an estimation of the key, or tonality, of the audio recording. The _key strength_ curve indicates the probability of each possible key, major or minor:
 ```
 mus.keystrength('ragtime.wav')
 mus.keystrength('ragtime.wav','Frame')
 mus.keystrength('song.mid')
 ```
 
+For more information about [`mus.keystrength`](https://github.com/olivierlar/miningsuite/wiki/mus.keystrength), click on the link.
+
 ## mus.key
 
+The highest score, as found by `mir.peaks`, gives the best key candidate:
 ```
 ks = mus.keystrength('ragtime.wav');
 sig.peaks(ks,'Total',1)
+```
+
+This can be obtained directly by calling `mirkey`:
+```
 mus.key('ragtime.wav')
 mus.key('ragtime.wav','Frame')
 mus.key('song.mid')
 ```
+
+For more information about [`mus.key`](https://github.com/olivierlar/miningsuite/wiki/mus.key), click on the link.
 
 ## mus.majorness
 
