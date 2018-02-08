@@ -17,7 +17,7 @@ sig.novelty usually accepts either:
 * mus.Chromagram frame-decomposed objects;
 * mus.Keystrength frame-decomposed objects.
 
-sig.novelty can return several outputs:
+sig.novelty returns several outputs:
 * the novelty curve itself, and
 * the similarity matrix (mirsimatrix), horizontal.
 
