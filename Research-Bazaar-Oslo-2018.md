@@ -644,14 +644,28 @@ The version of the motivic analysis algorithms currently integrated in the Minin
 
 ## sig.simatrix
 
+From a spectrogram:
 ```
 s = sig.spectrum('test.wav','Frame')
+```
+we can compute a _self-similarity matrix_ that shows the structure of the audio recording:
+```
 sig.simatrix(s)
+```
+
+We can compute the same representation from other input analyses, such as MFCC:
+```
 m = aud.mfcc('george.wav','Frame')
 sig.simatrix(m)
+```
+
+The structural analysis depends highly on the choice of frame length and hop factor for the frame decomposition:
+```
 m = aud.mfcc('george.wav','Frame','FrameLength',1,'Hop',.5)
 sig.simatrix(m)
 ```
+
+For more information about [`sig.simatrix `](https://github.com/olivierlar/miningsuite/wiki/sig.simatrix), click on the link.
 
 ## sig.novelty
 
