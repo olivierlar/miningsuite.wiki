@@ -14,7 +14,7 @@ If you don't have Matlab and are student or employee at the University of Oslo, 
 
 ## Installation
 
-Download the latest public version of the _MiningSuite_, available [here](https://github.com/olivierlar/miningsuite/releases/tag/v0.10).
+Download the latest public version of the _MiningSuite_, available [here](https://github.com/olivierlar/miningsuite/releases/tag/v0.10.1.1).
 
 If you run Matlab via the ProgramKiosk, you need to download MiningSuite using Internet Explorer directly in the ProgramKiosk.
 
