@@ -480,9 +480,9 @@ mus.score('mozart.mid','Motif','Spell','Group')
 ```
 s = sig.spectrum('test.wav','Frame')
 sig.simatrix(s)
-m = sig.mfcc('george.wav','Frame')
+m = aud.mfcc('george.wav','Frame')
 sig.simatrix(m)
-m = sig.mfcc('george.wav','Frame','FrameLength',1,'Hop',.5)
+m = aud.mfcc('george.wav','Frame','FrameLength',1,'Hop',.5)
 sig.simatrix(m)
 ```
 
