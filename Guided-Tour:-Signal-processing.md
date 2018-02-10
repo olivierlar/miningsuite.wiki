@@ -248,6 +248,83 @@ sig.Signal(c,'Srate',100)
 ```
 I have not yet added a proper documentation of those classes in the MiningSuite. Please use the discussion list if you have any question meanwhile.
 
+## Statistics
+
+From a given computation in the MiningSuite, for instance:
+```
+s = sig.spectrum('test.wav')
+```
+we can compute various statistics:
+* the average: `sig.mean(s)`
+* the standard deviation: `sig.std(s)`
+* the histogram: `sig.histogram(s)`
+* distribution moments: `sig.centroid(s)`, `sig.spread(s)`, `sig.skewness(s)`, `sig.kurtosis(s)`
+* other description of the flatness of the distribution: `sig.flatness(s)`, `sig.entropy(s)`
+
+More information about all these operators in the [complete documentation](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite)
+
+# Structural analysis
+
+## sig.simatrix
+
+From a spectrogram:
+```
+s = sig.spectrum('test.wav','Frame')
+```
+we can compute a _self-similarity matrix_ that shows the structure of the audio recording:
+```
+sig.simatrix(s)
+```
+
+We can compute the same representation from other input analyses, such as MFCC:
+```
+m = aud.mfcc('george.wav','Frame')
+sig.simatrix(m)
+```
+
+The structural analysis depends highly on the choice of frame length and hop factor for the frame decomposition:
+```
+m = aud.mfcc('george.wav','Frame','FrameLength',1,'Hop',.5)
+sig.simatrix(m)
+```
+
+For more information about [`sig.simatrix`](https://github.com/olivierlar/miningsuite/wiki/sig.simatrix), click on the link.
+
+## sig.novelty
+
+Let's consider again our self-similarity matrix:
+```
+s = sig.spectrum('test.wav','Frame')
+sm = sig.simatrix(s)
+```
+We can see in the matrix a succession of blocs along the diagonals, indicating successive homogenous sections. We can automatically detect the temporal positions of those change of sections by computing a _novelty curve_:
+```
+n = sig.novelty(sm)
+sig.peaks(n)
+```
+
+For more information about [`sig.novelty`](https://github.com/olivierlar/miningsuite/wiki/sig.novelty), click on the link.
+
+## sig.segment
+
+The initial audio recording can then be segmented based on those segmentation points we have detected as peaks of the novelty curve:
+```
+n = sig.novelty(sm)
+p = sig.peaks(n)
+sg = sig.segment('test.wav',p)
+```
+
+We can listen to each successive segment separately:
+```
+sig.play(sg)
+```
+If we perform any of the MiningSuite operations on this segmented signal, the operations will be performed on each successive segment separately:
+```
+s = aud.mfcc(sg)
+```
+
+For more information about [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment), click on the link.
+
 # Study further
 
 Each operator accepts a set of options. There is a large list of operators available in SigMinr. Check the list of operators [here](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite) and learn more about each operator by clicking on the links.
