@@ -18,14 +18,16 @@ The MiningSuite features among other a complete redesign and rewriting of the ar
 
 * Version 0.9 (28.7.2017) is the second alpha release. It contains bug fixes and general improvements, and the addition of sig.length, aud.events, aud.tempo, aud.pulseclarity, mus.pulseclarity, sig.spread, sig.skewness, sig.kurtosis, sig.flatness, sig.entropy, mus.key, mus.majorness, mus.keysom, mus.tonalcentroid, mus.hcdf, sig.simatrix, sig.novelty, sig.mean, sig.std and sig.median. The correctness of the outputted results has not been checked yet, and it may remain very buggy for the moment.
 
+* Version 0.10 (9.2.2018) corresponds to the first beta version of the audio part of MiningSuite (i.e., what could be considered as MIRtoolbox 2.0). Most of the operators available in MIRtoolbox 1.x that are deemed eligible to be implemented in the MiningSuite are integrated.
+
 # Near-term goals and needs
 
-* Version 0.10 (to be released before 9th of February for our workshop at the [Research Bazaar at the University of Oslo](http://www.ub.uio.no/english/courses-events/events/all-libraries/2018/resbaz-2018.html)):
-  * It would correspond to the first beta version of the audio part of MiningSuite (i.e., what could be considered as MIRtoolbox 2.0). All the operators available in MIRtoolbox 1.x that are deemed eligible to be implemented in the MiningSuite should be completely implemented.
+* Version 0.11 (Spring 2018):
+  * Second beta version of the audio part of MiningSuite (MIRtoolbox 2.0). All the operators available in MIRtoolbox 1.x that are deemed eligible to be implemented in the MiningSuite should be completely implemented.
   * All the operators available in MIDItoolbox that are deemed eligible to be implemented in the MiningSuite should be completely implemented.
   * All other parts of the MiningSuite (symbolic analysis of music besides MIDItoolbox, PatMinr, etc.) should form a consistent ensemble.
 
-* Version 1.0 (Spring 2018):
+* Version 1.0 (Mid-2018):
   * It would correspond to the first public version of the audio part of MiningSuite (hence MIRtoolbox 2.0). A complete test bench ensures that the results given by the operators are correct, at least congruent with the results in MIRtoolbox. **Your help would be highly appreciated: the systematic tests duties could be distributed to a network of contributors.**
   * Same check for MIDItoolbox integration.
   * The documentation of all the operators available in the MiningSuite should be extensive and complete. **Your help would be highly appreciated: the online documentation on GitHub is a wiki.** The whole documentation should be available also as a single HTML page, as well as a document included in the distribution. Besides the documentation of each operator should also be added at the top of the Matlab code, so that it could be accessed directly in the Matlab environment. **Does anyone know how to automate the generation of these redundant documents?**
