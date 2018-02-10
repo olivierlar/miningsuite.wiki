@@ -76,7 +76,7 @@ Folder of files can be analyzed in exactly the same way. For that, the file name
 sig.signal('Folder')
 ```
 
-Each file in the folder is considered. For the moment, only audio file reading capabilities offered by Matlab's in-house `audioread` function are taken into account. Any file that cannot be processed is further ignored.
+Each file in the folder is considered. Any file that cannot be processed is further ignored.
 
 Subfolders can be analyzed recursively as well, using the `'Folders'` keyword:
 ```
