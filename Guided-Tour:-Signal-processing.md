@@ -1,6 +1,6 @@
 This is a part of the [_MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
 
-Here are **examples** of operations that can be performed using the SigMinr module in the MiningSuite. In this tutorial, we are using an audio file as example, but these experiments can be carried out on any kind of signal.
+Here are **examples** of operations that can be performed using the SigMinr module in the MiningSuite. In this tutorial, we will be using mostly audio files as examples, but these experiments can be carried out on any kind of signal.
 
 # Basic signal processing operators
 
