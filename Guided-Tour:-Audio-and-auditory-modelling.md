@@ -144,6 +144,6 @@ To learn about the full list of operators available in AudMinr, click [here](htt
 
 # Music specialization
 
-Some of the operators in AudMinr are further specialized for music analysis in MusMinr. To get an overview, please check the [Guided Tour on Audio based music analysis](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Audio-based-music-analysis).
+Some of the operators in AudMinr are further specialized for music analysis in MusMinr. To get an overview, please check the [Guided Tour on music analysis](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Music-analysis).
 
 You can [go back to the _MiningSuite_ Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour).
