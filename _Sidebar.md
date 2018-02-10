@@ -1,5 +1,3 @@
-<img src="https://github.com/olivierlar/miningsuite/wiki/images/akalogo.png" alt="logo" width="100"/>
-
 * [Home](https://github.com/olivierlar/miningsuite/wiki)
 * [The MiningSuite](https://github.com/olivierlar/miningsuite/wiki/MiningSuite)
 * [News](https://github.com/olivierlar/miningsuite/wiki/News)
@@ -12,3 +10,5 @@
 * [Development Status](https://github.com/olivierlar/miningsuite/wiki/Development-Status)
 * [Developer Documentation](https://github.com/olivierlar/miningsuite/wiki/Developer-Documentation)
 * [Developer Guidelines](https://github.com/olivierlar/miningsuite/wiki/Developer-Guidelines)
+
+<img src="https://github.com/olivierlar/miningsuite/wiki/images/akalogo.png" alt="logo" width="100"/>
