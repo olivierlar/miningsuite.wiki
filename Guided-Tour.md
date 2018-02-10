@@ -1,6 +1,8 @@
 Welcome to _MiningSuite_ Guided Tour!
 
-This tour is still under construction, but the aim is to offer a panorama of all the capabilities offered in the [_MiningSuite_](https://github.com/olivierlar/miningsuite/wiki/MiningSuite).
+The aim of this tour is to offer a panorama of all the capabilities offered in the [_MiningSuite_](https://github.com/olivierlar/miningsuite/wiki/MiningSuite).
+
+But please make sure that you have learned the [very basics of the _MiningSuite_](https://github.com/olivierlar/miningsuite/wiki/How-to-use-the-MiningSuite%3F)  before going further.
 
 Choose a domain of interest below:
 
