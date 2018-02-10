@@ -6,7 +6,7 @@ The _MiningSuite_ also requires that the _Signal Processing Toolbox_, one of the
 
 # Installation
 
-Download the latest public version of MiningSuite, available in the [Release](https://github.com/olivierlar/miningsuite/wiki#releases) section of the wiki home page.
+Download the latest public version of MiningSuite, available in the [Releases](https://github.com/olivierlar/miningsuite/releases) section of the wiki home page.
 
 To use the toolbox, simply add the downloaded folder _miningsuite-[ver]_ (where _[ver]_ is the version number) to your _Matlab_ path.
 
