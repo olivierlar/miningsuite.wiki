@@ -101,6 +101,11 @@ sig.signal('mysong.wav');
 
 ## Pipeline
 
+Any other operator follows exactly the same syntax principles. For instance:
+```
+sig.spectrum('Folder')
+```
+
 The result of one operation can be used for subsequent operations. For that purpose, it is convenient to store each result in a variable. 
 
 For instance, the loaded waveform can be stored in one variable `a`:
