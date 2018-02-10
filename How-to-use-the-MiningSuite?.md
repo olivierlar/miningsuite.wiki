@@ -10,7 +10,9 @@ Download the latest public version of MiningSuite, available in the [Releases](h
 
 To use the toolbox, simply add the downloaded folder _miningsuite-[ver]_ (where _[ver]_ is the version number) to your _Matlab_ path.
 
-The list of operators available in the _MiningSuite_, stored in file `Contents.m`, can also be displayed by typing **`help miningsuite-`_[ver]_** (where _[ver]_ is the version number) in _Matlab_. If you prefer, you can rename the downloaded folder _miningsuite-[ver]_ to simply _miningsuite_. In that way, you can simply write **`help miningsuite`**
+The list of operators available in the _MiningSuite_, stored in file `Contents.m`, can also be displayed by typing **`help miningsuite-`_[ver]_** (where _[ver]_ is the version number) in _Matlab_.
+
+If you prefer, you can rename the downloaded folder _miningsuite-[ver]_ to simply _miningsuite_. (Don't forget to update the path in Matlab.) In that way, you can simply write **`help miningsuite`**
 
 We plan to make short documentation for each operator available using the same `help` command. (For instance, 
 **`help sig.signal`**) For the moment, you can access the documentation [online](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite).
