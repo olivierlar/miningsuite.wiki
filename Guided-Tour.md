@@ -16,6 +16,4 @@ Choose a domain of interest below:
 
 ## Music analysis ##
 
-You can either:
-- [analyse audio recordings of music](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Audio-based-music-analysis) or 
-- [analyse "symbolic" representations such as MIDI or score](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Symbolic-music-analysis).
+[Start the tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Music-analysis)
