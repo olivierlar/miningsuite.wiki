@@ -135,7 +135,7 @@ a = sig.signal(a,'Center');
 ```
 which could more efficiently be written in one single line:
 ```
-`a = sig.signal('mysong.wav','Center');
+a = sig.signal('mysong.wav','Center');
 ```
 
 ## 'Mix' option
