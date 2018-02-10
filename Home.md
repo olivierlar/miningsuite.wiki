@@ -1,3 +1,5 @@
+<img src="https://github.com/olivierlar/miningsuite/wiki/images/akalogo.png" alt="logo" width="300"/>
+
 # What is the _MiningSuite_?
 
 The _MiningSuite_ is a free open-source and comprehensive Matlab framework for the analysis of signals, audio recordings, music recordings and music scores (and soon video, and more to come later) under a common modular framework.
