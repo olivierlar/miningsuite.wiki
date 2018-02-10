@@ -178,63 +178,9 @@ e = sig.sum(e)
 
 For more information about [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank), click on the link.
 
-# Useful general tricks
+# Data importation
 
-## 'Folder'
-
-You can perform any operation to a whole folder of files. For instance, if you would like to analyse all the audio and text files available in the mining suite distribution, first select the `miningsuite` folder as your _Current Folder_ in Matlab. Then Instead of writing the name of a particular file, write the `'Folder'` keyword instead. For instance:
-```
-sig.spectrum('Folder')
-```
-
-## get data
-
-This paragraph requires some basic knowledge of Matlab. If you are not familiar with Matlab, you can skip this for the moment.
-
-You have noticed that every time you perform a command, you obtain either a graphic on a new window, or the display of a single value directly in Matlab's Command Window. But you can of course get the actual numerical results in a Matlab structure (an array, for instance).
-
-For instance, if you store the result of your analysis in a variable:
-```
-a = sig.spectrum('test.wav')
-```
-
-Then you can use the following syntax to output the actual results in Matlab.
-```
-a.getdata
-```
-
-When extracting peaks:
-```
-p = sig.peaks(e)
-```
-you can get the position of each peak:
-```
-get(p,'PeakPos')
-```
-and the value associated to each peak:
-```
-get(p,'PeakVal')
-```
-
-More information in the [Advanced use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use) page.
-
-## show design
-
-Let's suppose we compute a series of operations such as the following:
-```
-f = sig.filterbank('test.wav','CutOff',[-Inf,1000,5000]);
-e = sig.envelope(f);
-s = sig.sum(e);
-p = sig.peaks(s);
-```
-Then it is possible to see again the series of operations, with detailed information about all the parameters, by using the `.show` command:
-```
-p.show
-```
-
-## sig.Signal
-
-Again for Matlab experienced users, you can import in the MiningSuite any data you have already computed in Matlab. For instance let's say we generate an array using this Matlab command:
+You can import in the MiningSuite any data you have already computed in Matlab. For instance let's say we generate an array using this Matlab command:
 ```
 c = rand(100,1)
 ```
@@ -246,9 +192,9 @@ You can specify the sampling rate:
 ```
 sig.Signal(c,'Srate',100)
 ```
-I have not yet added a proper documentation of those classes in the MiningSuite. Please use the discussion list if you have any question meanwhile.
+There is no proper documentation of those classes for the moment.
 
-## Statistics
+# Statistics
 
 From a given computation in the MiningSuite, for instance:
 ```
