@@ -1,13 +1,20 @@
 # Getting numerical data
 
-The numerical data encapsulated in the output objects can be recuperated if necessary. 
+Every time you perform a command, we obtain either a graphic on a new window, or the display of a single value directly in Matlab's Command Window. It is also possible to get the actual numerical results in a Matlab structure (an array, for instance).
 
-## sig.getdata
+For instance, if the result of the analysis is stored in a variable:
+```
+a = sig.spectrum('test.wav')
+```
 
-The main numerical data (such as the amplitudes of the waveform) are obtained using the `sig.getdata` command:
-**`v = sig.getdata(a);`**
-
-Alternatively, this can be written **`a.getdata`**
+Then we can use the following syntax to output the actual results in Matlab:
+```
+v = sig.getdata(a);
+```
+Alternatively, this can be written
+```
+v = a.getdata;
+```
 
 ## get method
 
@@ -33,6 +40,7 @@ To access other fields stored in your output object, use the `get` method.
 
 `get(...,'Ydata')` returns the actual data in Matlab format.
 
+
 More to come...
 
 ### Fields specific to particular operators
@@ -41,6 +49,19 @@ For instance, you can get the phase data from `sig.spectrum` by using the follow
 
     s = sig.spectrum('ragtime.wav')
     p = get(s,'Phase')
+
+When extracting peaks:
+```
+p = sig.peaks(e)
+```
+you can get the position of each peak:
+```
+get(p,'PeakPos')
+```
+and the value associated to each peak:
+```
+get(p,'PeakVal')
+```
 
 The list of available fields are indicated at the end of the documentation of each operator in a section called "Accessible output". For the previous example, this is documented [here](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum#accessible-output).
 
