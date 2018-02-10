@@ -23,18 +23,25 @@ The _MiningSuite_ is decomposed into a certain number of packages (_SigMinr_, _A
 
 For instance `sig.signal` is an operator from the _SigMinr_ package, as indicated by the prefix **`sig.`**
 
-Each operator is related to a particular data type: for instance, `sig.signal` is related to the loading, transformation and display of signals. A signal, let's say a WAV file of name mysong.wav, can be loaded simply by writing the command:
+Each operator is related to a particular data type: for instance, `sig.signal` is related to the loading, transformation and display of signals. Let's first load a WAV file of name test.wav:
 ```
-sig.signal('mysong.wav')
+sig.signal('test.wav')
 ```
 
-The extension of the file should be indicated explicitly. `sig.signal('mysong')` would return an error.
+The extension of the file should be indicated explicitly. `sig.signal('test')` would return an error.
+
+The file name is case sensitive. `sig.signal('Test.wav')` would return an error.
 
 ## Options
 
 Operations and options to be applied are indicated by particular keywords, expressed as arguments of the functions. 
 
-For instance, the waveform can be centered using the `'Center'` keyword:
+Some options accept numerical particular parameters. For instance, we can just extract a part of the file, for instance from 1 to 2 seconds:
+```
+sig.signal('test.wav','Extract',1,2)
+```
+
+Other options works like toggles that can be turned on or off. For instance, the waveform can be centered using the `'Center'` keyword:
 ```
 sig.signal('mysong.wav','Center')
 ```
@@ -52,19 +59,14 @@ sig.signal('mysong.wav','Center',0)
 ```
 are not necessary in the case of the `'Center'` options as it is toggle off by default in `sig.signal`.
 
-It should be noted also that keywords are not case-sensitive:
+It should be noted also that keywords are *not* case-sensitive:
 ```
 sig.signal('mysong.wav','center','YES')
 ```
 
-Other options accept numerical particular parameters. For instance, a signal can be resampled to any sampling rate, which is indicated by a value in Hertz (Hz.) indicated after the `'Sampling'` keyword. For instance, to resample at 11025 Hz., we just write:
-```
-sig.signal('mysong.wav','Sampling',11025)
-```
-
 Finally the different options can be combined in one single command line:
 ```
-sig.signal('mysong.wav','Center','Sampling',11025)
+sig.signal('mysong.wav','Extract',1,2,'Center')
 ```
 
 ## Batch analysis
@@ -97,16 +99,16 @@ The execution of the command and the display of the result can be avoided, if ne
 sig.signal('mysong.wav');
 ```
 
-# Pipeline
+## Pipeline
 
-The result of one operation can be used for subsequent operations. For that purpose, it is better to store each result in a variable. 
+The result of one operation can be used for subsequent operations. For that purpose, it is convenient to store each result in a variable. 
 
 For instance, the loaded waveform can be stored in one variable `a`:
 ```
 a = sig.signal('mysong.wav');
 ```
 
-The actual output is stored in an object, hidden by default to the users, which contains all the information related to the data, such as the numerical values of the waveform amplitudes, the temporal dates of the bins, the sampling rate, the name of the file, etc. In this way we avoid the traditional interface in Matlab, not quite user-friendly in this respect, were results are directly displayed in the Command Window by a huge list of numbers.
+(The actual output is stored in an object, hidden by default to the users, which contains all the information related to the data, such as the numerical values of the waveform amplitudes, the temporal dates of the bins, the sampling rate, the name of the file, etc. In this way we avoid the traditional interface in Matlab, not quite user-friendly in this respect, were results are directly displayed in the Command Window by a huge list of numbers.)
 
 Then the spectrum, for instance, related to the audio waveform can be computed by calling the function `sig.spectrum` using simply variable `a` as argument:
 ```
