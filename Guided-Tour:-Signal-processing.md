@@ -2,121 +2,253 @@ This is a part of the [_MiningSuite_ Guided Tour](https://github.com/olivierlar/
 
 Here are **examples** of operations that can be performed using the SigMinr module in the MiningSuite. In this tutorial, we are using an audio file as example, but these experiments can be carried out on any kind of signal.
 
-```
-a = sig.input('ragtime.wav','Extract',0,3,'s')
-```
-**loads** file 'ragtime.wav', **extracts** the first 3 seconds, and stores the result in variable `a`.
-Note that if you add a semi-colon (';') at the end, the operation is not performed but the data flow is simply designed.
+# Basic signal processing operators
 
-**!!WARNING: In upcoming release 0.10 (and current repository), sig.input is now called sig.signal**
+## sig.signal
 
+You can load various type of audio files, for instance MP3:
 ```
-b = sig.spectrum(a,'Power')
+sig.signal('beethoven.mp3')
 ```
-computes the **Power spectrum** of the waveform stored in variable `a`.
 
+You can also load other types of signals, for instance delimited text files or spreadsheet files:
 ```
-c = sig.rolloff(b)
+sig.signal('insurance.csv')
 ```
-computes the **spectral roll-off** related to the Power spectrum stored in variable `b`.
+Only numerical fields are taken into consideration.
 
-```
-c.getdata
-```
-returns the **numerical values** themselves.
+Various options are available, as detailed in the [`sig.signal` online documentation](https://github.com/olivierlar/miningsuite/wiki/sig.signal).
 
+## sig.spectrum
+
+To see all the frequencies contained in your signal, use `sig.spectrum`:
 ```
-b = sig.spectrum('ragtime.wav','Frame','Power')
+sig.spectrum('test.wav')
 ```
-computes the power spectrogram (spectrum **for successive frames**) of the whole audio file ragtime.wav.
+
+You can select a particular range of frequencies:
 
 ```
-sig.rolloff(b)
+sig.spectrum('test.wav','Min',10,'Max',1000)
 ```
-computes the spectral roll-off for each successive frame.
 
+To compute the power spectrogram:
 ```
-c = sig.centroid(b)
+sig.spectrum('test.wav','Frame','Power')
 ```
-computes the spectral **centroid** for each successive frame.
 
-```
-sig.mean(c)
-```
-computes the **mean** of `c` along frames.
+To learn more about the maths behind this transformation, and all the possible options, check the [`sig.spectrum` online documentation](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum).
 
-```
-sig.histogram(c)
-```
-computes the **histogram** of `c` along frames.
+## sig.frame
 
+The analysis of a whole temporal signal leads to a global description of the average value of the feature under study. In order to take into account the dynamic evolution of the feature, the analysis has to be carried out on a short-term window that moves chronologically along the temporal signal. Each position of the window is called a frame. For instance:
 ```
-ac = sig.autocor('ragtime.wav')
+f = sig.frame('test.wav','FrameSize',1,'Hop',0.5)
 ```
-computes **autocorrelation** function directly on the audio waveform.
 
+Then we can perform any computation on each of the successive frame easily. For instance, the computation of the spectrum for each successive frame, can be written as:
 ```
-e = sig.envelope('ragtime.wav')
+sig.spectrum(f,'Max',1000)
 ```
-extracts the energy **envelope** from the audio waveform.
+What you see in the progressive evolution of the spectrum over time, frame by frame. This is called a _spectrogram_.
 
+More simply, you can compute the same thing by writing just one command:
 ```
-ac = sig.autocor(e,'Max',2)
+sig.spectrum('test.wav','Max',1000,'Frame')
 ```
-computes autocorrelation function **on the envelope curve**.
+Here the frame size was chosen by default. You can of course specify the frame size yourself:
+```
+sig.spectrum('test.wav','Max',1000,'Frame','FrameSize',1,'Hop',0.5)
+```
 
-```
-sig.peaks(ac)
-```
-detects **peaks** on the autocorrelation function.
+For more information about [`sig.frame`](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option), click on the link.
 
-```
-ac = sig.autocor(e,'Max',2,'FrameSize',3,'FrameHop',.5)
-sig.peaks(ac)
-```
-Same operation as before, but this time **computed frame by frame**, using a 3-second time window moving progressively with a 50% hop factor.
+## sig.flux
 
+Once we have computed the spectrogram
 ```
-f = sig.filterbank('ragtime.wav','CutOff',[-Inf,500,Inf])
+s = sig.spectrum('test.wav','Frame')
 ```
-decomposes the initial audio file into 2 **channels** based on a **bank of 2 filters**: one low-pass with CutOff 500 Hz, and one high-pass with CutOff 500 Hz.
+we can evaluate how fast the signal changes from one frame to the next one by computing the spectral _flux_:
+```
+sig.flux(s)
+```
+In the resulting curve, you see peaks that indicate particular moments where the spectrum has changed a lot from one frame to the next one. In other words, those peaks indicate that something new has appeared at that particular moment.
 
+You can compute spectral flux directly using the simple command:
 ```
-f.play
+sig.flux('test.wav')
 ```
-**plays each channel separately**.
 
-```
-e = sig.envelope(f)
-```
-extracts the envelope **for each channel separately**.
+The flux can be computed from other representations that the spectrum. For more information about [`sig.flux`](https://github.com/olivierlar/miningsuite/wiki/sig.flux), click on the link.
 
+## sig.rms
+
+You can get an average of the amplitude of the signal by computing its _Root Mean Square_ (or RMS):
+```
+sig.rms('test.wav')
+```
+But this gives a single numerical value, which is not very informative (although you can compared different signals in this way).
+
+You can also see the temporal evolution of this averaged amplitude by computing RMS frame by frame:
+```
+sig.rms('test.wav','Frame')
+```
+
+We have now seen two ways to detect new events in the signal: `sig.flux` considers the changes in the spectrum while `sig.rms` considers the contrasts in the amplitude of the signal.
+
+For more information about [`sig.rms`](https://github.com/olivierlar/miningsuite/wiki/sig.rms), click on the link.
+
+## sig.envelope
+
+From a signal can be computed the _envelope_, which shows the global outer shape of the signal.
+```
+e = sig.envelope('test.wav')
+```
+
+It is particularly useful in order to show the long term evolution of the signal, and has application in particular to the detection of events. So it is very closely related to `sig.rms` that we just saw.
+
+You can listen to the envelope itself. This is played by a simple noise that follows exactly the same envelope.
+```
+sig.play(e)
+```
+
+[`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope) can be estimated using a large range of techniques, and with a lot of parameters that can be tuned. For more information, click on the link.
+
+## sig.peaks
+
+For any kind of representation (curve, spectrogram, etc.) you can easily find the peaks showing the local maxima by calling `sig.peaks`. For instance, on the envelope we just computed:
 ```
 sig.peaks(e)
 ```
-detects the peaks for each channel separately.
 
+You can specify that you just want the highest peak:
 ```
-sig.sum(e)
+sig.peaks(e,'Total',1)
 ```
-**sums back** the channels altogether.
+set some threshold, for instance selecting all peaks higher than half the maximum value:
+```
+sig.peaks(e,'Threshold',.5)
+```
+You can see that by default `sig.peaks` selects some peaks in a kind of adaptive way. You can turn off this adaptive peak picking by toggling off the `'Contrast'` option:
+```
+sig.peaks(e,'Contrast',0)
+```
 
-```
-s = sig.spectrum('ragtime.wav','Frame')
-m = sig.simatrix(s)
-```
-computes the **similarity matrix** between frames of the spectrogram.
+For more information about [`sig.peaks`](https://github.com/olivierlar/miningsuite/wiki/sig.peaks), click on the link.
 
-```
-n = sig.novelty(m)
-```
-computes the **novelty** curve from the similarity matrix.
+## sig.autocor
 
+We saw that we can find all the frequencies in a signal by computing `sig.spectrum`. But it is actually focused on finding sinusoids. More generally, if you want to find any kind of periodicities in a signal, for instance our envelope we just computed, we can compute an _autocorrelation function_ by using `sig.autocor`: 
 ```
-p = sig.peaks(n)
-sig.segment('ragtime.wav',p)
+sig.autocor(e)
 ```
-detects peaks from the novelty curve and **segments** the waveform at the temporal positions of those peaks.
+Each peak in the autocorrelation function indicates periodicities. But these periodicities are expressed as _lags_, which corresponds to the duration of one period. If you want to see instead periodicities as frequencies (similar to `sig.spectrum`), use the `'Freq'` option:
+```
+sig.autocor(e,'Freq')
+```
+And again you can specify the range of frequencies. For instance:
+```
+sig.autocor(e,'Freq','Max',10,'Hz')
+```
+
+For more information about [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor), click on the link.
+
+## sig.filterbank
+
+Something more technical, not necessarily useful for you, but of interest for experts in signal processing. Here is an example of more complex operation that can be performed: the decomposition of the signal into different channels corresponding to different frequency regions:
+```
+f = sig.filterbank('test.wav','CutOff',[-Inf,1000,5000])
+```
+This decomposes the initial audio file into 2 channels based on a bank of 2 filters: one low-pass with CutOff 500 Hz, and one high-pass with CutOff 500 Hz.
+
+You can play each channel separately:
+```
+sig.play(f)
+```
+
+You can then compute any operation on each channel separately, for instance:
+```
+e = sig.envelope(f)
+```
+And you can finally sum back all the channels together:
+```
+e = sig.sum(e)
+```
+
+For more information about [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank), click on the link.
+
+# Useful general tricks
+
+## 'Folder'
+
+You can perform any operation to a whole folder of files. For instance, if you would like to analyse all the audio and text files available in the mining suite distribution, first select the `miningsuite` folder as your _Current Folder_ in Matlab. Then Instead of writing the name of a particular file, write the `'Folder'` keyword instead. For instance:
+```
+sig.spectrum('Folder')
+```
+
+## get data
+
+This paragraph requires some basic knowledge of Matlab. If you are not familiar with Matlab, you can skip this for the moment.
+
+You have noticed that every time you perform a command, you obtain either a graphic on a new window, or the display of a single value directly in Matlab's Command Window. But you can of course get the actual numerical results in a Matlab structure (an array, for instance).
+
+For instance, if you store the result of your analysis in a variable:
+```
+a = sig.spectrum('test.wav')
+```
+
+Then you can use the following syntax to output the actual results in Matlab.
+```
+a.getdata
+```
+
+When extracting peaks:
+```
+p = sig.peaks(e)
+```
+you can get the position of each peak:
+```
+get(p,'PeakPos')
+```
+and the value associated to each peak:
+```
+get(p,'PeakVal')
+```
+
+More information in the [Advanced use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use) page.
+
+## show design
+
+Let's suppose we compute a series of operations such as the following:
+```
+f = sig.filterbank('test.wav','CutOff',[-Inf,1000,5000]);
+e = sig.envelope(f);
+s = sig.sum(e);
+p = sig.peaks(s);
+```
+Then it is possible to see again the series of operations, with detailed information about all the parameters, by using the `.show` command:
+```
+p.show
+```
+
+## sig.Signal
+
+Again for Matlab experienced users, you can import in the MiningSuite any data you have already computed in Matlab. For instance let's say we generate an array using this Matlab command:
+```
+c = rand(100,1)
+```
+Then we can import this array as values of `sig.signal`. Here you need to know that `sig.signal` actually outputs a Matlab object of class `sig.Signal`. So to create your own object, use the `sig.Signal` method:
+```
+sig.Signal(c)
+```
+You can specify the sampling rate:
+```
+sig.Signal(c,'Srate',100)
+```
+I have not yet added a proper documentation of those classes in the MiningSuite. Please use the discussion list if you have any question meanwhile.
+
+# Study further
 
 Each operator accepts a set of options. There is a large list of operators available in SigMinr. Check the list of operators [here](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite) and learn more about each operator by clicking on the links.
 
