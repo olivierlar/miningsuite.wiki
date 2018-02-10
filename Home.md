@@ -1,12 +1,10 @@
 # What is the _MiningSuite_?
 
-_MiningSuite_ is a comprehensive Matlab framework for signal, audio and music analysis, articulating audio and symbolic approaches.
+The _MiningSuite_ is a free open-source and comprehensive Matlab framework for the analysis of signals, audio recordings, music recordings and music scores (and soon video, and more to come later) under a common modular framework.
 
-This framework is a [continuation](https://github.com/olivierlar/miningsuite/wiki/Transition-from-MIRtoolbox) of the [_MIRtoolbox_](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox) project, going further into the design of an innovative environment offering a large range of audio and music analysis tools that can be freely articulated via a highly adaptive syntactic layer on top of Matlab. The _MiningSuite_ is a substantial step forward for several reasons:
-- Audio and symbolic analyses are unified into a single framework.
-- Exhaustive pattern mining capabilities allow detailed motivic and metrical analyses.
-- The _MiningSuite_ features an innovative and integrative set of symbolic-based musicological tools.
-- The code and architecture has been entirely rebuilt, in order to foster computational efficiency, code readability, organisation and generality. The project has migrated to an open-source collaborative environment open to all contributors.
+The MiningSuite adds a syntactic layer on top of Matlab, so that advanced operations can be specified using a simple and adaptive syntax. This makes the Matlab environment very easy to use for beginners, and in the same time allows power users to design complex workflows in a modular and concise way through a simple assemblage of operators featuring a large set of options.
+
+The MiningSuite is an [extension](https://github.com/olivierlar/miningsuite/wiki/Transition-from-MIRtoolbox) of [_MIRtoolbox_](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox), a Matlab toolbox that has become a reference tool in the Music Information Retrieval (MIR) research and academic community.
 
 A more complete description of the _MiningSuite_ can be found on [this page](https://github.com/olivierlar/miningsuite/wiki/MiningSuite).
 
