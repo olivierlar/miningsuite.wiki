@@ -12,6 +12,6 @@ The integration of expertise developed in separate areas of study into common mo
 
 The [Guided Tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour) offers a panorama of the capabilities offered in the MiningSuite.
 
-MiningSuite is among others the official [continuation of MIRtoolbox](https://github.com/olivierlar/miningsuite/wiki/Transition-from-MIRtoolbox), currently at version 1.7. MiningSuite can therefore be considered as MIRtoolbox 2.x
+MiningSuite is among others the official [continuation of MIRtoolbox](https://github.com/olivierlar/miningsuite/wiki/Transition-from-MIRtoolbox), currently at version 1.7.1. MiningSuite can therefore be considered as MIRtoolbox 2.x
 
 See also the [Development Status](https://github.com/olivierlar/miningsuite/wiki/Development-Status).
