@@ -1,4 +1,4 @@
-_MiningSuite_ is among others the official continuation of [_MIRtoolbox_](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox), currently at version 1.7. _MiningSuite_ can therefore be considered as MIRtoolbox 2.x
+_MiningSuite_ is among others the official continuation of [_MIRtoolbox_](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox), currently at version 1.7.1. _MiningSuite_ can therefore be considered as MIRtoolbox 2.x
 
 The following pages document the transition from _MIRtoolbox_ 1.x to _MiningSuite_:
 
