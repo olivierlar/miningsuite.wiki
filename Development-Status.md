@@ -22,14 +22,13 @@ The MiningSuite features among other a complete redesign and rewriting of the ar
 
 # Near-term goals and needs
 
-* Version 0.11 (Spring 2018):
+* Version 0.11 (to be ready for the [MusicHackLab](https://www.hf.uio.no/ritmo/english/news-and-events/events/musiclab/2018/MusicHackLab/) on 23.8.2018):
   * Second beta version of the audio part of MiningSuite (MIRtoolbox 2.0). All the operators available in MIRtoolbox 1.x that are deemed eligible to be implemented in the MiningSuite should be completely implemented.
+
+* Version 1.0 (to be ready for the [Late-Breaking/Demo session at ISMIR 2018](http://ismir2018.ircam.fr/pages/call-LBD.html) on 27.9.2018):
+  * First public version of the audio part of MiningSuite (MIRtoolbox 2.0). A complete test ensures that the results given by the operators are correct, at least congruent with the results in MIRtoolbox.
   * All the operators available in MIDItoolbox that are deemed eligible to be implemented in the MiningSuite should be completely implemented.
   * All other parts of the MiningSuite (symbolic analysis of music besides MIDItoolbox, PatMinr, etc.) should form a consistent ensemble.
-
-* Version 1.0 (Mid-2018):
-  * It would correspond to the first public version of the audio part of MiningSuite (hence MIRtoolbox 2.0). A complete test bench ensures that the results given by the operators are correct, at least congruent with the results in MIRtoolbox. **Your help would be highly appreciated: the systematic tests duties could be distributed to a network of contributors.**
-  * Same check for MIDItoolbox integration.
   * The documentation of all the operators available in the MiningSuite should be extensive and complete. **Your help would be highly appreciated: the online documentation on GitHub is a wiki.** The whole documentation should be available also as a single HTML page, as well as a document included in the distribution. Besides the documentation of each operator should also be added at the top of the Matlab code, so that it could be accessed directly in the Matlab environment. **Does anyone know how to automate the generation of these redundant documents?**
   * The documentation concerning the possibility by users to create their own operators should be extensive and complete as well. The code of the operators available in the MiningSuite should be clearly readable, so that the operators implementation should be entirely transparent to the interested users and contributors (hence not a black box). 
   * The documentation related to the architecture and code of the internal mechanisms of the MiningSuite should be as extensive as possible as well, so that any developer contributing to the project could understand how the MiningSuite is constructed and could work on its further development.
