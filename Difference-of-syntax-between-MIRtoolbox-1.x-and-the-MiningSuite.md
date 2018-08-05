@@ -1,7 +1,9 @@
 Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIRtoolbox_ Users' Manual. For each _MIRtoolbox_ operator is indicated the corresponding syntax in the _MiningSuite_.
 
+1. Introduction
 - [`miraudio`](#miraudio)
 - [`mirgetdata`](#mirgetdata)
+- [`get`](#get)
 
 # `miraudio`
 
@@ -10,6 +12,10 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 # `mirgetdata`
 
 `mirgetdata(a)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `a.getdata`
+
+# `get`
+
+`get(a,'Sampling')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `get(a,'State')`
 
 # to be continued
 
