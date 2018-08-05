@@ -10,7 +10,8 @@ Make sure that you include the file extension when specifying the file name.
    * audio files: .wav, .ogg, .flac, .au, .aiff, .aif, .aifc, as well as .mp3, .m4a and .mp4 for Windows® 7 (or later), Macintosh, and Linux®
 
 * [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)) object: for further transformations.
-In particular, if you have Matlab arrays that you would like to import as signals, create a [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)) object first.
+  * The output of `sig.signal` is a `sig.Signal`object, which can be further transformed by calling again `sig.signal`.
+  * If you have Matlab arrays that you would like to import as signals, create a [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)) object. You can then call `sig.signal` to perform additional operations on your signal.
 
 * `sig.design` object
 
