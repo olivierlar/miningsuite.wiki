@@ -11,6 +11,8 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 
 `miraudio(`...`)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.signal`](https://github.com/olivierlar/miningsuite/wiki/sig.signal)`(`...`)`
 
+`miraudio(`_v_`,`_sr_`)`, where _v_ is a column vector and _sr_ is the sampling rate of the signal, &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal_(class))`(`_v_`,'Srate',`_sr_`)`
+
 # `mirgetdata`
 
 `mirgetdata(a)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `a.getdata`
