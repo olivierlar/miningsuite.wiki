@@ -4,6 +4,8 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 - [`miraudio`](#miraudio)
 - [`mirgetdata`](#mirgetdata)
 - [`get`](#get)
+2. Basic operators
+- [`miraudio`](#miraudio)
 
 # `miraudio`
 
