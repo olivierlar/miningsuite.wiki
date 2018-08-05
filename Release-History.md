@@ -1,0 +1,39 @@
+# Version 0.11
+In preparation
+
+Changes since first beta version (0.10.1.1)
+
+## _SigMinr_
+
+New features:
+* `sig.signal`: 'FWR' option to perform Full Wave Rectification.
+
+Bug fixes:
+* `sig.design`: bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
+* `sig.novelty`: Missing script added to distribution: convolve2.m by David Young, Department of Informatics, University of Sussex.
+
+Improvements:
+* `sig.design`: `'Folder'` can recognize non audio and non MIDI files (such as csv text files).
+* `sig.Signal.display`: text messages improved when input is not related to audio files.
+
+## _VidMinr_
+
+Was not working yet.
+
+# Version 0.10.1.1
+Released on Feb 8, 2018 (Version number in Contents.m is set. to 0.10)
+
+Minor bug fix compared to 0.10.1:
+
+- `sig.evaleach`: removal of fields in delimited text and spreadsheets was not working with recent versions of _Matlab_
+
+# Version 0.10.1
+Released on Feb 8, 2018 (Version number in Contents.m is set. to 0.10)
+
+Minor bug fixes compared to 0.10:
+
+- Version number was not updated, was still set to 0.9.2.github
+
+- `mus.keystrength`: gomezprofs.mat file was missing in the distribution.
+
+- `mus.keysom`: keysomaudiodata.mat file was missing in the distribution.
