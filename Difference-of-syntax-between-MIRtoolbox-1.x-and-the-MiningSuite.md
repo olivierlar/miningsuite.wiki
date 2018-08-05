@@ -9,15 +9,19 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 
 # `miraudio`
 
-`miraudio(`...`)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `sig.signal(`...`)`
+`miraudio(`...`)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.signal`](https://github.com/olivierlar/miningsuite/wiki/sig.signal)`(`...`)`
 
 # `mirgetdata`
 
 `mirgetdata(a)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `a.getdata`
 
+cf. [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use)
+
 # `get`
 
 `get(a,'Sampling')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `get(a,'State')`
+
+cf. [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use)
 
 # to be continued
 
