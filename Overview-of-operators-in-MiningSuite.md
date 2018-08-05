@@ -2,6 +2,7 @@ The MiningSuite is decomposed into packages:
 
 # _SigMinr_: Signal processing
 
+Operators:
 * [`sig.signal`](https://github.com/olivierlar/miningsuite/wiki/sig.signal): signal waveform
 * [`sig.frame`](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option): frame decomposition
 * [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank): filterbank decomposition
@@ -31,6 +32,9 @@ The MiningSuite is decomposed into packages:
 * [`sig.std`](https://github.com/olivierlar/miningsuite/wiki/sig.std): standard deviation along frames
 * [`sig.median`](https://github.com/olivierlar/miningsuite/wiki/sig.median): median along frames
 * [`sig.histogram`](https://github.com/olivierlar/miningsuite/wiki/sig.histogram): histogram
+
+Classes:
+* [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)): signal waveform
 
 # _AudMinr_: Auditory modelling
 
