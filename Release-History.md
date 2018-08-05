@@ -16,7 +16,7 @@ Bug fixes:
 Improvements:
 * `sig.design`: `'Folder'` can recognize non audio and non MIDI files (such as csv text files).
 * `sig.Signal.display`: text messages improved when input is not related to audio files.
-* `sig.evaleach`: avoids displaying warning MATLAB:table:ModifiedAndSavedVarnames.
+* `sig.evaleach`: avoids displaying warning `MATLAB:table:ModifiedAndSavedVarnames`.
 
 ## _VidMinr_
 
