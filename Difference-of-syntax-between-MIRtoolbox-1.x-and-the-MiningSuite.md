@@ -25,6 +25,6 @@ cf. [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use)
 
 cf. [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use)
 
-# to be continued
+# Document incomplete, work in progress...
 
-(Work in progress..)
+Back to [Transition from MIRtoolbox](https://github.com/olivierlar/miningsuite/wiki/Transition-from-MIRtoolbox)
