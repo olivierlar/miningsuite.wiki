@@ -32,8 +32,9 @@ Released on Feb 8, 2018 (Version number in Contents.m is set. to 0.10)
 
 Minor bug fixes compared to 0.10:
 
-- Version number was not updated, was still set to 0.9.2.github
-
 - `mus.keystrength`: gomezprofs.mat file was missing in the distribution.
 
 - `mus.keysom`: keysomaudiodata.mat file was missing in the distribution.
+
+# Version 0.10
+Released on Feb 8, 2018 (Version number in Contents.m erroneously kept to 0.9.2.github)
