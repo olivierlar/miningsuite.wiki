@@ -9,7 +9,7 @@ Make sure that you include the file extension when specifying the file name.
    * spreadsheet files: .xls, .xlsb, .xlsm, .xlsx, .xltm, .xltx, .ods (only numerical fields are taken into consideration)
    * audio files: .wav, .ogg, .flac, .au, .aiff, .aif, .aifc, as well as .mp3, .m4a and .mp4 for Windows® 7 (or later), Macintosh, and Linux®
 
-* `sig.Signal` object: for further transformations.
+* [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)) object: for further transformations.
 
 * `sig.design` object
 
