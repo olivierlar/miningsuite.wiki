@@ -21,7 +21,7 @@ cf. [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use)
 
 # `get`
 
-`get(a,'Sampling')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `get(a,'State')`
+`get(a,'Sampling')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `get(a,'Srate')`
 
 cf. [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use)
 
