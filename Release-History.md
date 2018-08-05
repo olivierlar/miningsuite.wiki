@@ -25,14 +25,14 @@ Improvements:
 Was not working yet.
 
 # Version 0.10.1.1
-Released on Feb 8, 2018 (Version number in Contents.m is set. to 0.10)
+Released on Feb 8, 2018 (Version number in Contents.m is set to 0.10)
 
 Minor bug fix compared to 0.10.1:
 
 - `sig.evaleach`: removal of fields in delimited text and spreadsheets was not working with recent versions of _Matlab_
 
 # Version 0.10.1
-Released on Feb 8, 2018 (Version number in Contents.m is set. to 0.10)
+Released on Feb 8, 2018 (Version number in Contents.m is set to 0.10)
 
 Minor bug fixes compared to 0.10:
 
