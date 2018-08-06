@@ -11,7 +11,9 @@ New features:
 Bug fixes:
 * `sig.design`: bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
 * `sig.novelty`: Missing script added to distribution: convolve2.m by David Young, Department of Informatics, University of Sussex.
-* `sig.frame` was not working with `sig.flux` input.
+* `sig.frame`:
+  * was not working with `sig.flux` input.
+  * was not working with input with peak data. Now peak data is cleared.
 * `sig.evaleach`: MIDI format checker could return error.
 
 Improvements:
