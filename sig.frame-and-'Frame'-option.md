@@ -29,7 +29,7 @@ then we can perform any computation on each of the successive frame easily. For 
 
 The two first previous commands can be condensed into one line, using the `‘Frame’` option.
 
-**`a = sig.input(‘mysong.wav’,’Frame’)`**
+**`a = sig.signal(‘mysong.wav’,’Frame’)`**
 
 The three commands can be condensed into one line also using the `‘Frame’` option.
 
