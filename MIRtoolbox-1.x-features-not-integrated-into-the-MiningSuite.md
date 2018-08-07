@@ -1,6 +1,6 @@
 This page documents all the features in _MIRtoolbox_ 1.x features that have not been integrated into the _MiningSuite_. For each missing feature, it is explained why the feature has not been implemented. It is also indicated if its addition is planned.
 
-# _miraudio_
+# `miraudio`
 
 - `'Extract'`: Additional optional arguments `'Middle'` and `'End'`: Will be integrated whenever the need arises
 
@@ -11,6 +11,12 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 - Summation of waveforms using `+`. Marginal use
 
 - `'Centered'` and `'NBits'` output fields: useless
+
+# `mirenvelope`
+
+- for the `'Filter'` method: `'Trim'`, `'PreSilence'`, `'PostSilence'` are not implemented.
+
+- for the `'Spectro'` method: `'Freq'`, `'Mel'`, `'Bark'`, `'Cents'`, `'Terhardt'`, `'PreSilence'`, `'PostSilence'` are not implemented.
 
 # Document incomplete, work in progress...
 
