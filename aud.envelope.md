@@ -6,6 +6,8 @@ Same as in [sig.envelope](https://github.com/olivierlar/miningsuite/wiki/sig.env
 
 # Post-processing options
 
+* `aud.envelope(…,'Mu',`_mu_`)` computes the logarithm of the envelope, before the eventual differentiation, using a mu-law compression.. Default value for _mu_ when `'Mu'` is called: 100
+
 * `aud.envelope(…,'Lambda',`_l_`)` sums the half-wave rectified envelope with the non-differentiated envelope, using the respective weight 0<l<1 and (1-l). Default value for _lambda_: .8
 
 # Preselected model
