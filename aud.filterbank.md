@@ -19,7 +19,7 @@ Two basic types of filterbanks are proposed:
 
 ## `'2Channels'`
 
-`aud.filterbank(…,'2Channels'`) performs a computational simplification of the filterbank using just two channels, one for low-frequencies, below 1000 Hz, and one for high-frequencies, over 1000 Hz (Tolonen and Karjalainen, 2000). On the high-frequency channel is performed an envelope extraction using a half-wave rectification and the same low-pass filter used for the low-frequency channel. This filterbank is mainly used for multi-pitch extraction (cf. AudPitch).
+`aud.filterbank(…,'2Channels'`) performs a computational simplification of the filterbank using just two channels, one for low-frequencies, below 1000 Hz, and one for high-frequencies, over 1000 Hz (Tolonen and Karjalainen, 2000). On the high-frequency channel is performed an envelope extraction using a half-wave rectification and the same low-pass filter used for the low-frequency channel. This filterbank is mainly used for multi-pitch extraction (cf. [`aud.pitch`](https://github.com/olivierlar/miningsuite/wiki/aud.pitch)).
 
 # Further options
 
