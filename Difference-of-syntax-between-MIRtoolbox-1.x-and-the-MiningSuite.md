@@ -7,6 +7,8 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 2. Basic operators
 - [`miraudio`](#miraudio)
 - [`mirframe` and `'Frame'`](#mirframe-and-frame)
+- [`mirfilterbank`](#mirfilterbank)
+
 
 # `miraudio`
 
@@ -37,6 +39,10 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 (cf. [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use))
 
 `get(`...`,'Framed')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; check if `get(`...`,'Frate')` is equal or different from `0`
+
+# `mirfilterbank`
+
+Default `mirfilterbank` (i.e., `mirfilterbank(`...`,'Gammatone')`) &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`aud.filterbank`](https://github.com/olivierlar/miningsuite/wiki/aud.filterbank)
 
 # `mirgetdata`
 
