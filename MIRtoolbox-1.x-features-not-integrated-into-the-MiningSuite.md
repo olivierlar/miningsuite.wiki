@@ -14,9 +14,9 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 # `mirenvelope`
 
-- for the `'Filter'` method: `'Trim'`, `'PreSilence'`, `'PostSilence'` are not implemented.
+- for the `'Filter'` method: `'Trim'`, `'PreSilence'`, `'PostSilence'`
 
-- for the `'Spectro'` method: `'Freq'`, `'Mel'`, `'Bark'`, `'Cents'`, `'Terhardt'`, `'PreSilence'`, `'PostSilence'` are not implemented.
+- for the `'Spectro'` method: `'Freq'`, `'Mel'`, `'Bark'`, `'Cents'`, `'Terhardt'`, `'PreSilence'`, `'PostSilence'`
 
 # Document incomplete, work in progress...
 
