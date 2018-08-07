@@ -54,7 +54,7 @@ Preselected filterbanks (`'Mel'`,`'Bark'`,`'Scheirer'`,`'Klapuri'`) are in `aud.
 
 `mirenvelope ` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope)
 
-But if you use '`Mu'`, '`Lambda'` or `'Klapuri06'`, call [`aud.envelope`](https://github.com/olivierlar/miningsuite/wiki/aud.envelope) instead
+But if you use '`Mu'`, '`Lambda'` or `'Klapuri06'`, call [`aud.envelope`](https://github.com/olivierlar/miningsuite/wiki/aud.envelope) instead.
 
 # `mirgetdata`
 
