@@ -31,6 +31,13 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 
 `mirspectrum(`...`,'Frame','Hop',h,'/1')`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp;  `sig.spectrum(`...`,'FrameHop',h,'/1')`
 
+`get(`...`,'FramePos')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `get(`...`,'Fstarts')`, `get(`...`,'Fends')`
+
+`get(`...`,'FrameRate')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `get(`...`,'Frate')`
+(cf. [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use))
+
+`get(`...`,'Framed')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; check if `get(`...`,'Frate')` is equal or different from `0`
+
 # `mirgetdata`
 
 `mirgetdata(a)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `a.getdata`
