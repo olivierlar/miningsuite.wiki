@@ -8,7 +8,7 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 - [`miraudio`](#miraudio)
 - [`mirframe` and `'Frame'`](#mirframe-and-frame)
 - [`mirfilterbank`](#mirfilterbank)
-
+- [`mirenvelope`](#mirenvelope)
 
 # `miraudio`
 
@@ -49,6 +49,10 @@ Default `mirfilterbank` (i.e., `mirfilterbank(`...`,'Gammatone')`) &nbsp;&nbsp;&
 `mirfilterbank(`...`,'Manual'`,_f_`)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank)`(`...`,'CutOff'`,_f_`)`
 
 Preselected filterbanks (`'Mel'`,`'Bark'`,`'Scheirer'`,`'Klapuri'`) are in `aud.filterbank`.
+
+# `mirenvelope`
+
+`mirenvelope ` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope)
 
 # `mirgetdata`
 
