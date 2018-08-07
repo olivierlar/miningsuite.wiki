@@ -107,8 +107,6 @@ Different operations can be performed on the envelope curve:<br>
 <ul><li><code>sig.envelope(…,'Log')</code> computes the common logarithm (base 10) of the envelope.<br>
 <ul><li><code>sig.envelope(…,'MinLog',</code><i>ml</i><code>)</code> selects the data in the logarithmic range [<i>-ml</i> dB, 0 dB], where 0 dB corresponds to the maximal logarithmic amplitude, and excludes the data below that range.</li></ul></li></ul>
 
-* `sig.envelope(…,'Mu',`_mu_`)` computes the logarithm of the envelope, before the eventual differentiation, using a mu-law compression.. Default value for _mu_ when `'Mu'` is called: 100
-
 <ul><li><code>sig.envelope(…,‘Power')</code> computes the power (square) of the envelope.</li></ul>
 
 <ul><li><code>sig.envelope(…,'Diff')</code> computes the differentiation of the envelope, i.e., the differences between successive samples.<p></li></ul>
