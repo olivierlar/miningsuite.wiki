@@ -44,6 +44,12 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 
 Default `mirfilterbank` (i.e., `mirfilterbank(`...`,'Gammatone')`) &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`aud.filterbank`](https://github.com/olivierlar/miningsuite/wiki/aud.filterbank)
 
+`mirfilterbank(`...`,'2Channels')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `aud.filterbank(`...`,'2Channels')`
+
+`mirfilterbank(`...`,'Manual'`,_f_`)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank)`(`...`,'CutOff'`,_f_`)`
+
+Preselected filterbanks (`'Mel'`,`'Bark'`,`'Scheirer'`,`'Klapuri'`) are in `aud.filterbank`.
+
 # `mirgetdata`
 
 `mirgetdata(a)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `a.getdata`
