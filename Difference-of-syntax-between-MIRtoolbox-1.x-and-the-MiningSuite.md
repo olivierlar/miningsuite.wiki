@@ -22,6 +22,8 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 
 `mirframe(`...`,'Hop',`...`)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `sig.frame(`...`,'FrameHop',`...`)`
 
+`mirspectrum(`...`,'Frame')`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp;  `sig.spectrum(`...`,'Frame')`
+
 `mirspectrum(`...`,'Frame',l,'s',h,'/1')`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp;  `sig.spectrum(`...`,'FrameSize',l,'s','FrameHop',h,'/1')`
 
 `mirspectrum(`...`,'Frame','Hop',h,'/1')`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp;  `sig.spectrum(`...`,'FrameHop',h,'/1')`
