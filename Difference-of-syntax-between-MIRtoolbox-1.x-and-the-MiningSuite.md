@@ -10,6 +10,8 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 - [`mirfilterbank`](#mirfilterbank)
 - [`mirenvelope`](#mirenvelope)
 
+Document incomplete, work in progress...
+
 # `miraudio`
 
 `miraudio` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.signal`](https://github.com/olivierlar/miningsuite/wiki/sig.signal)
