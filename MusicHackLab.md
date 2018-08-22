@@ -91,7 +91,7 @@ We can extract a lot of information for the audio recordings. We will focus in p
 
 We can first simply display the audio signal itself.
 ```
-a = sig.signal('P2.wav');
+a = sig.signal('P2.wav')
 ```
 
 We can display the temporal evolution of the dynamics, by computing the energy (or more precisely the Root-Mean-Square) for the successive time frames in the signal:
