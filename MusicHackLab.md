@@ -100,8 +100,15 @@ r = sig.rms('P2.wav','Frame','FrameSize',.1,'FrameHop',1)
 ```
 Here the frame are .1 second long and move every .1 second, hence we obtain a signal that has the same sampling rate as for the sensor data (10 Hz).
 
-We can display both the sensor data and the audio waveform and RMS and play the audio recordings at the same time:
+We can play the music while looking at the RMS curve, with a cursor showing the successive temporal locations:
+```
+t = sig.sync('P2.wav',r)
+t.play
+```
+
+We can display both the sensor data and the audio waveform and RMS and play the audio at the same time:
 ```
 t = sig.sync(s,'P2.wav',23,a,23,r,23)
 t.play
 ```
+
