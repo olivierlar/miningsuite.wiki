@@ -36,3 +36,17 @@ As we need to store this signal for further computation, we can save it in a var
 ```
 s = sig.signal('p2.csv','Sampling',10)
 ```
+
+## Periodicity analysis
+
+Lots of various operations can be performed on the signal using the _MiningSuite_. But one operation that is particularly adapted to this kind of signal is to detect periodic patterns in the signal. To do, we can compute an autocorrelation function:
+```
+sig.autocor(s)
+```
+Peaks in the autocorrelation curves indicate periodicities at particular frequencies. These periodicities are estimated globally throughout the whole signals.
+
+We can also detect the presence of periodicities locally at particular temporal regions in the signals. To do so, we can decompose the signal into frames and compute the autocorrelation function for each successive frame:
+```
+sig.autocor(s,'FrameSize',10,'FrameHop',.1)
+```
+Here we indicate frames of 10 seconds, that moves every 10% of the frame length (hence 1 second). 
