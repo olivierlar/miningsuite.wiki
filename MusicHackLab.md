@@ -126,9 +126,21 @@ sig.centroid('P2.wav','Frame','FrameSize',.1,'FrameHop',1)
 
 Other spectral moments can be considered, such as sig.spread, sig.skewness, sig.kurtosis, etc.
 
-## Rhythmic analysis
+## Rhythmical analysis
 
 Because the piece P2 does not use percussion, and is based on very subtle pulsation that is not clearly shown in the signal, a complete rhythmical/metrical analysis is quite challenging. For the time being, we can observe the clarity of the underlying pulsation:
 ```
 mus.pulseclarity('P2.wav','Frame','Mix')
+```
+
+## Tonal analysis
+
+In order to get a simple curve showing some aspects related to tonality, we can estimate the tonal clarity, which is the second output of this command:
+```
+mus.key('P2.wav','Frame','Mix')
+```
+
+We can also get an idea about the degree of "majorness" of each instant of time in the piece:
+```
+mus.majorness('P2.wav','Frame','Mix')
 ```
