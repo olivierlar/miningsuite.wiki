@@ -82,3 +82,20 @@ We can also detect the presence of similar behaviour between pairs of participan
 sig.crosscor(s,'Frame','FrameSize',20,'FrameHop',.1)
 ```
 Here we indicate frames of 20 seconds, that moves every 10% of the frame length (hence 2 seconds).
+
+# Analysis of music recording
+
+We can extract a lot of information for the audio recordings. We will focus in particular on analyses that are well suited to the particular type of music under study.
+
+## Simple operations
+
+We can first simply display the audio signal itself.
+```
+a = sig.signal('P2.wav');
+```
+
+We can display the temporal evolution of the dynamics, by computing the energy (or more precisely the Root-Mean-Square) for the successive time frames in the signal:
+```
+r = sig.rms('P2.wav','Frame','FrameSize',.1,'FrameHop',1)
+```
+Here the frame are .1 second long and move every .1 second, hence we obtain a signal that has the same sampling rate as for the sensor data (10 Hz).
