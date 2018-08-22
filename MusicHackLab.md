@@ -8,11 +8,11 @@ If you are student or employee at the University of Oslo, you can [directly acce
 
 Download the [latest version of MiningSuite in the GitHub repository](https://github.com/olivierlar/miningsuite/archive/master.zip).
 
-To use the toolbox, simply add the downloaded folder _miningsuite-[ver]_ (where _[ver]_ is the version number) to your _Matlab_ path. [(Here is how to do that)](https://fr.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
+To use the toolbox, simply add the downloaded folder _miningsuite-master_ to your _Matlab_ path. [(Here is how to do that)](https://fr.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
 
-The list of operators available in the _MiningSuite_, stored in file `Contents.m`, can also be displayed by typing **`help miningsuite-`_[ver]_** (where _[ver]_ is the version number) in _Matlab_.
+The list of operators available in the _MiningSuite_, stored in file `Contents.m`, can also be displayed by typing **`help miningsuite-master`** in _Matlab_.
 
-If you prefer, you can rename the downloaded folder _miningsuite-[ver]_ to simply _miningsuite_. (Don't forget to update the path in Matlab.) In that way, you can simply write **`help miningsuite`**
+If you prefer, you can rename the downloaded folder _miningsuite-master_ to simply _miningsuite_. (Don't forget to update the path in Matlab.) In that way, you can simply write **`help miningsuite`**
 
 You can access the documentation [online](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite).
 
