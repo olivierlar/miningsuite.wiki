@@ -2,7 +2,7 @@
 
 The _MiningSuite_ requires _Matlab_ 7.6 (r2008a) or newer versions. However version 8.2 (r2013b) or newer is strongly recommended, because _MiningSuite_ easily crashes on previous versions. The _MiningSuite_ also requires that the _Signal Processing Toolbox_, one of the optional sub-packages of _Matlab_, be properly installed. But actually, a certain number of operators can adapt to the absence of this toolbox, and can produce more or less reliable results. But for serious use of the _MiningSuite_, we strongly recommend a proper installation of the _Signal Processing Toolbox_.
 
-If you are student or employee at the University of Oslo, you can [directly access a suitable version of Matlab from your browser](https://kiosk.uio.no).
+If you are student or employee at the University of Oslo, you can [directly access a suitable version of Matlab from your browser](https://view.uio.no/portal/webclient/index.html).
 
 # Installation
 
