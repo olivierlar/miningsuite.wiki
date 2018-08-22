@@ -144,3 +144,5 @@ We can also get an idea about the degree of "majorness" of each instant of time 
 ```
 mus.majorness('P2.wav','Frame','Mix')
 ```
+
+These are just examples, check the [online documentation](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite) for more inspiration...
