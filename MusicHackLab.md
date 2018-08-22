@@ -6,7 +6,7 @@ If you are student or employee at the University of Oslo, you can [directly acce
 
 # Installation
 
-Download the latest public version (0.11) of MiningSuite, _**soon**_ available in the [Releases](https://github.com/olivierlar/miningsuite/releases) section of the wiki home page.
+Download the [latest version of MiningSuite in the GitHub repository](https://github.com/olivierlar/miningsuite/archive/master.zip).
 
 To use the toolbox, simply add the downloaded folder _miningsuite-[ver]_ (where _[ver]_ is the version number) to your _Matlab_ path. [(Here is how to do that)](https://fr.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
 
