@@ -19,7 +19,9 @@ Bug fixes:
 
 Improvements:
 * `sig.design`: `'Folder'` can recognize non audio and non MIDI files (such as csv text files).
-* `sig.Signal.display`: text messages improved when input is not related to audio files.
+* `sig.Signal.display`:
+   * text messages improved when input is not related to audio files.
+   * in multi-channel mode, display of channel name or number.
 * `sig.evaleach`: avoids displaying warning `MATLAB:table:ModifiedAndSavedVarnames`.
 * `sig.frame`: generalised to input where the `'sample'` dimension is the 3rd dimension.
 * `sig.autocor`: summation across channel is not performed anymore by default when using the `'coeff'` option, but is controlled using a new option `'coeffXchannels'`.
