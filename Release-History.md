@@ -7,6 +7,7 @@ Changes since first beta version (0.10.1.1)
 
 New features:
 * `sig.signal`: `'FWR'` option to perform Full Wave Rectification.
+* `sig.crosscor`: [to document]
 
 Bug fixes:
 * `sig.design`: bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
