@@ -31,3 +31,8 @@ sig.signal('p2.csv','Sampling',10)
 Here the breath data was collected with a sampling rate of 10 Hz. That is why we indicate this sampling rate when calling `sig.signal`.
 
 A new window appears, with a figure showing the 10 different breath signals.
+
+As we need to store this signal for further computation, we can save it in a variable, for instance 's':
+```
+s = sig.signal('p2.csv','Sampling',10)
+```
