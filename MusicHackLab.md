@@ -19,3 +19,13 @@ You can access the documentation [online](https://github.com/olivierlar/miningsu
 # Audio files
 
 You can get the audio files here as soon as the MusicHackLab starts.
+
+# Analysis of sensor data
+
+The sensor data collected during MusicLab vol.1 and 2 are stored in CSV files.
+ 
+You can load and display any of those files (for instance the file P2.csv in vol. 2) by using this command in Matlab:
+```
+sig.signal('p2.csv','Sampling',10)
+```
+Here the breathing data was collected with a sampling rate of 10 Hz. That is why we indicate this sampling rate when calling `sig.signal`.
