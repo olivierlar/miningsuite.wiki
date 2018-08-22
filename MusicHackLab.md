@@ -112,3 +112,23 @@ t = sig.sync(s,'P2.wav',23,a,23,r,23)
 t.play
 ```
 
+## Timbral analysis
+
+We can compute the spectrogram, for instance:
+```
+sp = sig.spectrum('P2.wav','Frame','Max',20000,'dB')
+```
+
+We can compute the spectral centroid, either using our previous spectrogram or not, for instance:
+```
+sig.centroid('P2.wav','Frame','FrameSize',.1,'FrameHop',1)
+```
+
+Other spectral moments can be considered, such as sig.spread, sig.skewness, sig.kurtosis, etc.
+
+## Rhythmic analysis
+
+Because the piece P2 does not use percussion, and is based on very subtle pulsation that is not clearly shown in the signal, a complete rhythmical/metrical analysis is quite challenging. For the time being, we can observe the clarity of the underlying pulsation:
+```
+mus.pulseclarity('P2.wav','Frame','Mix')
+```
