@@ -16,15 +16,17 @@ If you prefer, you can rename the downloaded folder _miningsuite-[ver]_ to simpl
 
 You can access the documentation [online](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite).
 
-# Audio files
+# Preparation of data and audio files
+
+The sensor data collected during MusicLab vol.1 and 2 are stored in CSV files.
 
 You can get the audio files here as soon as the MusicHackLab starts.
 
-# Analysis of sensor data
+To facilitate the work, please store both sensor and audio in a single folder, and choose that folder as Current Directory in Matlab.
 
-The sensor data collected during MusicLab vol.1 and 2 are stored in CSV files.
+# Analysis of sensor data
  
-You can load and display any of those files (for instance the file P2.csv in vol. 2) by using this command in Matlab:
+You can load and display any of the sensor CSV files (for instance the file P2.csv in vol. 2) by using this command in Matlab:
 ```
 sig.signal('p2.csv','Sampling',10)
 ```
@@ -35,6 +37,22 @@ A new window appears, with a figure showing the 10 different breath signals.
 As we need to store this signal for further computation, we can save it in a variable, for instance 's':
 ```
 s = sig.signal('p2.csv','Sampling',10)
+```
+
+## Playing the audio
+
+We can play the audio recording of the piece while looking at the curve (with a cursor progressively showing us the successive temporal positions in each curve).
+
+First we need to sync together the sensor data and the audio recording. Corresponding sensor data and audio recordings do not start at the same time, so we need to indicate the delay between the two signals.
+
+For instance, for the second piece in vol. 2, there is a 23 s delay of the audio with respect to the breath data. We can sync them together using this command:
+```
+t = sig.sync(s,'P2.wav',23)
+```
+
+In this way, we can now play the two files in sync:
+```
+t.play
 ```
 
 ## Periodicity analysis
