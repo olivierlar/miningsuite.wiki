@@ -15,3 +15,7 @@ The list of operators available in the _MiningSuite_, stored in file `Contents.m
 If you prefer, you can rename the downloaded folder _miningsuite-[ver]_ to simply _miningsuite_. (Don't forget to update the path in Matlab.) In that way, you can simply write **`help miningsuite`**
 
 You can access the documentation [online](https://github.com/olivierlar/miningsuite/wiki/Overview-of-operators-in-MiningSuite).
+
+# Audio files
+
+You can get the audio files here as soon as the MusicHackLab starts.
