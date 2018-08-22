@@ -28,4 +28,6 @@ You can load and display any of those files (for instance the file P2.csv in vol
 ```
 sig.signal('p2.csv','Sampling',10)
 ```
-Here the breathing data was collected with a sampling rate of 10 Hz. That is why we indicate this sampling rate when calling `sig.signal`.
+Here the breath data was collected with a sampling rate of 10 Hz. That is why we indicate this sampling rate when calling `sig.signal`.
+
+A new window appears, with a figure showing the 10 different breath signals.
