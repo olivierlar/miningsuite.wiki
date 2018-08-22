@@ -81,4 +81,4 @@ We can also detect the presence of similar behaviour between pairs of participan
 ```
 sig.crosscor(s,'Frame','FrameSize',20,'FrameHop',.1)
 ```
-Here we indicate frames of 10 seconds, that moves every 10% of the frame length (hence 2 seconds).
+Here we indicate frames of 20 seconds, that moves every 10% of the frame length (hence 2 seconds).
