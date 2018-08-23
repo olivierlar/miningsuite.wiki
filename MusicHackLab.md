@@ -20,9 +20,11 @@ You can access the documentation [online](https://github.com/olivierlar/miningsu
 
 The sensor data collected during MusicLab vol.1 and 2 are stored in CSV files.
 
-You can get the audio files here as soon as the MusicHackLab starts.
+Here we will focus on one piece, _Harpen_ by Edvard Grieg, beautifully performed during [vol. 2](https://www.hf.uio.no/ritmo/english/news-and-events/events/musiclab/2018/breath/index.html) by Njål Sparbo (voice) and Ellen Sejersted Bødtker (harp).
 
-To facilitate the work, please store both sensor and audio in a single folder, and choose that folder as Current Directory in Matlab.
+You can find both the audio recording (P2.wav) and the breath data (P2.csv) in [this zip file](https://www.bit.ly/MusicHackLab).
+
+To facilitate the work, please store both sensor and audio in a single folder (you can simply keep the folder extracted from the ZIP file for instance) and choose that folder as Current Directory in Matlab.
 
 # Analysis of sensor data
  
