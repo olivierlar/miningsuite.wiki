@@ -6,7 +6,9 @@ Changes since first beta version (0.10.1.1)
 ## _SigMinr_
 
 New features:
-* `sig.signal`: `'FWR'` option to perform Full Wave Rectification.
+* `sig.signal`: 
+  * `'FWR'` option to perform Full Wave Rectification.
+  * `'FreqBand'` option to select particular frequency bands.
 * `sig.crosscor`: [to document]
 * `sig.sync`: [to document]
 
