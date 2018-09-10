@@ -41,3 +41,5 @@ Alternative keyword: `‘Excerpt’`.
    * `sig.signal(…, w)` specifies where to trim. Possible keywords for `w`: `’BothEnds’` (default), `’JustStart’`, `’JustEnd’`.
 
 * `sig.signal(…,‘Channel’,c)` extracts the channels of index (or indices) `c`.
+
+* `sig.signal(…,‘FreqBand’,b)` extracts the frequency bands of index (or indices) `b`.
