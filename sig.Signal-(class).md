@@ -8,3 +8,5 @@
 # Options
 
 * `sig.Signal(`...`,'Srate',`_f_`)` indicates the sampling rate _f_.
+
+# Documentation incomplete...
