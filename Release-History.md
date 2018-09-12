@@ -27,6 +27,7 @@ Improvements:
 * `sig.Signal.display`:
   * text messages improved when input is not related to audio files.
   * in multi-channel mode, display of channel name or number.
+  * in multi-channel mode, all signals have same resolution on Y axis.
 * `sig.evaleach`: avoids displaying warning `MATLAB:table:ModifiedAndSavedVarnames`.
 * `sig.frame`: generalised to input where the `'sample'` dimension is the 3rd dimension.
 * `sig.autocor`: summation across channel is not performed anymore by default when using the `'coeff'` option, but is controlled using a new option `'coeffXchannels'`.
