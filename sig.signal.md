@@ -23,7 +23,7 @@ Make sure that you include the file extension when specifying the file name.
 
 * `sig.signal(…,‘Sampling’,r)` resamples at sampling rate r (in Hz). It uses the resample function from Signal Processing Toolbox.
 
-* `sig.signal(…,'Detrend',`_d_`)` removes the trend from the signal, by setting all frequencies below _d_ Hz to zeros. The high-pass filtering is carried out through FFT followed by IFFT.
+* `sig.signal(…,'Detrend',`_d_`)` removes the trend from the signal, by setting all frequencies below _d_ Hz to zeros. The high-pass filtering is carried out through FFT followed by IFFT. When `'Detrend'` is toggled on, the default value for _d_ is 0.01 Hz.
 
 * `sig.signal(…,‘FWR’)` performs a full wave rectification, by flipping the negative values into positive values (absolute values).
 
