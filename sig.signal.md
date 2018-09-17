@@ -23,6 +23,8 @@ Make sure that you include the file extension when specifying the file name.
 
 * `sig.signal(…,‘Sampling’,r)` resamples at sampling rate r (in Hz). It uses the resample function from Signal Processing Toolbox.
 
+* `sig.signal(…,'Detrend',`_d_`)` removes the trend from the signal, by setting all frequencies below _d_ Hz to zeros. The high-pass filtering is carried out through FFT followed by IFFT.
+
 * `sig.signal(…,‘FWR’)` performs a full wave rectification, by flipping the negative values into positive values (absolute values).
 
 * `sig.signal(…,‘Frame’,…)` decomposes into frames. Cf. `sig.frame` for an explanation of the arguments. Default parameters: same as in `sig.frame`, i.e., 50 ms and half-overlapping.
