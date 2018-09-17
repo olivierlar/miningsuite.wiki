@@ -9,6 +9,7 @@ New features:
 * `sig.signal`: 
   * `'FWR'` option to perform Full Wave Rectification.
   * `'FreqBand'` option to select particular frequency bands.
+  * `'Detrend'` option to remove trend from the signal.
 * `sig.crosscor`: [to document]
 * `sig.sync`: [to document]
 
