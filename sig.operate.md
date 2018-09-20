@@ -100,3 +100,50 @@ function [x type] = init(x,option)
     type = 'sig.Signal';
 end
 ```
+
+# _main_: main routine
+
+The _main_ function needs to be of the form:
+```
+function out = main(in,option)
+```
+where:
+* `in` is the output of the _init_ routine. It is actually represented as a cell array, in case the _init_ output is composed of several objects. If one only object is expected, it can be accessed as `in{1}`, and so on.
+* `option` is the structure array that contains all the option settings, as specified when calling the operator
+* `out` is the output of the _main_ routine: it is a cell array containing one or several `sig.data` objects.
+
+## Examples
+
+The main routine of `sig.signal` is empty:
+```
+function out = main(x,option)
+    out = x;
+end
+```
+
+The main routine of `sig.rms` performs the actual operation and returns the result as a `sig.Signal` object:
+```
+function out = main(in,option)
+    x = in{1};
+    if ~strcmpi(x.yname,'RMS')
+        [d,Sstart,Send] = sig.compute(@routine,x.Ydata,x.Sstart,x.Send,option.median);
+        x = sig.Signal(d,'Name','RMS','Deframe',x,...
+                       'FbChannels',x.fbchannels);
+    end
+    out = {x};
+end
+```
+
+Same for `and.brightness`:
+```
+function out = main(in,option)
+    x = in{1};
+    if ~strcmpi(x.yname,'Brightness')
+        res = sig.compute(@routine,x.Ydata,x.xdata,option.cutoff);
+        x = sig.Signal(res,'Name','Brightness',...
+                       'Srate',x.Srate,'Sstart',x.Sstart,'Send',x.Send,...
+                       'Ssize',x.Ssize,'FbChannels',x.fbchannels);
+    end
+    out = {x};
+end
+```
