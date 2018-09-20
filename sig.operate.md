@@ -50,3 +50,53 @@ where:
 * `option` is the structure array that contains all the option settings, as specified when calling the operator
 * `y` is the result of the data flow deployment: it is either a `sig.design` object representing the deployed data flow, or a `sig.data` object containing the result of the _init_ operation
 * `type` indicates the type of the operator output
+
+If the operator needs to adapt to the `'Frame'` operation, the following code can be added to the _init_ routine:
+```
+if option.frame
+    x = sig.frame(x,'FrameSize',option.fsize.value,option.fsize.unit,...
+                    'FrameHop',option.fhop.value,option.fhop.unit);
+end
+```
+
+It is possible to forbid chunk decomposition by using this command:
+```
+y.nochunk = 1;
+```
+
+## Examples
+
+`sig.signal` _init_ routine does not do anything except indicating the type of the output:
+```
+function [x,type] = init(x,option)
+    type = 'sig.Signal';
+end
+```
+
+`sig.rms` _init_ routine triggers the frame decomposition, if necessary, and forbid chunk decomposition in particular cases:
+```
+function [x,type] = init(x,option)
+    if option.frame
+        x = sig.frame(x,'FrameSize',option.fsize.value,option.fsize.unit,...
+                        'FrameHop',option.fhop.value,option.fhop.unit);
+    end
+    if isa(x,'sig.design') && option.median && ~option.frame
+        x.nochunk = 1;
+    end
+    type = 'sig.Signal';
+end
+```
+
+`and.brightness` _init_ routine triggers the frame decomposition, if necessary, and request the computation of `sig.spectrum` as a preliminary to the _main_ routine:
+```
+function [x type] = init(x,option)
+    if x.istype('sig.Signal')
+        if option.frame
+            x = sig.frame(x,'FrameSize',option.fsize.value,option.fsize.unit,...
+                          'FrameHop',option.fhop.value,option.fhop.unit);
+        end
+        x = sig.spectrum(x);   
+    end
+    type = 'sig.Signal';
+end
+```
