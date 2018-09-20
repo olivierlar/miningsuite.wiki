@@ -3,10 +3,10 @@
 `sig.operate` performs the techniques underlying the signal processing operations in _MiningSuite_, such as efficient memory management, in a transparent way. It is internally called by all operators available to users in _SigMinr_, _AudMinr_, _VocMinr_ and audio-based approaches in _MusMinr_.
 
 # Syntax
-_out_ `= operate(`_pack_`,`_name_`,`_options_`,`_init_`,`_main_`,`_after_`,`_argin_`,`_combine_`,`_extensive_`)`, where:
+_out_ `= operate(`_pack_`,`_name_`,`_options-available_`,`_init_`,`_main_`,`_after_`,`_argin_`,`_combine_`,`_extensive_`)`, where:
 * _pack_ is the package name (`'sig'` for _SigMinr_, etc.)
 * _name_ is the operator name (`'signal'` for `sig.signal`)
-* _options_ 
+* _optionsAvailable_ is the structure array that contains all the default option settings defined by the operator
 * [_init_ is the handle to the initialiser routine](https://github.com/olivierlar/miningsuite/wiki/sig.operate#init-implicit-data-flow-deployment)
 * [_main_ is the handle to the main routine](https://github.com/olivierlar/miningsuite/wiki/sig.operate/_edit#main-main-routine)
 * [_after_ is the handle to the post-processing routine](https://github.com/olivierlar/miningsuite/wiki/sig.operate/_edit#after-post-processing-routine)
@@ -34,7 +34,7 @@ varargout = sig.operate('sig',...
 
 # How it works
 
-* `sig.operate` first parses the arguments in the call and construct the option
+* `sig.operate` first parses the arguments in the call and construct the _optionsChosen_ structure array containing the specific option choices, based on the _optionsAvailable_ structure array and on the arguments given when calling the operator
 * then it creates a data flow design:
    * starts with implicit data flow (_init_) 
    * continues with _main_ routine
@@ -44,19 +44,19 @@ varargout = sig.operate('sig',...
 
 The _init_ function needs to be of the form:
 ```
-function [out,type] = init(in,option)
+function [out,type] = init(in,optionsChosen)
 ```
 where:
 * `in` is the first (and main) input argument when calling the operator: it is either a file name, a `sig.design` object representing another operation, or a `sig.data` object containing the result of another operation
-* `option` is the structure array that contains all the option settings, as specified when calling the operator
+* `optionsChosen` is the structure array that contains all the option settings, as specified when calling the operator
 * `out` is the result of the data flow deployment: it is either a `sig.design` object representing the deployed data flow, or a `sig.data` object containing the result of the _init_ operation
 * `type` indicates the type of the operator output
 
 If the operator needs to adapt to the `'Frame'` operation, the following code can be added to the _init_ routine:
 ```
-if option.frame
-    in = sig.frame(in,'FrameSize',option.fsize.value,option.fsize.unit,...
-                      'FrameHop',option.fhop.value,option.fhop.unit);
+if optionsChosen.frame
+    in = sig.frame(in,'FrameSize', optionsChosen.fsize.value, optionsChosen.fsize.unit,...
+                      'FrameHop', optionsChosen.fhop.value, optionsChosen.fhop.unit);
 end
 ```
 
@@ -106,11 +106,11 @@ end
 
 The _main_ function needs to be of the form:
 ```
-function out = main(in,option)
+function out = main(in, optionsChosen)
 ```
 where:
 * `in` is the output of the _init_ routine. It is actually represented as a cell array, in case the _init_ output is composed of several objects. If one only object is expected, it can be accessed as `in{1}`, and so on.
-* `option` is the structure array that contains all the option settings, as specified when calling the operator
+* `optionsChosen` is the structure array that contains all the option settings, as specified when calling the operator
 * `out` is the output of the _main_ routine: it is a cell array containing one or several `sig.data` objects.
 
 ## Examples
@@ -157,7 +157,7 @@ function out = after(in,option)
 ```
 where:
 * `in` is the output of the _main_ routine. It is actually represented as a cell array. If one only object is expected, it can be accessed as `in{1}`, and so on.
-* `option` is the structure array that contains all the option settings, as specified when calling the operator
+* `optionsChosen` is the structure array that contains all the option settings, as specified when calling the operator
 * `out` is the output of the _after_ routine: it is a cell array containing one or several `sig.data` objects.
 
 ## Examples
