@@ -8,7 +8,7 @@
 * [Advanced Use](https://github.com/olivierlar/miningsuite/wiki/Advanced-use)
 * [Transition from MIRtoolbox](https://github.com/olivierlar/miningsuite/wiki/Transition-from-MIRtoolbox)
 * [Development Status](https://github.com/olivierlar/miningsuite/wiki/Development-Status)
-* [Developer Documentation](https://github.com/olivierlar/miningsuite/wiki/Developer-Documentation)
 * [Developer Guidelines](https://github.com/olivierlar/miningsuite/wiki/Developer-Guidelines)
+* [Developer Documentation](https://github.com/olivierlar/miningsuite/wiki/Developer-Documentation)
 
 <img src="https://github.com/olivierlar/miningsuite/wiki/images/akalogo.png" alt="logo" width="100"/>
