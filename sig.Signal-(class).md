@@ -47,3 +47,20 @@
 * `date`
 * `ver`
 * `design`
+
+## Dependent properties
+
+* `xdata`
+* `xname`
+* `xunit`
+* `saxis`
+* `sdata`
+* `faxis`
+* `fstarts`
+* `fends`
+* `fcenters`
+* `polyfile`
+* `combinables`
+* `files`
+* `peakpos`
+* `peakval`
