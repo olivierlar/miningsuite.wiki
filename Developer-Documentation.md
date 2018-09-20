@@ -1,5 +1,15 @@
-Sorry, not available yet.
+Please read first the [Developer Guidelines](https://github.com/olivierlar/miningsuite/wiki/Developer-Guidelines).
 
-Don't hesitate to contact me if you have any question and wish to learn more on a particular subject.
+# _MiningSuite_ Architecture
 
-olartillot@gmail.com
+The _MiningSuite_ is decomposed into packages related to the different domains of applications. Each package corresponds to a subfolder in the _MiningSuite_ main folder:
+* `+sig` for _SigMinr_, containing the core operators and all operations related to general signal processing
+* `+aud` for _AudMinr_, dedicated to auditory modelling
+* `+mus` for _MusMinr_, dedicated to music analysis
+* `+vid` for _VidMinr_, dedicated to video analysis
+* `+seq` for _SeqMinr_, dedicated to sequence analysis
+* `+pat` for _PatMinr_, dedicated to pattern mining
+
+# How to add new code in the _MiningSuite_
+
+# WORK IN PROGRESS...
