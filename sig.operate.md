@@ -34,7 +34,7 @@ varargout = sig.operate('sig',...
 
 # How it works
 
-* `sig.operate` first parses the arguments in the call and construct the _optionsChosen_ structure array containing the specific option choices, based on the [_optionsAvailable_ structure array](https://github.com/olivierlar/miningsuite/wiki/sig.options) and on the arguments given when calling the operator
+* `sig.operate` first parses the arguments in the call and calls [`sig.options`](https://github.com/olivierlar/miningsuite/wiki/sig.options), which construct the _optionsChosen_ structure array containing the specific option choices, based on the _optionsAvailable_ structure array and on the arguments given when calling the operator
 * then it creates a data flow design:
    * starts with implicit data flow (_init_) 
    * continues with _main_ routine
