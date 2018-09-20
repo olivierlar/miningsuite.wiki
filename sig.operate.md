@@ -130,6 +130,8 @@ function out = main(in,option)
 end
 ```
 
+Cf. [`sig.compute`](https://github.com/olivierlar/miningsuite/wiki/sig.compute)
+
 Same for `and.brightness`:
 ```
 function out = main(in,option)
@@ -215,3 +217,5 @@ function out = after(x,option)
     out = {x};
 end
 ```
+
+Cf. [`sig.compute`](https://github.com/olivierlar/miningsuite/wiki/sig.compute)
