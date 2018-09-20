@@ -3,4 +3,9 @@
 Syntax: _out_ `= operate(`_pack_`,`_name_`,`_options_`,`_init_`,`_main_`,`_after_`,`_argin_`,`_combine_`,`_extensive_`)`, where:
 * _pack_ is the package name (`'sig'` for _SigMinr_, etc.)
 * _name_ is the operator name (`'signal'` for `sig.signal`)
-* _init_ is the handle to the initialiser function (cf. below)
+* _init_ is the handle to the initialiser routine (cf. below)
+* _main_ is the handle to the main routine (cf. below)
+* _after_ is the handle to the post-processing routine (cf. below)
+* _argin_ is the variable-length input argument list when calling the operator. Usually when calling `sig.operate`, this argument is set to `varargin`.
+* _combine_ is an optional argument (set by default to `'no'` that indicates how results on successive chunks are combine together.
+* _extensive_ is an optional argument (set by default to 0) that indicates whether the operator is extensive.
