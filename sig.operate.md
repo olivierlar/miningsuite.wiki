@@ -3,7 +3,7 @@
 `sig.operate` performs the techniques underlying the signal processing operations in _MiningSuite_, such as efficient memory management, in a transparent way. It is internally called by all operators available to users in _SigMinr_, _AudMinr_, _VocMinr_ and audio-based approaches in _MusMinr_.
 
 # Syntax
-_out_ `= operate(`_pack_`,`_name_`,`_options-available_`,`_init_`,`_main_`,`_after_`,`_argin_`,`_combine_`,`_extensive_`)`, where:
+_out_ `= operate(`_pack_`,`_name_`,`_optionsAvailable_`,`_init_`,`_main_`,`_after_`,`_argin_`,`_combine_`,`_extensive_`)`, where:
 * _pack_ is the package name (`'sig'` for _SigMinr_, etc.)
 * _name_ is the operator name (`'signal'` for `sig.signal`)
 * _optionsAvailable_ is the structure array that contains all the default option settings defined by the operator
@@ -43,14 +43,12 @@ varargout = sig.operate('sig',...
 # _init_: implicit data flow deployment
 
 The _init_ function needs to be of the form:
-```
-function [out,type] = init(in,optionsChosen)
-```
+`function [`_out_`,`_type_`] = init(`_in_`,`_optionsChosen_`)`
 where:
-* `in` is the first (and main) input argument when calling the operator: it is either a file name, a `sig.design` object representing another operation, or a `sig.data` object containing the result of another operation
-* `optionsChosen` is the structure array that contains all the option settings, as specified when calling the operator
-* `out` is the result of the data flow deployment: it is either a `sig.design` object representing the deployed data flow, or a `sig.data` object containing the result of the _init_ operation
-* `type` indicates the type of the operator output
+* _in_ is the first (and main) input argument when calling the operator: it is either a file name, a `sig.design` object representing another operation, or a `sig.data` object containing the result of another operation
+* _optionsChosen_ is the structure array that contains all the option settings, as specified when calling the operator
+* _out_ is the result of the data flow deployment: it is either a `sig.design` object representing the deployed data flow, or a `sig.data` object containing the result of the _init_ operation
+* _type_ indicates the type of the operator output
 
 If the operator needs to adapt to the `'Frame'` operation, the following code can be added to the _init_ routine:
 ```
@@ -104,14 +102,11 @@ end
 
 # _main_: main routine
 
-The _main_ function needs to be of the form:
-```
-function out = main(in, optionsChosen)
-```
+The _main_ function needs to be of the form `function `_out_` = main(`_in_`, `_optionsChosen_`)`
 where:
-* `in` is the output of the _init_ routine. It is actually represented as a cell array, in case the _init_ output is composed of several objects. If one only object is expected, it can be accessed as `in{1}`, and so on.
-* `optionsChosen` is the structure array that contains all the option settings, as specified when calling the operator
-* `out` is the output of the _main_ routine: it is a cell array containing one or several `sig.data` objects.
+* _in_ is the output of the _init_ routine. It is actually represented as a cell array, in case the _init_ output is composed of several objects. If one only object is expected, it can be accessed as `in{1}`, and so on.
+* _optionsChosen_ is the structure array that contains all the option settings, as specified when calling the operator
+* _out_ is the output of the _main_ routine: it is a cell array containing one or several `sig.data` objects.
 
 ## Examples
 
@@ -151,14 +146,11 @@ end
 
 # _after_: post-processing routine
 
-The _after_ function needs to be of the form:
-```
-function out = after(in,option)
-```
+The _after_ function needs to be of the form `function `_out_` = after(`_in_`,`_option_`)`
 where:
-* `in` is the output of the _main_ routine. It is actually represented as a cell array. If one only object is expected, it can be accessed as `in{1}`, and so on.
-* `optionsChosen` is the structure array that contains all the option settings, as specified when calling the operator
-* `out` is the output of the _after_ routine: it is a cell array containing one or several `sig.data` objects.
+* _in_ is the output of the _main_ routine. It is actually represented as a cell array. If one only object is expected, it can be accessed as `in{1}`, and so on.
+* _optionsChosen_ is the structure array that contains all the option settings, as specified when calling the operator
+* _out_ is the output of the _after_ routine: it is a cell array containing one or several `sig.data` objects.
 
 ## Examples
 
