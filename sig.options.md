@@ -29,7 +29,6 @@ _optionsAvailable_` = sig.Signal.signaloptions('FrameAuto',`_fl_`,`_fh_`);` wher
 
 `sig.signal`:
 ```
-function options = options
     options = sig.Signal.signaloptions('FrameAuto',.05,.5);
     
        center.key = 'Center';
@@ -83,5 +82,4 @@ function options = options
         detrend.default = 0;
         detrend.keydefault = 0.01;
     options.detrend = detrend;
-end
 ```
