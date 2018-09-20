@@ -4,7 +4,7 @@ Please read first the [Developer Guidelines](https://github.com/olivierlar/minin
 
 The _MiningSuite_ is decomposed into packages related to the different domains of applications. Each package corresponds to a subfolder in the _MiningSuite_ main folder:
 * `+sig` for _SigMinr_, containing:
-  * the core operators of the _MiningSuite_: [`sig.operate`](https://github.com/olivierlar/miningsuite/wiki/sig.operate), [`sig.options`](https://github.com/olivierlar/miningsuite/wiki/sig.options), etc.
+  * the core operators of the _MiningSuite_: [`sig.operate`](https://github.com/olivierlar/miningsuite/wiki/sig.operate), [`sig.options`](https://github.com/olivierlar/miningsuite/wiki/sig.options), [`sig.compute`](https://github.com/olivierlar/miningsuite/wiki/sig.compute), etc.
   * and all operations related to general signal processing
 * `+aud` for _AudMinr_, dedicated to auditory modelling
 * `+mus` for _MusMinr_, dedicated to music analysis
