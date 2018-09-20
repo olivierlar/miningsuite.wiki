@@ -117,7 +117,7 @@ function out = main(x,option)
 end
 ```
 
-The main routine of `sig.rms` performs the actual operation and returns the result as a `sig.Signal` object:
+The main routine of `sig.rms` performs the actual operation and returns the result as a [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)) object:
 ```
 function out = main(in,option)
     x = in{1};
