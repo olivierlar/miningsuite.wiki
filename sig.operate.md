@@ -6,7 +6,7 @@
 _out_ `= operate(`_pack_`,`_name_`,`_optionsAvailable_`,`_init_`,`_main_`,`_after_`,`_argin_`,`_combine_`,`_extensive_`)`, where:
 * _pack_ is the package name (`'sig'` for _SigMinr_, etc.)
 * _name_ is the operator name (`'signal'` for `sig.signal`)
-* _optionsAvailable_ is the structure array that contains all the default option settings defined by the operator
+* [_optionsAvailable_ is the structure array that contains all the default option settings defined by the operator](https://github.com/olivierlar/miningsuite/wiki/sig.options)
 * [_init_ is the handle to the initialiser routine](https://github.com/olivierlar/miningsuite/wiki/sig.operate#init-implicit-data-flow-deployment)
 * [_main_ is the handle to the main routine](https://github.com/olivierlar/miningsuite/wiki/sig.operate/_edit#main-main-routine)
 * [_after_ is the handle to the post-processing routine](https://github.com/olivierlar/miningsuite/wiki/sig.operate/_edit#after-post-processing-routine)
@@ -34,7 +34,7 @@ varargout = sig.operate('sig',...
 
 # How it works
 
-* `sig.operate` first parses the arguments in the call and construct the _optionsChosen_ structure array containing the specific option choices, based on the _optionsAvailable_ structure array and on the arguments given when calling the operator
+* `sig.operate` first parses the arguments in the call and construct the _optionsChosen_ structure array containing the specific option choices, based on the [_optionsAvailable_ structure array](https://github.com/olivierlar/miningsuite/wiki/sig.options) and on the arguments given when calling the operator
 * then it creates a data flow design:
    * starts with implicit data flow (_init_) 
    * continues with _main_ routine
