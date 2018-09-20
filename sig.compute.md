@@ -22,3 +22,54 @@ or
 with the same number of output variables _out1_, _out2_, etc. than output variables _OUT1_, _OUT2_, etc.
 
 and the same number of input arguments _arg1_, _arg2_, etc. than input arguments _ARG1_, _ARG2_, etc.
+
+Each individual input argument _argi_ corresponds to one file, one segment corresponding to the argument _ARGI_.
+
+Each combined output variable _OUTi_ is a collection of the corresponding individual output variables _outi_.
+
+# Examples
+
+## `aud.brightness`
+
+```
+function out = main(in,option)
+    x = in{1};
+    if ~strcmpi(x.yname,'Brightness')
+        res = sig.compute(@routine,x.Ydata,x.xdata,option.cutoff);
+        x = sig.Signal(res,'Name','Brightness',...
+                       'Srate',x.Srate,'Sstart',x.Sstart,'Send',x.Send,...
+                       'Ssize',x.Ssize,'FbChannels',x.fbchannels);
+    end
+    out = {x};
+end
+
+
+function out = routine(d,f,f0)
+    e = d.apply(@algo,{f,f0},{'element'},3);
+    out = {e};
+end
+```
+
+## `sig.rms`
+
+```
+function out = after(x,option)
+    if iscell(x)
+        x = x{1};
+    end
+    if ~option.median
+        if find(strcmp('element',x.Ydata.dims))
+            dim = 'element';
+        else
+            dim = 'sample';
+        end
+        x.Ydata = sig.compute(@routine_norm,x.Ydata,x.Ssize,dim);
+    end
+    out = {x};
+end
+
+
+function d = routine_norm(d,Ssize,dim)
+    d = d.apply(@afternorm,{Ssize},{dim},Inf);
+end
+```
