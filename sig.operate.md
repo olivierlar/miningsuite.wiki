@@ -45,9 +45,9 @@ varargout = sig.operate('sig',...
 The _init_ function needs to be of the form:
 `function [`_out_`,`_type_`] = init(`_in_`,`_optionsChosen_`)`
 where:
-* _in_ is the first (and main) input argument when calling the operator: it is either a file name, a `sig.design` object representing another operation, or a `sig.data` object containing the result of another operation
+* _in_ is the first (and main) input argument when calling the operator: it is either a file name, a `sig.design` object representing another operation, or a [`sig.data`](https://github.com/olivierlar/miningsuite/wiki/sig.data) object containing the result of another operation
 * _optionsChosen_ is the structure array that contains all the option settings, as specified when calling the operator
-* _out_ is the result of the data flow deployment: it is either a `sig.design` object representing the deployed data flow, or a `sig.data` object containing the result of the _init_ operation
+* _out_ is the result of the data flow deployment: it is either a `sig.design` object representing the deployed data flow, or a [`sig.data`](https://github.com/olivierlar/miningsuite/wiki/sig.data) object containing the result of the _init_ operation
 * _type_ indicates the type of the operator output
 
 If the operator needs to adapt to the `'Frame'` operation, the following code can be added to the _init_ routine:
@@ -106,7 +106,7 @@ The _main_ function needs to be of the form `function `_out_` = main(`_in_`, `_o
 where:
 * _in_ is the output of the _init_ routine. It is actually represented as a cell array, in case the _init_ output is composed of several objects. If one only object is expected, it can be accessed as `in{1}`, and so on.
 * _optionsChosen_ is the structure array that contains all the option settings, as specified when calling the operator
-* _out_ is the output of the _main_ routine: it is a cell array containing one or several `sig.data` objects.
+* _out_ is the output of the _main_ routine: it is a cell array containing one or several [`sig.data`](https://github.com/olivierlar/miningsuite/wiki/sig.data) objects.
 
 ## Examples
 
@@ -152,7 +152,7 @@ The _after_ function needs to be of the form `function `_out_` = after(`_in_`,`_
 where:
 * _in_ is the output of the _main_ routine. It is actually represented as a cell array. If one only object is expected, it can be accessed as `in{1}`, and so on.
 * _optionsChosen_ is the structure array that contains all the option settings, as specified when calling the operator
-* _out_ is the output of the _after_ routine: it is a cell array containing one or several `sig.data` objects.
+* _out_ is the output of the _after_ routine: it is a cell array containing one or several [`sig.data`](https://github.com/olivierlar/miningsuite/wiki/sig.data) objects.
 
 ## Examples
 
