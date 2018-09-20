@@ -1,5 +1,7 @@
 This operator basically loads **waveform** files, and displays and performs operations on the waveforms.
 
+The output is a [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)) object.
+
 # Accepted input formats
 
 * file name:
