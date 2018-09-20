@@ -43,25 +43,25 @@ varargout = sig.operate('sig',...
 
 The _init_ function needs to be of the form:
 ```
-function [y,type] = init(x,option)
+function [out,type] = init(in,option)
 ```
 where:
-* `x` is the first (and main) input argument when calling the operator: it is either a file name, a `sig.design` object representing another operation, or a `sig.data` object containing the result of another operation
+* `in` is the first (and main) input argument when calling the operator: it is either a file name, a `sig.design` object representing another operation, or a `sig.data` object containing the result of another operation
 * `option` is the structure array that contains all the option settings, as specified when calling the operator
-* `y` is the result of the data flow deployment: it is either a `sig.design` object representing the deployed data flow, or a `sig.data` object containing the result of the _init_ operation
+* `out` is the result of the data flow deployment: it is either a `sig.design` object representing the deployed data flow, or a `sig.data` object containing the result of the _init_ operation
 * `type` indicates the type of the operator output
 
 If the operator needs to adapt to the `'Frame'` operation, the following code can be added to the _init_ routine:
 ```
 if option.frame
-    x = sig.frame(x,'FrameSize',option.fsize.value,option.fsize.unit,...
-                    'FrameHop',option.fhop.value,option.fhop.unit);
+    in = sig.frame(in,'FrameSize',option.fsize.value,option.fsize.unit,...
+                      'FrameHop',option.fhop.value,option.fhop.unit);
 end
 ```
 
 It is possible to forbid chunk decomposition by using this command:
 ```
-y.nochunk = 1;
+out.nochunk = 1;
 ```
 
 ## Examples
@@ -143,6 +143,81 @@ function out = main(in,option)
         x = sig.Signal(res,'Name','Brightness',...
                        'Srate',x.Srate,'Sstart',x.Sstart,'Send',x.Send,...
                        'Ssize',x.Ssize,'FbChannels',x.fbchannels);
+    end
+    out = {x};
+end
+```
+
+# _after_: post-processing routine
+
+The _after_ function needs to be of the form:
+```
+function out = after(in,option)
+```
+where:
+* `in` is the output of the _main_ routine. It is actually represented as a cell array. If one only object is expected, it can be accessed as `in{1}`, and so on.
+* `option` is the structure array that contains all the option settings, as specified when calling the operator
+* `out` is the output of the _after_ routine: it is a cell array containing one or several `sig.data` objects.
+
+## Examples
+
+`aud.brightness` does not have any post-processing routine:
+```
+function x = after(x,option)
+end
+```
+
+`sig.signal` offers a large range of post-processing options:
+```
+function out = after(obj,option)
+    if iscell(obj)
+        obj = obj{1};
+    end
+    if option.channel
+        obj = obj.channel(option.channel);
+    end
+    if option.freqband
+        [obj,obj.fbchannels] = obj.channel(option.freqband,'freqband',obj.fbchannels);
+    end
+    if option.center
+        obj = obj.center('sample');
+    end
+    if option.detrend
+        obj = obj.detrend(option.detrend);
+    end
+    if option.sampling
+        obj = obj.resample(option.sampling);
+    end
+    if option.fwr
+        obj = obj.fwr();
+    end
+    if ~isempty(option.extract)
+        obj = obj.extract(option.extract,'sample','saxis','Ydata');
+    end
+    if option.trim
+        obj = obj.trim(option.trimwhere,option.trimthreshold);
+    end
+    if option.frame
+        obj = sig.frame(obj,'FrameSize',option.fsize.value,option.fsize.unit,...
+                            'FrameHop',option.fhop.value,option.fhop.unit);
+    end
+    out = {obj};
+end
+```
+
+`sig.rms` _after_ routine includes a normalisation operation:
+```
+function out = after(x,option)
+    if iscell(x)
+        x = x{1};
+    end
+    if ~option.median
+        if find(strcmp('element',x.Ydata.dims))
+            dim = 'element';
+        else
+            dim = 'sample';
+        end
+        x.Ydata = sig.compute(@routine_norm,x.Ydata,x.Ssize,dim);
     end
     out = {x};
 end
