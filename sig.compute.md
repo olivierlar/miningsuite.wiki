@@ -49,6 +49,7 @@ function out = routine(d,f,f0)
     out = {e};
 end
 ```
+Cf. [`sig.data.apply`](https://github.com/olivierlar/miningsuite/wiki/sig.data#apply)
 
 ## `sig.rms`
 
@@ -73,3 +74,4 @@ function d = routine_norm(d,Ssize,dim)
     d = d.apply(@afternorm,{Ssize},{dim},Inf);
 end
 ```
+Cf. [`sig.data.apply`](https://github.com/olivierlar/miningsuite/wiki/sig.data#apply)
