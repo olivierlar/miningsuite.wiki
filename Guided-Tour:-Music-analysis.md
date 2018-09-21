@@ -22,6 +22,8 @@ An audio recording can also be transcribed into a score, although the methods ar
 mus.score('test.wav')
 ```
 
+More [there](https://github.com/olivierlar/miningsuite/wiki/mus.score)
+
 # Signal analysis of score
 
 You can turn a MIDI representation into a signal that can then be further analysed using SigMinr. For instance let's extract the pitch curve from a melody:
