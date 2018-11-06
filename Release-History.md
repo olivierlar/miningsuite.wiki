@@ -7,13 +7,15 @@ Changes since first beta version (0.10.1.1)
 
 New features:
 * `sig.signal`: 
-  * `'FWR'` option to perform Full Wave Rectification.
-  * `'FreqBand'` option to select particular frequency bands.
-  * `'Detrend'` option to remove trend from the signal.
+  * `'FWR'` option to perform Full Wave Rectification
+  * `'FreqBand'` option to select particular frequency bands
+  * `'Detrend'` option to remove trend from the signal
 * `sig.crosscor`: [to document]
 * `sig.sync`: [to document]
 * `sig.cumsum`: [to document]
 * `sig.norm`: [to document]
+* `sig.peaks`:
+  * `'Normalize'` can be set to `'No'`.
 
 Bug fixes:
 * `sig.design`: bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
