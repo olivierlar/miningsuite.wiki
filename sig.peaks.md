@@ -35,7 +35,8 @@ If _x_ is a frame-decomposed matrix, peaks are represented by crosses:
 </li></ul></li><li><code>sig.peaks(…,'Reso',</code><i>r</i><code>)</code> removes peaks whose abscissa distance to one or several higher peaks is lower than the threshold <i>r</i>. By default, out of two conflicting peaks, the higher peak remains. If the keyword <code>'First'</code> is added, the peak with lower abscissa value remains instead.<p>
 </li><li><code>sig.peaks(…,'Normalize',</code><i>n</i><code>)</code> specifies whether frames are normalized globally or individually.<br>
 <ul><li><i>n</i> = <code>'Global'</code> normalizes across the whole frames (as well as across the whole segments) of each audio file from 0 to  1 (default choice).<br>
-</li><li><i>n</i> = <code>'Local'</code>: normalizes each segment, each frame, from 0 to 1 separately.<p></li></ul></ul>
+</li><li><i>n</i> = <code>'Local'</code>: normalizes each segment, each frame, from 0 to 1 separately.<br>
+</li><li><i>n</i> = <code>'No'</code> or 0: no normalisation. (in MiningSuite 0.11 and higher) <p></li></ul></ul>
 
 <br>
 <h1>Accessible Output</h1>
