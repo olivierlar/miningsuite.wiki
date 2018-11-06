@@ -12,6 +12,8 @@ New features:
   * `'Detrend'` option to remove trend from the signal.
 * `sig.crosscor`: [to document]
 * `sig.sync`: [to document]
+* `sig.cumsum`: [to document]
+* `sig.norm`: [to document]
 
 Bug fixes:
 * `sig.design`: bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
