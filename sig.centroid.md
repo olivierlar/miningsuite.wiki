@@ -14,7 +14,7 @@ Statistical description of distribution). Centroid is the first statistical mome
 
 (from version 0.11 on)
 
-`sig.centroid(…,'Across',`_dim_`)` premises the dimension _dim_ along which the centroid is computed. Possible values: `'element'` and `'sample'`. By default, _dim_ is set to `'element'` if this dimension exists in the data.
+`sig.centroid(…,'Across',`_dim_`)` precises the dimension _dim_ along which the centroid is computed. Possible values: `'element'` and `'sample'`. By default, _dim_ is set to `'element'` if this dimension exists in the data.
 
 # Frame decomposition
 
