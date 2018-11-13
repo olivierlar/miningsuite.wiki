@@ -24,7 +24,7 @@ Here is an example of audio file with its envelope:<p>
 <br>
 <h1>Frame decomposition</h1>
 
-`sig.spectrum(…,'Frame',…)` performs a frame decomposition of the resulting envelope curve, with by default a frame length of 1 s and half overlapping. For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
+`sig.envelope(…,'Frame',…)` performs a frame decomposition of the resulting envelope curve, with by default a frame length of 1 s and half overlapping. For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
 
 <br>
 <h1>Parameters Specification</h1>
