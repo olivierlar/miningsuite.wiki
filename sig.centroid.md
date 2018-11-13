@@ -1,8 +1,14 @@
-Statistical description of distributions, such as spectral distribution (sig.spectrum). Centroid is the first statistical moment, also called the mean. It is the geometric center (centroid) of the distribution and is a measure of central tendency for the random variable.
+Statistical description of distribution). Centroid is the first statistical moment, also called the mean. It is the geometric center (centroid) of the distribution and is a measure of central tendency for the random variable.
 
-sig.centroid accepts either:
-* sig.Spectrum objects
-* If the input is a waveform, a file name, or the ‘Folder’ keyword, the centroid is computed on the spectrum (spectral centroid).
+# Centroid type 
+
+(from version 0.11 on)
+
+* `sig.centroid(…,'Direct')` computes the centroid of the input data, already considered as a distribution.
+
+* `sig.centroid(…,'Distribution')` computes the centroid of the distribution resulting from the input data.
+
+* `sig.centroid(…,'Spectrum')` computes the centroid of the spectrum of the input data.
 
 # Frame decomposition
 
