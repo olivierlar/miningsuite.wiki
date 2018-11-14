@@ -4,7 +4,7 @@ Represents the temporal motion of segments.
 
 `phy.Segment(`_ptraj_`,`_j2spar_`,`_sgmindex_`,...)`
 
-* _ptraj_ should be a point(s) trajectory, either the name of a file containing point trajectories, or a `phy.Point` object. Points should correspond to joints (using the `'Reduce'` option if necessary, cf. below), should be connected together (using the `'Connect'` option, cf. below). 
+* _ptraj_ should be a point(s) trajectory, either the name of a file containing point trajectories, or a `phy.Point` object. Points should correspond to joints (using the `'Reduce'` option if necessary, cf. below) and should be connected together (using the `'Connect'` option, cf. below). 
 If specifying a file name, make sure that you include the file extension. Currently accepted file formats: .tsv (as exported from Qualisys QTM).
 
 * Connected joints are then transformed into segments using the transformations parameters stored in the structure _j2spar_, following the [MoCap Toolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mocaptoolbox) convention (cf. `mapar` in [MoCap Toolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mocaptoolbox) Manual 1.5, pp. 48-49).
