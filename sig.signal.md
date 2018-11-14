@@ -50,3 +50,11 @@ Alternative keyword: `‘Excerpt’`.
   * a column vector containing all indices to take into consideration.
 
 * `sig.signal(…,‘FreqBand’,`_b_`)` extracts the frequency bands of index (or indices) _b_. _b_ follows the same convention as _c_ above.
+
+* `sig.signal(…,‘Point’,`_p_`)` extracts the points index (or indices) _p_. _p_ is either
+  * a scalar (i.e., just one number), or 
+  * a vector containing all indices to take into consideration.
+
+* `sig.signal(…,‘Dim’,`_d_`)` extracts the dimension index (or indices) _d_. _d_ is either
+  * a scalar (i.e., just one number), or 
+  * a vector containing all indices to take into consideration.
