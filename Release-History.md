@@ -38,6 +38,7 @@ Improvements:
 * `sig.frame`: generalised to input where the `'sample'` dimension is the 3rd dimension.
 * `sig.autocor`: summation across channel is not performed anymore by default when using the `'coeff'` option, but is controlled using a new option `'coeffXchannels'`.
 * `sig.centroid`: various types: `'Direct'`,`'Distribution'`,`'Spectrum'`; data dimension can be chosen using `'Across'` option.
+* `sig.sum` can be used to sum along any dimension, besides filterbank/channels.
 
 ## _VidMinr_
 
