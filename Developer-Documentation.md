@@ -10,6 +10,7 @@ The _MiningSuite_ is decomposed into packages related to the different domains o
 * `+aud` for _AudMinr_, dedicated to auditory modelling
 * `+mus` for _MusMinr_, dedicated to music analysis
 * `+vid` for _VidMinr_, dedicated to video analysis
+* `+phy` for _PhyMinr_, dedicated to physics and motion analysis
 * `+seq` for _SeqMinr_, dedicated to sequence analysis
 * `+pat` for _PatMinr_, dedicated to pattern mining
 
