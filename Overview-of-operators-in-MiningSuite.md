@@ -82,3 +82,4 @@ Classes:
 # _PhyMinr_: Physics and motion analysis
 
 * [`phy.point`](https://github.com/olivierlar/miningsuite/wiki/phy.point): point trajectory
+* [`phy.segment`](https://github.com/olivierlar/miningsuite/wiki/phy.segment): temporal motion of segments
