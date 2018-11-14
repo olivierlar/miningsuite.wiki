@@ -40,4 +40,10 @@ Then we can sum all the autocorrelation using exactly the same <code>sig.sum</co
 
 <img src='https://miningsuite.googlecode.com/svn/wiki/SigSum_ex5.png' />
 
-This summation of non-temporal signals across channels is usually called <i>summary</i>.
+This summation of non-temporal signals across channels is usually called <i>summary</I>.
+
+# Summation along any dimension
+
+(From version 0.11 on)
+
+`sig.sum(...,'Type',`_dim_`)` sums along any dimension.
