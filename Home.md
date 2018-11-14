@@ -49,4 +49,8 @@ Please check the [Developer Guidelines](https://github.com/olivierlar/miningsuit
 
 The MiningSuite is an extension of [_MIRtoolbox_](https://www.jyu.fi/hum/laitokset/musiikki/en/research/coe/materials/mirtoolbox), which has been developed by Olivier Lartillot with Petri Toiviainen at the [Finnish Centre of Excellence in Interdisciplinary Music Research](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/projects2/past-projects/coe).
 
-The first stage of conception and development of the MiningSuite was funded by Olivier Lartillot's Academy of Finland fellowship from 2009 to 2014. The current development by Olivier Lartillot is carried out in the context of his research position at the [Department of Musicology of the University of Oslo](http://www.hf.uio.no/imv/english/people/aca/temporary/oliviel).
+The first stage of conception and development of the MiningSuite was funded by Olivier Lartillot's Academy of Finland fellowship from 2009 to 2014. The current development by Olivier Lartillot is carried out in the context of his research position at the [RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion of the University of Oslo](https://www.hf.uio.no/ritmo/english/).
+
+Contributors to the MiningSuite:
+
+* PhyMinr contains an integration of the [MoCap Toolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mocaptoolbox)
