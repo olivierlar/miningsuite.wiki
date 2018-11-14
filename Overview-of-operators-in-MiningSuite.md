@@ -35,6 +35,7 @@ Operators:
 
 Classes:
 * [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)): signal waveform
+* ...
 
 # _AudMinr_: Auditory modelling
 
