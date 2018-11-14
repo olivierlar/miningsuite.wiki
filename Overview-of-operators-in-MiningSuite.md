@@ -78,3 +78,7 @@ Classes:
 # _VidMinr_: Video analysis
 
 * [`vid.video`](https://github.com/olivierlar/miningsuite/wiki/vid.video): video processing
+
+# _PhyMinr_: Physics and motion analysis
+
+* [`phy.point`](https://github.com/olivierlar/miningsuite/wiki/phy.point): point trajectory
