@@ -100,3 +100,4 @@ The MiningSuite is decomposed into packages:
 * [`phy.segment`](https://github.com/olivierlar/miningsuite/wiki/phy.segment): temporal motion of segments
 * [`phy.potenergy`](https://github.com/olivierlar/miningsuite/wiki/phy.potenergy): potential energy
 * [`phy.sync`](https://github.com/olivierlar/miningsuite/wiki/phy.sync): syncs multiple trajectories (and possibly an audio file) together
+* [`phy.pref`](https://github.com/olivierlar/miningsuite/wiki/phy.pref): display preference options
