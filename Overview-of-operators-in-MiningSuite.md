@@ -42,6 +42,10 @@ The MiningSuite is decomposed into packages:
 * [`sig.simatrix`](https://github.com/olivierlar/miningsuite/wiki/sig.simatrix): self-similarity matrix
 * [`sig.novelty`](https://github.com/olivierlar/miningsuite/wiki/sig.novelty): transition between states
 
+### Multimodal
+
+* [`sig.sync`](https://github.com/olivierlar/miningsuite/wiki/sig.sync): syncing several signals together
+
 ## Classes
 
 * [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)): signal waveform
