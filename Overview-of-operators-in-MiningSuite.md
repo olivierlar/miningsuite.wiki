@@ -42,9 +42,9 @@ The MiningSuite is decomposed into packages:
 * [`sig.simatrix`](https://github.com/olivierlar/miningsuite/wiki/sig.simatrix): self-similarity matrix
 * [`sig.novelty`](https://github.com/olivierlar/miningsuite/wiki/sig.novelty): transition between states
 
-### Multimodal
+### Sync
 
-* [`sig.sync`](https://github.com/olivierlar/miningsuite/wiki/sig.sync): syncing several signals together
+* [`sig.sync`](https://github.com/olivierlar/miningsuite/wiki/sig.sync): syncs multiple signals together
 
 ## Classes
 
@@ -98,3 +98,4 @@ The MiningSuite is decomposed into packages:
 
 * [`phy.point`](https://github.com/olivierlar/miningsuite/wiki/phy.point): point trajectory
 * [`phy.segment`](https://github.com/olivierlar/miningsuite/wiki/phy.segment): temporal motion of segments
+* [`phy.sync`](https://github.com/olivierlar/miningsuite/wiki/phy.sync): syncs multiple trajectories (and possibly an audio file) together
