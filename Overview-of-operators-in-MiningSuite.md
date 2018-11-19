@@ -2,7 +2,10 @@ The MiningSuite is decomposed into packages:
 
 # _SigMinr_: Signal processing
 
-Operators:
+## Operators
+
+### Signal processing
+
 * [`sig.signal`](https://github.com/olivierlar/miningsuite/wiki/sig.signal): signal waveform
 * [`sig.frame`](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option): frame decomposition
 * [`sig.filterbank`](https://github.com/olivierlar/miningsuite/wiki/sig.filterbank): filterbank decomposition
@@ -14,26 +17,33 @@ Operators:
 * [`sig.events`](https://github.com/olivierlar/miningsuite/wiki/sig.events): event detection curve
 * [`sig.sum`](https://github.com/olivierlar/miningsuite/wiki/sig.sum): channel summation
 * [`sig.peaks`](https://github.com/olivierlar/miningsuite/wiki/sig.peaks): peak picking
-* [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment): waveform segmentation
 * [`sig.play`](https://github.com/olivierlar/miningsuite/wiki/sig.play): signal or data sonification
 * [`sig.length`](https://github.com/olivierlar/miningsuite/wiki/sig.length): temporal length
 * [`sig.rms`](https://github.com/olivierlar/miningsuite/wiki/sig.rms): root mean square
 * [`sig.zerocross`](https://github.com/olivierlar/miningsuite/wiki/sig.zerocross): waveform sign change rate
 * [`sig.rolloff`](https://github.com/olivierlar/miningsuite/wiki/sig.rolloff): high-frequency ratio
+
+### Statistics
+
+* [`sig.mean`](https://github.com/olivierlar/miningsuite/wiki/sig.mean): average along frames
+* [`sig.std`](https://github.com/olivierlar/miningsuite/wiki/sig.std): standard deviation along frames
+* [`sig.median`](https://github.com/olivierlar/miningsuite/wiki/sig.median): median along frames
+* [`sig.histogram`](https://github.com/olivierlar/miningsuite/wiki/sig.histogram): histogram
 * [`sig.centroid`](https://github.com/olivierlar/miningsuite/wiki/sig.centroid): first statistical central moment
 * [`sig.spread`](https://github.com/olivierlar/miningsuite/wiki/sig.spread): second statistical central moment
 * [`sig.skewness`](https://github.com/olivierlar/miningsuite/wiki/sig.skewness): third statistical central moment
 * [`sig.kurtosis`](https://github.com/olivierlar/miningsuite/wiki/sig.kurtosis): fourth statistical central moment
 * [`sig.flatness`](https://github.com/olivierlar/miningsuite/wiki/sig.flatness): distribution smoothness/pickiness
 * [`sig.entropy`](https://github.com/olivierlar/miningsuite/wiki/sig.entropy): Shannon entropy of distribution
+
+### Structure
+
+* [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment): waveform segmentation
 * [`sig.simatrix`](https://github.com/olivierlar/miningsuite/wiki/sig.simatrix): self-similarity matrix
 * [`sig.novelty`](https://github.com/olivierlar/miningsuite/wiki/sig.novelty): transition between states
-* [`sig.mean`](https://github.com/olivierlar/miningsuite/wiki/sig.mean): average along frames
-* [`sig.std`](https://github.com/olivierlar/miningsuite/wiki/sig.std): standard deviation along frames
-* [`sig.median`](https://github.com/olivierlar/miningsuite/wiki/sig.median): median along frames
-* [`sig.histogram`](https://github.com/olivierlar/miningsuite/wiki/sig.histogram): histogram
 
-Classes:
+## Classes
+
 * [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class)): signal waveform
 * ...
 
