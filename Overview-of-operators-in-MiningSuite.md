@@ -98,4 +98,5 @@ The MiningSuite is decomposed into packages:
 
 * [`phy.point`](https://github.com/olivierlar/miningsuite/wiki/phy.point): point trajectory
 * [`phy.segment`](https://github.com/olivierlar/miningsuite/wiki/phy.segment): temporal motion of segments
+* [`phy.potenergy`](https://github.com/olivierlar/miningsuite/wiki/phy.potenergy): potential energy
 * [`phy.sync`](https://github.com/olivierlar/miningsuite/wiki/phy.sync): syncs multiple trajectories (and possibly an audio file) together
