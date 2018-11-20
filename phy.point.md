@@ -1,4 +1,6 @@
-This operator represents, processes and displays point trajectories, corresponding for instance to motions.
+This operator represents, processes and displays point trajectories, corresponding for instance to motion.
+
+It is mainly an integration of the [MoCap Toolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mocaptoolbox).
 
 # Accepted input formats
 
