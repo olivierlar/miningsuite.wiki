@@ -104,3 +104,23 @@ We can use [`mus.tempo`](https://github.com/olivierlar/miningsuite/wiki/mus.temp
 [t ac] = mus.tempo(d2m1)
 [t ac] = mus.tempo(d2m1,'Frame')
 ```
+
+# Time-series analysis
+
+Any time of statistics can be performed on the temporal signals of each marker:
+```
+d = phy.point('dance.tsv');
+sd = sig.signal(d,'Point',[1;19;25])
+sig.std(sd)
+sig.std(sd,'Frame','FrameSize',2,'FrameHop',.25)
+```
+
+Here is for instance a comparison of the vertical skewness of particular markers for dancing and walking figures:
+```
+sd = sig.signal(d,'Point',[1;9;19;21;25],'Dim',3)
+w = phy.point('walk.tsv');
+sw = sig.signal(w,'Point',[1;9;19;21;25],'Dim',3)
+sig.skewness(sd,'Distribution')
+sig.skewness(sw,'Distribution')
+```
+
