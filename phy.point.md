@@ -29,3 +29,7 @@ Make sure that you include the file extension when specifying the file name. Cur
 * `phy.point(…,‘Extract’,t1,t2,u)` extracts the trajectory between the dates `t1` and `t2`, expressed in the unit `u`. Possible units `u` = `‘s’` (seconds, by default) or `u` = `‘sp’` (sample index, starting from 1).
 
 Alternative keyword: `‘Excerpt’`.
+
+# Display options
+
+The visualisations can be tweaked using [`phy.pref`](https://github.com/olivierlar/miningsuite/wiki/phy.pref).
