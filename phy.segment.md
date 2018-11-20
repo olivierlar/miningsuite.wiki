@@ -1,4 +1,4 @@
-Represents the temporal motion of segments.
+Kinetic representation of moving interconnected segments.
 
 # Syntax
 
