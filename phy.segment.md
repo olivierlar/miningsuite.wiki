@@ -1,5 +1,7 @@
 Kinetic representation of moving interconnected segments.
 
+It is an integration of the [MoCap Toolbox](https://www.jyu.fi/hytk/fi/laitokset/mutku/en/research/materials/mocaptoolbox).
+
 # Syntax
 
 `phy.Segment(`_ptraj_`,`_j2spar_`,`_sgmindex_`,...)`
