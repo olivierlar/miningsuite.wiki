@@ -1,4 +1,4 @@
-Display options related to the graphical representation of `phy.Point` and `phy.Segment` objects can be controlled. The options remain valid throughout the Matlab session, and are reinitialised with a `clear` command.
+Display options related to the graphical representation of `phy.Point`, `phy.Segment` and `phy.sync` objects can be controlled. The options remain valid throughout the Matlab session, and are reinitialised with a `clear` command.
 
 The options indicated below can be combined together, forming a list of options to one single `phy.pref` command.
 
