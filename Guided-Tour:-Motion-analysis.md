@@ -4,6 +4,8 @@ This section gives a brief tour of features available in the _PatMinr_ package, 
 
 The list of commands is also available in the script `phy.mocap`.
 
+_**NB: The current GitHub repository version of _MiningSuite_ is required.**_
+
 # Reading, editing, and visualizing mocap data
 
 Load a mocap file (from Qualisys) and visualise the movement (a person walking):
