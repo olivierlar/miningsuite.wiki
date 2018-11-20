@@ -124,3 +124,16 @@ sig.skewness(sd,'Distribution')
 sig.skewness(sw,'Distribution')
 ```
 
+# Kinetic analysis
+
+[`phy.segment`](https://github.com/olivierlar/miningsuite/wiki/phy.segment) transforms a trajectory of points into a temporal motion of interconnected segments.
+```
+segmindex = [0 0 8 7 6 0 8 7 6 13 12 10 11 3 2 1 11 3 2 1];
+ss = phy.segment('walk.tsv',j2spar,segmindex,'Reduce',m2jpar,'Connect',japar,'Fill')
+```
+
+From that representation, we can compute for instance potential energy of each segment, and sum them together:
+```
+pe = phy.potenergy(ss)
+sig.sum(pe,'Type','segment')
+```
