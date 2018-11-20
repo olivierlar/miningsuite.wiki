@@ -47,3 +47,60 @@ The points can be connected together to form a stick figure:
 ```
 p = phy.point('walk.tsv','Fill','Connect',mapar)
 ```
+
+# Kinematic analysis
+
+We can represent a dancing stick figure in a "velocity space":
+```
+d2 = phy.point('dance.tsv','Connect',mapar)
+d2v = phy.point('dance.tsv','Velocity')
+d2v = phy.point('dance.tsv','Velocity','Connect',mapar)
+```
+as well as an "acceleration space":
+```
+d2a = phy.point('dance.tsv','Acceleration','Connect',mapar)
+```
+
+We can observe the three figures (position, velocity, acceleration) synced together:
+```
+s = phy.sync(d2,d2v,d2a)
+```
+
+Here also we can observe this visualisation without dropping frames:
+```
+phy.pref('DropFrame',0)
+s
+phy.pref('Default')
+```
+
+We can represent the velocity and acceleration in a phase plane:
+```
+sv = sig.signal(d2v,'Point',[1;19;25],'Dim',3)
+sa = sig.signal(d2a,'Point',[1;19;25],'Dim',3)
+s = sig.sync(sv,sa)
+s.phaseplane
+```
+
+By computing the norm of the velocity (considered here as a simple time derivation of the positions) and summing the values altogether, we compute the total distance traveled by each marker:
+```
+d2v = phy.point('dance.tsv','Velocity','Connect',mapar,'PerSecond',0,'Filter',0);
+sv = sig.signal(d2v,'Point',[1;19;25])
+n = sig.norm(sv,'Along','dim')
+sig.cumsum(n)
+```
+
+We can use [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor) from _SigMinr_ to detect periodicities in the movement:
+```
+d2m1 = sig.signal(d2,'Point',1)
+sig.autocor(d2m1,'Max',2)
+d2m1 = sig.signal(d2,'Point',1,'Dim',3)
+sig.autocor(d2m1,'Max',2)
+sig.autocor(d2m1,'Max',2,'Enhanced')
+sig.autocor(d2m1,'Max',2,'Frame','FrameSize',2,'FrameHop',.25,'Enhanced')
+```
+
+We can use [`mus.tempo`](https://github.com/olivierlar/miningsuite/wiki/mus.tempo) from _MusMinr_ to perform tempo estimation on the movement:
+```
+[t ac] = mus.tempo(d2m1)
+[t ac] = mus.tempo(d2m1,'Frame')
+```
