@@ -4,7 +4,7 @@ This section gives a brief tour of features available in the _PatMinr_ package, 
 
 The list of commands is also available in the script `phy.mocap`.
 
-# Reading, Editing, and Visualizing MoCap Data
+# Reading, editing, and visualizing MoCap Data
 
 Load a mocap file (from Qualisys) and visualise the movement (a person walking):
 ```
