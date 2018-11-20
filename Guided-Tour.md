@@ -17,3 +17,7 @@ Choose a domain of interest below:
 ## Music analysis ##
 
 [Start the tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Music-analysis)
+
+## Motion analysis ##
+
+[Start the tour](https://github.com/olivierlar/miningsuite/wiki/Guided-Tour:-Motion-analysis)
