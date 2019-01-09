@@ -30,8 +30,6 @@ sig.signal('test.wav')
 
 The extension of the file should be indicated explicitly. `sig.signal('test')` would return an error.
 
-The file name is case sensitive. `sig.signal('Test.wav')` would return an error.
-
 ## Options
 
 Operations and options to be applied are indicated by particular keywords, expressed as arguments of the functions. 
