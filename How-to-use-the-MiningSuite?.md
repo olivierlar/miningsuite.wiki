@@ -125,7 +125,7 @@ Alternatively, the spectrum can be directly computed from a given audio file by 
 s = sig.spectrum('mysong.wav')
 ```
 
-If we now analyze a folder of file, using the `'Folder'` keyword, the results related to each file is displayed in a different figure. However, the actual output is stored in one single object, that contains the information related to all the different audio files.
+If we now analyze a folder of files, using the `'Folder'` keyword, the results related to each file is displayed in a different figure. However, the actual output is stored in one single object, that contains the information related to all the different audio files.
 
 ## Successive operations on one same data format
 
