@@ -2,7 +2,7 @@
 
 # What is the _MiningSuite_?
 
-The _MiningSuite_ is a free open-source and comprehensive Matlab framework for the analysis of signals, audio recordings, music recordings and music scores (and soon video, and more to come later) under a common modular framework.
+The _MiningSuite_ is a free open-source and comprehensive Matlab framework for the analysis, under a common modular framework, of signals of various kinds, including audio recordings, music recordings, spatial trajectories such as gestures, video, as well as symbolic sequences (such as music scores).
 
 The MiningSuite adds a syntactic layer on top of Matlab, so that advanced operations can be specified using a simple and adaptive syntax. This makes the Matlab environment very easy to use for beginners, and in the same time allows power users to design complex workflows in a modular and concise way through a simple assemblage of operators featuring a large set of options.
 
