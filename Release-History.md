@@ -44,6 +44,10 @@ Improvements:
 
 Was not working yet.
 
+## _PhyMinr_
+
+New module, dedicated to the analysis of physical movements, and in particular to motion capture.
+
 # Version 0.10.1.1
 Released on Feb 8, 2018 (Version number in Contents.m is set to 0.10)
 
