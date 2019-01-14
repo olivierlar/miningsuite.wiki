@@ -40,6 +40,11 @@ Improvements:
 * `sig.centroid`: various types: `'Direct'`,`'Distribution'`,`'Spectrum'`; data dimension can be chosen using `'Across'` option.
 * `sig.sum` can be used to sum along any dimension, besides filterbank/channels.
 
+## _MusMinr_
+
+Bug fixes:
+* `mus.tempo`: `'Resonance'` option was not taken into consideration.
+
 ## _VidMinr_
 
 Was not working yet.
