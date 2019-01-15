@@ -49,7 +49,9 @@ aud.events accepts as input data type either:
 
 # From symbolic sequence
 
-Each event in the sequence generates a burst in the signal. They are summed together.
+Each event in the sequence generates a burst in the signal. By default, each burst is simply a Dirac, i.e., just one sample with high value.
+
+* aud.events(..., 'Gauss’, d): each burst is a Gaussian of standard deviation _d_, in second.
 
 # Event detection
 
