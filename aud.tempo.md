@@ -1,7 +1,12 @@
 Detects periodicities from the event detection curve.
 
 Tempo estimation is carried out in several steps:
-* The event detection curve computed in mirevents can be controlled using the following options:  
+
+## Event detection curve
+
+### From audio input
+
+The event detection curve computed in mirevents can be controlled using the following options:  
   * ‘Envelope’ (default) and ‘DiffEnvelope’:
     * with the ‘Method’ set by default to ‘Filter’:
       * with ‘FilterType’ option with same default,
@@ -19,9 +24,17 @@ Other options related to mirevents can be specified:
     * w = 'After’: autocorrelation or spectrum computed for each band, and summed into a "summary".
     * w = 0: tempo estimated for each band separately, with no channel recombination.
 
+### From symbolic input
+
+Option `'Gauss'` from `audio.events` can be controlled here as well. Default: 0 (Gaussian of standard deviation 0, i.e., a Dirac)
+
+### Frame decomposition
+
 * aud.tempo(..., ‘Frame’, ...) optionally performs a frame decomposition of the detection curve, with by default a frame length of 3 s and a hop factor of 10% (0.3 s). For the specification of other frame configuration using additional parameters, cf. [this page](https://github.com/olivierlar/miningsuite/wiki/sig.frame-and-'Frame'-option).
 
-* Periodicities are detected on the detection curve based on several possible strategies:  
+## Periodicity detection
+
+Periodicities are detected on the detection curve based on several possible strategies:  
   * aud.tempo(..., ‘Autocor’) computes an autocorrelation function of the detection curve, using sig.autocor (default choice). Options related to sig.autocor can be specified:
     * 'Enhanced’ (toggled on by default here),
     * ‘NormalWindow’ (same default value).
@@ -30,7 +43,7 @@ Other options related to mirevents can be specified:
     * 'Prod’ (same default, when toggled on, as for aud.spectrum),
   * aud.tempo(..., ‘Autocor’, ‘Spectrum’) combines both strategies: the autocorrelation function is translated into the frequency domain in order to be compared to the spectrum curve, and the two curves are subsequently multiplied.
 
-* A peak picking is applied to the autocorrelation function or to the spectrum representation. The parameters of the peak picking can be tuned:
+A peak picking is applied to the autocorrelation function or to the spectrum representation. The parameters of the peak picking can be tuned:
   * aud.tempo(..., ‘Total’, m) selects not only the best tempo, but the m best tempos.
   * aud.tempo(..., ‘Min’, mi) indicates the lowest tempo taken into consideration, expressed in bpm. Default value: 40 bpm.
   * aud.tempo(..., ‘Max’, ma) indicates the highest tempo taken into consideration, expressed in bpm. Default value: 200 bpm.
