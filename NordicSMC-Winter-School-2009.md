@@ -12,9 +12,9 @@ Overview:
 
 ## Installation
 
-Download the latest public version of the _MiningSuite_, available [here](https://github.com/olivierlar/miningsuite/releases/tag/v0.10.1.1).
+Download the latest repository version of the _MiningSuite_, available [here](https://github.com/olivierlar/miningsuite/archive/master.zip).
 
-If you run Matlab via the ProgramKiosk, you need to download MiningSuite using Internet Explorer directly in the ProgramKiosk.
+If you run Matlab via the ProgramKiosk, you need to download MiningSuite from the link above using Internet Explorer directly in the ProgramKiosk.
 
 Extract the `miningsuite-0.10-1-1.zip` file. You get a `miningsuite-0.10-1-1` folder which contains itself another `miningsuite-0.10-1-1` subfolder. To avoid confusion, rename that subfolder simply `miningsuite`. You can move that folder anywhere you like in your computer (or in your drive on the ProgramKiosk).
 
