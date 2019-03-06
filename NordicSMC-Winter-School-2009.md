@@ -801,6 +801,7 @@ p = phy.point('walk.tsv','Fill','Extract',160,160,'sp')
 
 The points can be connected together to form a stick figure:
 ```
+load('+phy/private/mocap.mat')
 p = phy.point('walk.tsv','Fill','Connect',mapar)
 ```
 
