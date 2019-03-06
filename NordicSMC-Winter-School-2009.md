@@ -67,9 +67,9 @@ You can load various type of audio files, for instance MP3:
 sig.signal('beethoven.mp3')
 ```
 
-You can also load other types of signals, for instance delimited text files or spreadsheet files:
+You can also load other types of signals, for instance sensor data, here collected using a FLOW breathing sensor in the context of [MusicLab Vol. 2](https://www.hf.uio.no/ritmo/english/news-and-events/events/musiclab/2018/breath/index.html).
 ```
-sig.signal('insurance.csv')
+sig.signal('breath.csv')
 ```
 Only numerical fields are taken into consideration.
 
