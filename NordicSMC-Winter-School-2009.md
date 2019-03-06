@@ -16,9 +16,9 @@ Download the latest repository version of the _MiningSuite_, available [here](ht
 
 If you run Matlab via the ProgramKiosk, you need to download MiningSuite from the link above using Internet Explorer directly in the ProgramKiosk.
 
-Extract the `miningsuite-0.10-1-1.zip` file. You get a `miningsuite-0.10-1-1` folder which contains itself another `miningsuite-0.10-1-1` subfolder. To avoid confusion, rename that subfolder simply `miningsuite`. You can move that folder anywhere you like in your computer (or in your drive on the ProgramKiosk).
+Extract the `miningsuite-master.zip` file. You get a `miningsuite-master` folder which contains itself another `miningsuite-master` subfolder. To avoid confusion, rename that subfolder simply `miningsuite`. You can move that folder anywhere you like in your computer (or in your drive on the ProgramKiosk).
 
-Add that _miningsuite_ folder to your _Matlab_ path. [(Here is how to do that)](https://fr.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)
+Add that _miningsuite_ folder to your _Matlab_ path.
 
 Now if you write `help miningsuite` in the Command Window in Matlab and press enter, you should see the list of operators available in the MiningSuite.
 
