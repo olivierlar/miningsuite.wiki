@@ -70,7 +70,7 @@ sig.signal('beethoven.mp3')
 You can also load other types of signals, for instance sensor data, here collected using a FLOW breathing sensor in the context of [MusicLab Vol. 2](https://www.hf.uio.no/ritmo/english/news-and-events/events/musiclab/2018/breath/index.html). You can find both the audio recording (P2.wav) and the breath data (P2.csv) in [this zip file](https://www.bit.ly/MusicHackLab).
 
 ```
-s = sig.signal('P2.csv')
+p2 = sig.signal('P2.csv')
 ```
 Only numerical fields are taken into consideration.
 
@@ -84,7 +84,7 @@ First we need to sync together the sensor data and the audio recording. Correspo
 
 For instance, for the second piece in vol. 2, there is a 23 s delay of the audio with respect to the breath data. We can sync them together using this command:
 ```
-t = sig.sync(s,'P2.wav',23)
+t = sig.sync(p2,'P2.wav',23)
 ```
 
 In this way, we can now play the two files in sync:
@@ -218,6 +218,12 @@ sig.autocor(e,'Freq')
 And again you can specify the range of frequencies. For instance:
 ```
 sig.autocor(e,'Freq','Max',10,'Hz')
+```
+
+We can also analyse the sensor data.
+```
+sig.autocor(p2)
+sig.autocor(p2,'FrameSize',10,'FrameHop',.1)
 ```
 
 For more information about [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor), click on the link.
