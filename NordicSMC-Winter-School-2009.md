@@ -67,13 +67,30 @@ You can load various type of audio files, for instance MP3:
 sig.signal('beethoven.mp3')
 ```
 
-You can also load other types of signals, for instance sensor data, here collected using a FLOW breathing sensor in the context of [MusicLab Vol. 2](https://www.hf.uio.no/ritmo/english/news-and-events/events/musiclab/2018/breath/index.html).
+You can also load other types of signals, for instance sensor data, here collected using a FLOW breathing sensor in the context of [MusicLab Vol. 2](https://www.hf.uio.no/ritmo/english/news-and-events/events/musiclab/2018/breath/index.html). You can find both the audio recording (P2.wav) and the breath data (P2.csv) in [this zip file](https://www.bit.ly/MusicHackLab).
+
 ```
-sig.signal('breath.csv')
+s = sig.signal('P2.csv')
 ```
 Only numerical fields are taken into consideration.
 
 Various options are available, as detailed in the [`sig.signal` online documentation](https://github.com/olivierlar/miningsuite/wiki/sig.signal).
+
+## sig.sync
+
+We can play the audio recording of the piece P2 while looking at the breath curve (with a cursor progressively showing us the successive temporal positions in each curve).
+
+First we need to sync together the sensor data and the audio recording. Corresponding sensor data and audio recordings do not start at the same time, so we need to indicate the delay between the two signals.
+
+For instance, for the second piece in vol. 2, there is a 23 s delay of the audio with respect to the breath data. We can sync them together using this command:
+```
+t = sig.sync(s,'P2.wav',23)
+```
+
+In this way, we can now play the two files in sync:
+```
+t.play
+```
 
 ## sig.spectrum
 
