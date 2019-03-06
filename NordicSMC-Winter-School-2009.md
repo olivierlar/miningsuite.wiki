@@ -223,10 +223,28 @@ sig.autocor(e,'Freq','Max',10,'Hz')
 We can also analyse the sensor data.
 ```
 sig.autocor(p2)
+```
+
+We can also detect the presence of periodicities locally at particular temporal regions in the signals. To do so, we can decompose the signal into frames and compute the autocorrelation function for each successive frame:
+```
 sig.autocor(p2,'FrameSize',10,'FrameHop',.1)
 ```
 
 For more information about [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor), click on the link.
+
+## sig.crosscor
+
+We can also check if the breath signal of a participant (or musician) is similar to the breath signal of another participant. We can compute the cross-correlation between each pairs of those signals.
+```
+sig.crosscor(s)
+```
+Peaks in the crosscorrelation curves indicate that two participants have same behaviour, with a delay between each other indicated by the lag (X axis). These periodicities are estimated globally throughout the whole signals.
+
+We can also detect the presence of similar behaviour between pairs of participants locally at particular temporal regions in the signals. To do so, we can decompose the signal into frames and compute the crosscorrelation function for each successive frame:
+```
+sig.crosscor(s,'Frame','FrameSize',20,'FrameHop',.1)
+```
+Here we indicate frames of 20 seconds, that moves every 10% of the frame length (hence 2 seconds).
 
 ## sig.filterbank
 
