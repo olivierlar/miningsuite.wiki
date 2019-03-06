@@ -5,7 +5,7 @@ Overview:
 * [AudMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#audminr): audio analysis
 * [MusMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#musminr): music analysis
 * [SigMinr Part II](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#sigminr-part-ii)
-* [PhyMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#phyminr): motion capture and physical analysis
+* [PhyMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#phyminr): motion capture and physics
 * [VidMinr](https://github.com/olivierlar/miningsuite/wiki/Research-Bazaar-Oslo-2018#vidminr): video analysis
 
 # First steps
