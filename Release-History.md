@@ -18,6 +18,7 @@ New features:
   * `'Normalize'` can be set to `'No'`.
 
 Bug fixes:
+* `sig.spectrum`: last sample from FFT was missing.
 * `sig.design`: bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
 * `sig.novelty`: Missing script added to distribution: convolve2.m by David Young, Department of Informatics, University of Sussex.
 * `sig.frame`:
