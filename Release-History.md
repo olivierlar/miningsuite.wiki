@@ -42,6 +42,11 @@ Improvements:
 * `sig.centroid`: various types: `'Direct'`,`'Distribution'`,`'Spectrum'`; data dimension can be chosen using `'Across'` option.
 * `sig.sum` can be used to sum along any dimension, besides filterbank/channels.
 
+## _AudMinr_
+
+Bug fixes:
+* `aud.filterbank`: `'Mel'` was not working.
+
 ## _MusMinr_
 
 Bug fixes:
