@@ -18,6 +18,10 @@ Document incomplete, work in progress...
 
 `miraudio('Mono',0)` performed by default in the MiningSuite. `miraudio('Mono')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; ['Mix'](https://github.com/olivierlar/miningsuite/wiki/How-to-use-the-MiningSuite%3F#mix-option)
 
+`miraudio('TrimStart')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `sig.signal('Trim','JustStart')`
+
+`miraudio('TrimEnd')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `sig.signal('Trim','JustEnd')`
+
 `miraudio(`_v_`,`_sr_`)`, where _v_ is a column vector and _sr_ is the sampling rate of the signal, &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class))`(`_v_`,'Srate',`_sr_`)`
 
 [Not implemented](https://github.com/olivierlar/miningsuite/wiki/MIRtoolbox-1.x-features-not-integrated-into-the-MiningSuite#miraudio): `'Normal'`, `'Label'`
