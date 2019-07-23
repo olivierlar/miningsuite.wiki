@@ -18,13 +18,20 @@ New features:
   * `'Normalize'` can be set to `'No'`.
 
 Bug fixes:
-* `sig.spectrum`: last sample from FFT was missing.
-* `sig.design`: bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
-* `sig.novelty`: Missing script added to distribution: convolve2.m by David Young, Department of Informatics, University of Sussex.
+* `sig.signal`:
+  * `'Extract'` with `sig.Signal` input returned a signal shifted in time.
+  * `'Trim'` returned a signal shifted in time.
+* `sig.spectrum`: 
+  * last sample from FFT was missing.
+* `sig.design`: 
+  * bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
+* `sig.novelty`: 
+  * Missing script added to distribution: convolve2.m by David Young, Department of Informatics, University of Sussex.
 * `sig.frame`:
   * was not working with `sig.flux` input.
   * was not working with input with peak data. Now peak data is cleared.
-* `sig.evaleach`: MIDI format checker could return error.
+* `sig.evaleach`: 
+  * MIDI format checker could return error.
 
 Improvements:
 * `sig.signal`:
