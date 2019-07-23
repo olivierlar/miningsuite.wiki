@@ -22,6 +22,10 @@ Document incomplete, work in progress...
 
 `miraudio('TrimEnd')` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `sig.signal('Trim','JustEnd')`
 
+`miraudio('Channel')` :
+  *  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `sig.signal('Channel')` when selecting (a) particular channel(s) of a multi-channel audio (such as stereo)
+  *  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `sig.signal('FreqBand')` when selecting (a) particular band of a filterbank output
+
 `miraudio(`_v_`,`_sr_`)`, where _v_ is a column vector and _sr_ is the sampling rate of the signal, &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.Signal`](https://github.com/olivierlar/miningsuite/wiki/sig.Signal-(class))`(`_v_`,'Srate',`_sr_`)`
 
 [Not implemented](https://github.com/olivierlar/miningsuite/wiki/MIRtoolbox-1.x-features-not-integrated-into-the-MiningSuite#miraudio): `'Normal'`, `'Label'`
