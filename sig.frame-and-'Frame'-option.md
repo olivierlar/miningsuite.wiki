@@ -44,3 +44,15 @@ It is also possible to specify just the hop factor using the following syntax:
 **`s = sig.spectrum(‘mysong.wav’,’FrameHop’,…)`**
 
 This `‘Frame’` option is available to most operators. Each operator uses specific default values for the `‘Frame’` parameters. Each operator can perform the frame decomposition where it is most suitable. For instance, (mironsets?)
+
+# Accessible Output
+
+[Accessible using the `get` method.](https://github.com/olivierlar/miningsuite/wiki/Advanced-use#get-method)
+
+  * `'Fstarts'`: the starting temporal positions of each successive frame
+
+  * `'Fends'`: the ending temporal positions of each successive frame
+
+  * `'Frate'`:  the frame rate in Hertz, i.e. the number of frames computed for each second
+
+  * `'Flength'`:  the frame length in seconds
