@@ -14,7 +14,7 @@ The frames can be specified as follows:
 
 * **`sig.frame(…,‘FrameSize’,w,wu)`**, where `w` is the length of the window (default: .05 seconds); `u` is the unit, either
 `‘s’` (seconds, default unit) or `‘sp’` (number of samples).
-* **`sig.frame(…,‘FrameHop',h,hu)`** where `h` is the hop factor, or distance between successive frames (default: half overlapping: each frame begins at the middle of the previous frame), `u` is the unit, either `‘/1’` (ratio with respect to the frame length, default unit), `‘s’` (seconds), `‘sp’` (number of samples) or `‘Hz’` (hertz), i.e., number of frames per second: the exactness of the frame rate is ensured and may cause a slight fluctuation of the elementary hop distances.
+* **`sig.frame(…,‘FrameHop',h,hu)`** where `h` is the hop factor, or distance between successive frames (default: half overlapping: each frame begins at the middle of the previous frame), `u` is the unit, either `‘/1’` (ratio with respect to the frame length, default unit), `'%'` (ratio in percentage), `‘s’` (seconds), `‘sp’` (number of samples) or `‘Hz’` (hertz), i.e., number of frames per second: the exactness of the frame rate is ensured and may cause a slight fluctuation of the elementary hop distances.
 
 # Chaining of operations
 
