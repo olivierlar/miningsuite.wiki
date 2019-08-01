@@ -16,6 +16,8 @@ New features:
 * `sig.norm`: [to document]
 * `sig.peaks`:
   * `'Normalize'` can be set to `'No'`.
+* `sig.frame`:
+  * `'FrameHop'` accepts `'%'` unit.
 
 Bug fixes:
 * `sig.signal`:
