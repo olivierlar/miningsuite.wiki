@@ -12,11 +12,35 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 - `'Centered'` and `'NBits'` output fields: useless
 
+# `mirframe`
+
+- for the `'Hop'` method: `'%'`
+
+
 # `mirenvelope`
 
 - for the `'Filter'` method: `'Trim'`, `'PreSilence'`, `'PostSilence'`
 
 - for the `'Spectro'` method: `'Freq'`, `'Mel'`, `'Bark'`, `'Cents'`, `'Terhardt'`, `'PreSilence'`, `'PostSilence'`
+
+# `mirspectrum`
+
+- for the `'Terhardt'` method
+
+- for the `'Resonance'` method: `'ToiviainenSnyder'`, `'Fluctuation'`
+
+- `'Cents'`
+
+- `'Collapsed'`
+
+- `'Mel'`
+
+- `'Mask'`
+
+- `'Prod'`
+
+- `'Sum'`
+
 
 # Document incomplete, work in progress...
 
