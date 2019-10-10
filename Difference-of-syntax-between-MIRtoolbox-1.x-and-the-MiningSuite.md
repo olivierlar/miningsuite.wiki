@@ -70,6 +70,8 @@ Preselected filterbanks (`'Mel'`,`'Bark'`,`'Scheirer'`,`'Klapuri'`) are in `aud.
 
 But if you use '`Mu'`, '`Lambda'` or `'Klapuri06'`, call [`aud.envelope`](https://github.com/olivierlar/miningsuite/wiki/aud.envelope) instead.
 
+`mirenvelope('Spectro','Frame',...) ` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `sig.envelope('Spectro','SpectroFrame',...)`
+
 # `mirgetdata`
 
 `mirgetdata(a)` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `a.getdata`
