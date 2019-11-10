@@ -109,8 +109,15 @@ syntax of parameter is the same for `'Mean'`
 
 # `mirpeaks`
 
+`mirpeaks`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.peaks`](https://github.com/olivierlar/miningsuite/wiki/sig.peaks) 
+
+syntax of parameter is the same for `'Total'` ,`'Order'`, `'Valleys'` ,`'Contrast'` ,`'Threshold'` ,`'Interpol'` , `'Reso'` and `'Normalize'` 
+
 # `mirsegment`
 
+`mirsegment`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.segment`](https://github.com/olivierlar/miningsuite/wiki/sig.segment) 
+
+syntax of parameter is the same for `p` ,`v` , `'Novelty'` ,`'HCDF'` and `'RMS'` 
 
 # `mirgetdata`
 
