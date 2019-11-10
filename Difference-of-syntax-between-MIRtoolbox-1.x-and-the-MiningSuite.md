@@ -68,9 +68,49 @@ Preselected filterbanks (`'Mel'`,`'Bark'`,`'Scheirer'`,`'Klapuri'`) are in `aud.
 
 `mirenvelope ` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.envelope`](https://github.com/olivierlar/miningsuite/wiki/sig.envelope)
 
-But if you use '`Mu'`, '`Lambda'` or `'Klapuri06'`, call [`aud.envelope`](https://github.com/olivierlar/miningsuite/wiki/aud.envelope) instead.
+But if you use `'Mu'`, `'Lambda'` or `'Klapuri06'`, call [`aud.envelope`](https://github.com/olivierlar/miningsuite/wiki/aud.envelope) instead.
 
 `mirenvelope(`...`,'Spectro','Frame',`...`) ` &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; `sig.envelope(`...`,'Spectro','SpectroFrame',`...`)`
+
+
+# `mirspectrum`
+
+`mirsepctrum`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.spectrum`](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum) 
+
+syntax of parameter is the same for `'Frame'` , `'Min'` ,`'Max'` , `'Window'` , `'Phase'` , `'MinRes'` , `'Res'` , `'Length'` , `'ZeroPad'` , `'WarningRes'` , `'ConstantQ'` , `'Normal'` , `'NormalLength'` , `'Power'` , `'dB'` , `'Smooth'` ,`'Gauss'` and,`'Timesmooth'` ,
+
+
+
+# `mircepstrum`
+
+`mircepstrum`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.cepstrum`](https://github.com/olivierlar/miningsuite/wiki/sig.cepstrum) 
+
+syntax of parameter is the same for `'Frame'` , `'Freq'` ,`'Min'` , `'Max'` and `'Complex'`
+
+
+# `mirautocor`
+
+`mirautocor`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.autocor`](https://github.com/olivierlar/miningsuite/wiki/sig.autocor) 
+
+syntax of parameter is the same for `'Frame'` , `'Min'` ,`'biased'` , `'unbiased'` , `'coeff'` , `'none'` , `'Freq'` , `'NormalWindow'` , `'Halfwave'` , `'Compress'` and 
+
+# `mirflux`
+
+`mirflux`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.flux`](https://github.com/olivierlar/miningsuite/wiki/sig.flux) 
+
+syntax of parameter is the same for `'Frame'` ,`'Dist'` ,
+`'Inc'` and `'Complex'` 
+
+# `mirsum`
+
+`mirsum`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.sum`](https://github.com/olivierlar/miningsuite/wiki/sig.sum) 
+
+syntax of parameter is the same for `'Mean'`
+
+# `mirpeaks`
+
+# `mirsegment`
+
 
 # `mirgetdata`
 
