@@ -43,6 +43,13 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 - `'Sum'`
 
+# `mirflux`
+
+`'SubBand'`, `'Halfwave'` and `'Median'`
+
+# `mirpeaks`
+
+`'Pref'`, `'Nearest'` , `'Extract'`, `'Only'`, `'Track'` and `'CollapseTracks'`, 
 
 # Document incomplete, work in progress...
 
