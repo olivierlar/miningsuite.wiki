@@ -12,11 +12,6 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 - `'Centered'` and `'NBits'` output fields: useless
 
-# `mirframe`
-
-- for the `'Hop'` method: `'%'`
-
-
 # `mirenvelope`
 
 - `'PreSilence'`, `'PostSilence'` and `'AcrossSegments'`
