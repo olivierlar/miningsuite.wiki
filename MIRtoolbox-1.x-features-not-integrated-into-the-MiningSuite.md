@@ -23,7 +23,7 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 - for the `'Filter'` method: `'Trim'`
 
-- for the `'Spectro'` method: `'Freq'`, `'Mel'`, `'Bark'` and `'Cents'`
+- for the `'Spectro'` method: `'Freq'`, `'Mel'`, `'Bark'`, `'Cents'` and `'Terhardt'`
 
 # `mirspectrum`
 
