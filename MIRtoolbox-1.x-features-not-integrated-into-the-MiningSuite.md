@@ -19,7 +19,7 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 # `mirenvelope`
 
-- `'PreSilence'` and `'PostSilence'`
+- `'PreSilence'`, `'PostSilence'` and `'AcrossSegments'`
 
 - for the `'Filter'` method: `'Trim'`
 
