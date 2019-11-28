@@ -23,6 +23,8 @@ Bug fixes:
 * `sig.signal`:
   * `'Extract'` with `sig.Signal` input returned a signal shifted in time.
   * `'Trim'` returned a signal shifted in time.
+* `sig.envelope`:
+  * `'Smooth'` cropped the output signal incorrectly.
 * `sig.spectrum`: 
   * last sample from FFT was missing.
 * `sig.design`: 
