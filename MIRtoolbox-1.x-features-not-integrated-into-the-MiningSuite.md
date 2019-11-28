@@ -22,6 +22,8 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 # `mirspectrum`
 
+- `'NormalInput'`
+
 - for the `'Terhardt'` method
 
 - for the `'Resonance'` method: `'ToiviainenSnyder'`, `'Fluctuation'`
