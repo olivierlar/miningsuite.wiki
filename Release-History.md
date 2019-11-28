@@ -25,6 +25,7 @@ Bug fixes:
   * `'Trim'` returned a signal shifted in time.
 * `sig.envelope`:
   * `'Smooth'` cropped the output signal incorrectly.
+  * `'Gauss'` now cropped, in the same way as in MIRtoolbox. 
 * `sig.spectrum`: 
   * last sample from FFT was missing.
 * `sig.design`: 
