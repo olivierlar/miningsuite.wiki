@@ -3,7 +3,7 @@
 `sig.operate` performs the techniques underlying the signal processing operations in _MiningSuite_, such as efficient memory management, in a transparent way. It is internally called by all operators available to users in _SigMinr_, _AudMinr_, _VocMinr_ and audio-based approaches in _MusMinr_.
 
 # Syntax
-_out_ `= operate(`_pack_`,`_name_`,`_optionsAvailable_`,`_init_`,`_main_`,`_after_`,`_argin_`,`_combine_`,`_extensive_`)`, where:
+_out_ `= operate(`_pack_`,`_name_`,`_optionsAvailable_`,`_init_`,`_main_`,`_after_`,`_argin_`,`_combine_`,`_extensive_`,`_variable_options_`)`, where:
 * _pack_ is the package name (`'sig'` for _SigMinr_, etc.)
 * _name_ is the operator name (`'signal'` for `sig.signal`)
 * [_optionsAvailable_ is the structure array that contains all the default option settings defined by the operator](https://github.com/olivierlar/miningsuite/wiki/sig.options)
@@ -13,6 +13,7 @@ _out_ `= operate(`_pack_`,`_name_`,`_optionsAvailable_`,`_init_`,`_main_`,`_afte
 * _argin_ is the variable-length input argument list when calling the operator. Usually when calling `sig.operate`, this argument is set to `varargin`.
 * _combine_ is an optional argument (set by default to `'no'` that indicates how results on successive chunks are combine together.
 * _extensive_ is an optional argument (set by default to 0) that indicates whether the operator is extensive.
+* _variable_options_ is an optional argument (set by default to 0) that indicates whether options may be allowed to change while calling the `main` routine.
 
 # Usage
 
