@@ -5,6 +5,9 @@ Changes since first beta version (0.10.1.1)
 
 ## _SigMinr_
 
+Architecture change:
+* It is now possible to modify values of options while calling a `main` routine. To do so, a new attribute `variable_options` has been added to `sig.design`. An additional argument in `sig.operate` enables to control this attribute.
+
 New features:
 * `sig.signal`: 
   * `'FWR'` option to perform Full Wave Rectification
