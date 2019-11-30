@@ -31,6 +31,7 @@ Bug fixes:
   * `'Gauss'` now cropped, in the same way as in MIRtoolbox. 
 * `sig.spectrum`: 
   * last sample from FFT was missing.
+  * `'Smooth'` forgot to divide by the filter size.
 * `sig.design`: 
   * bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
 * `sig.novelty`: 
