@@ -24,22 +24,6 @@ This page documents all the features in _MIRtoolbox_ 1.x features that have not 
 
 - `'NormalInput'`, `'Power2'`
 
-- for the `'Terhardt'` method
-
-- for the `'Resonance'` method: `'ToiviainenSnyder'`, `'Fluctuation'`
-
-- `'Cents'`
-
-- `'Collapsed'`
-
-- `'Mel'`
-
-- `'Mask'`
-
-- `'Prod'`
-
-- `'Sum'`
-
 # `mirflux`
 
 `'SubBand'`, `'Halfwave'` and `'Median'`
