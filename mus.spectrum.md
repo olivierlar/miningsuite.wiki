@@ -28,11 +28,6 @@ By increasing the frequency resolution of the spectrum (for instance by using th
 
 Same as in [sig.spectrum](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum).
 
-# Defaults Specification
-
-Particular default is set for the following parameter:
-  * `’Phase’` is set to 0.
-
 # Accessible Output
 
 Same as <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>aud.spectrum</a>:
