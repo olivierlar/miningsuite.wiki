@@ -31,6 +31,7 @@ Bug fixes:
   * `'Gauss'` now cropped, in the same way as in MIRtoolbox. 
 * `sig.spectrum`: 
   * last sample from FFT was missing.
+  * frequency positions were incorrect.
   * `'Smooth'` forgot to divide by the filter size.
 * `sig.design`: 
   * bug in `'files'` field when input is already a `sig.Signal`; `sig.design.show` not working either in this case.
@@ -70,6 +71,7 @@ Bug fixes:
 ## _MusMinr_
 
 Bug fixes:
+* `mus.spectrum` with `'Cents'` option: the cents values were shifted with one bin error.
 * `mus.tempo`: `'Resonance'` option was not taken into consideration.
 
 ## _VidMinr_
