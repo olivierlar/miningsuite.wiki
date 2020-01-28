@@ -4,11 +4,6 @@ This operator is a specialisation of the general signal processing operator [sig
 
 Same as in [sig.spectrum](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum).
 
-# Defaults Specification
-
-Particular default is set for the following parameter:
-* `’Phase’` is set to 0.
-
 # Outer-ear modelling
 
 * `aud.spectrum(…,'Terhardt')` modulates the energy following (Terhardt, 1979) outer ear model. The function is mainly characterized by an attenuation in the lower and higher registers of the spectrum, and an emphasis around 2–5 KHz, where much of the speech information is carried. (Code based on Pampalk's MA toolbox).
