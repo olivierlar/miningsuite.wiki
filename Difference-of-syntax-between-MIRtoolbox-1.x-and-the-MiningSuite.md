@@ -9,6 +9,7 @@ Below are listed all the _MIRtoolbox_ operators in the same order as in the _MIR
 - [`mirframe` and `'Frame'`](#mirframe-and-frame)
 - [`mirfilterbank`](#mirfilterbank)
 - [`mirenvelope`](#mirenvelope)
+- [`mirspectrum`](#mirspectrum)
 
 Document incomplete, work in progress...
 
@@ -77,8 +78,7 @@ But if you use `'Mu'`, `'Lambda'` or `'Klapuri06'`, call [`aud.envelope`](https:
 
 `mirsepctrum`  &nbsp;&nbsp;&rightarrow;&nbsp;&nbsp; [`sig.spectrum`](https://github.com/olivierlar/miningsuite/wiki/sig.spectrum) 
 
-syntax of parameter is the same for `'Frame'` , `'Min'` ,`'Max'` , `'Window'` , `'Phase'` , `'MinRes'` , `'Res'` , `'Length'` , `'ZeroPad'` , `'WarningRes'` , `'ConstantQ'` , `'Normal'` , `'NormalLength'` , `'Power'` , `'dB'` , `'Smooth'` ,`'Gauss'` and,`'Timesmooth'` ,
-
+`'Phase'` is toggled on by default in _MIRtoolbox_, toggled off by default in the _MiningSuite_.
 
 
 # `mircepstrum`
