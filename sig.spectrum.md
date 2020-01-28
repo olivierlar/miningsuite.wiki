@@ -38,7 +38,7 @@ The list of possible window arguments can be found in the <i>window</i> document
 </code></pre>
 
 Default value: <i>w</i> = <code>'Hamming'</code>, the Hamming window being a particular good window for Fourier Transform.<p>
-</li><li><code>sig.spectrum(…,'Phase','No')</code> does not compute the related FFT phase. The FFT phase is not computed anyway whenever another option that will make the phase information irrelevant (such as <code>'Log','dB'</code>, etc.) is specified.<br>
+</li><li><code>sig.spectrum(…,'Phase')</code> also computes the related FFT phase. The FFT phase is not computed anyway whenever another option that will make the phase information irrelevant (such as <code>'Log','dB'</code>, etc.) is specified.<br>
 
 <br>
 <h1>Resolution specification</h1>
@@ -116,7 +116,7 @@ Music-theory transformations related to spectrum decomposition are available in 
 
 * `'Frequency'`: the frequency (in Hz.) associated to each bin (same as `'Xdata'`),
 
-* `'Phase'`: the phase associated to each bin,
+* `'Phase'`: the phase associated to each bin (if `'Phase'` is toggled on),
 
 * `'Power'`: whether the spectrum has been squared (1) or not (0),
 
