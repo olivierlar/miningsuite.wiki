@@ -30,7 +30,7 @@ Same as in [sig.spectrum](https://github.com/olivierlar/miningsuite/wiki/sig.spe
 
 # Accessible Output
 
-Same as <a href='https://github.com/olivierlar/miningsuite/wiki/sig.spectrum'>aud.spectrum</a>:
+Same as <a href='https://github.com/olivierlar/miningsuite/wiki/aud.spectrum'>aud.spectrum</a>, plus:
 
 * `'Scale'` also mentions whether the frequency scale has been redistributed into cents (`'cents'`) and collapsed 
 (`'cents (collapsed)'`)
