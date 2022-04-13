@@ -101,3 +101,7 @@ The MiningSuite is decomposed into packages:
 * [`phy.potenergy`](https://github.com/olivierlar/miningsuite/wiki/phy.potenergy): potential energy
 * [`phy.sync`](https://github.com/olivierlar/miningsuite/wiki/phy.sync): syncs multiple trajectories (and possibly an audio file) together
 * [`phy.pref`](https://github.com/olivierlar/miningsuite/wiki/phy.pref): display preference options
+
+# _PatMinr_: Pattern mining
+
+* [`pat.analyze`](https://github.com/olivierlar/miningsuite/wiki/pat.analyze): pattern analysis of a sequence
