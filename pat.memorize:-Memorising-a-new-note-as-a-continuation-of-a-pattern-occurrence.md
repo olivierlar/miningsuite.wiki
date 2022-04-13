@@ -1,6 +1,6 @@
 # Syntax
 
-`pat.memorize(`_occ_`,`_n_`,`_root_`,`_memo_`,`_options_`)` integrates the currently analysed [note](https://github.com/olivierlar/miningsuite/wiki/pat.note:-Note) _n_ as a continuation of the [occurrence](https://github.com/olivierlar/miningsuite/wiki/pat.occurrence:-Pattern-occurrence) _occ_ of a  [pattern](https://github.com/olivierlar/miningsuite/wiki/pat.pattern:-Pattern) stored in the pattern tree _root_.
+`pat.occurrence.memorize` integrates the currently analysed [note](https://github.com/olivierlar/miningsuite/wiki/pat.note:-Note) _n_ as a continuation of the [occurrence](https://github.com/olivierlar/miningsuite/wiki/pat.occurrence:-Pattern-occurrence) _occ_ of a  [pattern](https://github.com/olivierlar/miningsuite/wiki/pat.pattern:-Pattern) stored in the pattern tree _root_.
 
 _memo_ is the short term memory of the note previously played, or syntagmatic memory.
 
