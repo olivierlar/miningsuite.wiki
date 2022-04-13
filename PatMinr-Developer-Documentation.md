@@ -70,6 +70,8 @@ We look at any parametric dimension (in the simple example of a sequence of even
 
 `pat.pattern.link` checks whether the new pattern candidate Q can be accepted or not. The most important test is the _closure test_ (sub function `closuretest`, checking that there is no other already existing pattern occurrence ending at N (of a pattern R) where Q is a suffix of R and such that the number of occurrences of R is equal to the number of occurrences of Q. Because if that is the case, the pattern candidate Q is not closed and should be rejected.
 
+Else if the test is successful, `pat.pattern.link` creates the new pattern Q and the occurrences of Q. And also calls `pat.memoparam.learn` in order to add all continuations of previous occurrences of Q into the memory table. This will enable to discover children of Q.
+
 # More documentation
 * [PatMinr: General overview of the approach](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach)
 * [pat.memorize: Memorising a new note as a continuation of a pattern occurrence](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence)
