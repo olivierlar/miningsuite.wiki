@@ -56,15 +56,19 @@ There are two steps to consider in a specific order:
 
 * _pattern recognition_: checking if the new event extends the occurrence of P into an occurrence of a child of P. This is done by calling `pat.pattern.remember` (cf. below)
 
-* _pattern discovery_: discovering any new repetition leading to the creation of a new child of P
+* _pattern discovery_: discovering any new repetition leading to the creation of a new child of P. This is done by calling `pat.memostruct.learn` which itself calls `pat.memory.combine` (cf. below)
 
 # `pat.pattern.remember`: Pattern recognition
 
 We look at each child C of P. If C's description corresponds to the new event N's description, we can create a new occurrence of C as an extension of O.
 
-# `pat.memory.learn`: Pattern discovery
+# `pat.memory.combine`: Pattern discovery
 
+We look at any parametric dimension (in the simple example of a sequence of events simply made of number, there is only one dimension). We call for that dimension `pat.memoparam.learn`.
 
+`pat.memoparam.learn` calls `pat.memoparam.find` to checks whether the parameter has been already stored into the memory table (corresponding to a previous occurrence continuing with the same parameter). If this is the case, it calls `pat.pattern.link` to check if a new closed pattern has been discovered or not (cf. below). In any case, the new event N is stored also in the memory table.
+
+`pat.pattern.link` checks whether the new pattern candidate Q can be accepted or not. The most important test is the _closure test_ (sub function `closuretest`, checking that there is no other already existing pattern occurrence ending at N (of a pattern R) where Q is a suffix of R and such that the number of occurrences of R is equal to the number of occurrences of Q. Because if that is the case, the pattern candidate Q is not closed and should be rejected.
 
 # More documentation
 * [PatMinr: General overview of the approach](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach)
