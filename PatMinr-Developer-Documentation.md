@@ -54,9 +54,11 @@ So we see that in any case it is about extending a pattern occurrence (either on
 
 There are two steps to consider in a specific order:
 
-* _pattern recognition_: checking if the new event extends the occurrence of P into an occurrence of a child of P
+* _pattern recognition_: checking if the new event extends the occurrence of P into an occurrence of a child of P. This is done by calling `pat.pattern.remember` (cf. below)
 
 * _pattern discovery_: discovering any new repetition leading to the creation of a new child of P
+
+# `pat.pattern.remember`: Pattern recognition
 
 # More documentation
 * [PatMinr: General overview of the approach](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach)
