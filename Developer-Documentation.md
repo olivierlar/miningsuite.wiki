@@ -15,7 +15,7 @@ The _MiningSuite_ is decomposed into packages related to the different domains o
 * `+pat` for [_PatMinr_](https://github.com/olivierlar/miningsuite/wiki/patminr_dev), dedicated to pattern mining
 
 # Developer documentation of each package:
-* [Developer documentation of _PatMinr_](https://github.com/olivierlar/miningsuite/wiki/patminr_dev)
+* [_PatMinr_ Developer documentation](https://github.com/olivierlar/miningsuite/wiki/PatMinr-Developer-Documentation)
 
 # How to add new code in the _MiningSuite_
 
