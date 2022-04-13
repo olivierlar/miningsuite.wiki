@@ -16,7 +16,7 @@ Creating the root of the pattern tree
 root = pat.pattern([],[],[],ps);
 ```
 
-Creating the "occurrence" of the root. All pattern occurrences will extend from that "root occurrence".
+Creating the "occurrence" of the root. All pattern occurrences will extend from that "root occurrence" `occ0`.
 ```
 occ0 = root.occurrence([],[]);
 ```
