@@ -1,3 +1,5 @@
+# General overview
+
 [`pat.analyze`](https://github.com/olivierlar/miningsuite/wiki/pat.analyze)`(sequence)`, where `sequence` is an array of numbers, detects patterns in the array considered as a string of numbers.
 
 Let's have a closer look at [`pat.analyze`] code to understand how pattern mining is carried out.
