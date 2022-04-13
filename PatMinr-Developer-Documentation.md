@@ -1,5 +1,52 @@
 [`pat.analyze`](https://github.com/olivierlar/miningsuite/wiki/pat.analyze)`(sequence)`, where `sequence` is an array of numbers, detects patterns in the array considered as a string of numbers.
 
+Let's have a closer look at [`pat.analyze`] code to understand how pattern mining is carried out.
+
+Definition of the parametrical space. Here just one dimension.
+```
+ps = seq.paramstruct('mystruct',{'dimension'},1);
+dimension = seq.paramtype('dimension');
+ps = ps.setfield('dimension',dimension);
+```
+
+Creating the root of the pattern tree
+```
+root = pat.pattern([],[],[],ps);
+```
+
+Creating the "occurrence" of the root. All pattern occurrences will extend from that "root occurrence".
+```
+occ0 = root.occurrence([],[]);
+```
+
+Now we consider each successive symbol `s` from the input sequence.
+
+The parametrical description of the new event
+```    
+p = ps.type2val; % Defined from the parametrical space ps by associating a value to each parameter (here just one, the "dimension")
+p = p.setfield('dimension',seq.paramval(ps.getfield('dimension'),s));
+```
+
+The event is then instantiated as a pat.event object
+```
+event = pat.event(currentSequence,p);
+event.address = i;
+```
+
+Now the two core mechanisms for pattern analysis:
+* First trying to extent any pattern occurrence ending at the previous event
+```
+previous.syntagm(event,root,1,options);
+```
+Calling pat.event.syntagm which itself calls [`pat.syntagm`](https://github.com/olivierlar/miningsuite/wiki/pat.syntagm_dev)).
+In particular, it looks at all pattern occurrence ending at previous event, and tries to extend these occurrence by calling `pat.occurrence.memorize`.
+
+* Then checking if the new event can be the start of a new pattern occurrence (i.e., by extending the "root occurrence" `occ0`)
+```
+occ0.memorize(event,root,[],[],1);
+```
+And here also, it consists in calling pat.occurrence.memorize, wherethe occurrence to extend is the "root occurrence".
+    
 # More documentation
 * [PatMinr: General overview of the approach](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach)
 * [pat.memorize: Memorising a new note as a continuation of a pattern occurrence](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence)
