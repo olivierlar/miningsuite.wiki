@@ -40,15 +40,18 @@ Now the two core mechanisms for pattern analysis:
 ```
 previous.syntagm(event,root,1,options);
 ```
-Calling `pat.event.syntagm` which itself calls [`pat.syntagm`](https://github.com/olivierlar/miningsuite/wiki/pat.syntagm_dev).
-In particular, it looks at all pattern occurrence ending at previous event, and tries to extend these occurrence by calling `pat.occurrence.memorize`.
+Calling `pat.event.syntagm` which itself calls `pat.syntagm`, which looks at all pattern occurrence ending at previous event, and tries to extend these occurrence by calling `pat.occurrence.memorize`.
 
 * Then checking if the new event can be the start of a new pattern occurrence (i.e., by extending the "root occurrence" `occ0`)
 ```
 occ0.memorize(event,root,[],[],1);
 ```
-And here also, it consists in calling pat.occurrence.memorize, wherethe occurrence to extend is the "root occurrence".
+And here also, it consists in calling `pat.occurrence.memorize`, wherethe occurrence to extend is the "root occurrence" `occ0`.
     
+So we see that in any case it is about extending a pattern occurrence (either one ending at the previous note, or the root occurrence `occ0`). So to dig further, let's look at `pat.occurrence.memorize`:
+
+* `pat.occurrence.memorize`
+
 # More documentation
 * [PatMinr: General overview of the approach](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach)
 * [pat.memorize: Memorising a new note as a continuation of a pattern occurrence](https://github.com/olivierlar/miningsuite/wiki/pat.memorize:-Memorising-a-new-note-as-a-continuation-of-a-pattern-occurrence)
