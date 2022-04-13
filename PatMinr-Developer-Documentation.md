@@ -50,7 +50,7 @@ And here also, it consists in calling `pat.occurrence.memorize`, where the occur
     
 So we see that in any case it is about extending a pattern occurrence (either one ending at the previous note, or the root occurrence `occ0`). So to dig further, let's look at `pat.occurrence.memorize`:
 
-# `pat.occurrence.memorize`: Extending an occurrence of pattern P with the new event
+# `pat.occurrence.memorize`: Extending an occurrence O of pattern P with the new event
 
 There are two steps to consider in a specific order:
 
@@ -59,6 +59,12 @@ There are two steps to consider in a specific order:
 * _pattern discovery_: discovering any new repetition leading to the creation of a new child of P
 
 # `pat.pattern.remember`: Pattern recognition
+
+We look at each child C of P. If C's description corresponds to the new event N's description, we can create a new occurrence of C as an extension of O.
+
+# `pat.memory.learn`: Pattern discovery
+
+
 
 # More documentation
 * [PatMinr: General overview of the approach](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach)
