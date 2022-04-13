@@ -14,7 +14,8 @@ The _MiningSuite_ is decomposed into packages related to the different domains o
 * `+seq` for _SeqMinr_, dedicated to sequence analysis
 * `+pat` for _PatMinr_, dedicated to pattern mining
 
-Click on any link above to access the developer documentation of the specific package.
+# Developer documentation of each package:
+* Developer documentation of [_PatMinr_](https://github.com/olivierlar/miningsuite/wiki/patminr_dev)
 
 # How to add new code in the _MiningSuite_
 
