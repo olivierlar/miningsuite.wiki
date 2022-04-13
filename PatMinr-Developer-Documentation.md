@@ -46,7 +46,7 @@ Calling `pat.event.syntagm` which itself calls `pat.syntagm`, which looks at all
 ```
 occ0.memorize(event,root,[],[],1);
 ```
-And here also, it consists in calling `pat.occurrence.memorize`, wherethe occurrence to extend is the "root occurrence" `occ0`.
+And here also, it consists in calling `pat.occurrence.memorize`, where the occurrence to extend is the "root occurrence" `occ0`.
     
 So we see that in any case it is about extending a pattern occurrence (either one ending at the previous note, or the root occurrence `occ0`). So to dig further, let's look at `pat.occurrence.memorize`:
 
