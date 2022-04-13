@@ -29,7 +29,7 @@ p = ps.type2val; % Defined from the parametrical space ps by associating a value
 p = p.setfield('dimension',seq.paramval(ps.getfield('dimension'),s));
 ```
 
-The event is then instantiated as a pat.event object
+The event is then instantiated as a `pat.event` object
 ```
 event = pat.event(currentSequence,p);
 event.address = i;
