@@ -40,7 +40,7 @@ Now the two core mechanisms for pattern analysis:
 ```
 previous.syntagm(event,root,1,options);
 ```
-Calling pat.event.syntagm which itself calls [`pat.syntagm`](https://github.com/olivierlar/miningsuite/wiki/pat.syntagm_dev)).
+Calling `pat.event.syntagm` which itself calls [`pat.syntagm`](https://github.com/olivierlar/miningsuite/wiki/pat.syntagm_dev).
 In particular, it looks at all pattern occurrence ending at previous event, and tries to extend these occurrence by calling `pat.occurrence.memorize`.
 
 * Then checking if the new event can be the start of a new pattern occurrence (i.e., by extending the "root occurrence" `occ0`)
