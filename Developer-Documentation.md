@@ -12,10 +12,10 @@ The _MiningSuite_ is decomposed into packages related to the different domains o
 * `+vid` for _VidMinr_, dedicated to video analysis
 * `+phy` for _PhyMinr_, dedicated to physics and motion analysis
 * `+seq` for _SeqMinr_, dedicated to sequence analysis
-* `+pat` for _PatMinr_, dedicated to pattern mining
+* `+pat` for [_PatMinr_](https://github.com/olivierlar/miningsuite/wiki/patminr_dev), dedicated to pattern mining
 
 # Developer documentation of each package:
-* Developer documentation of [_PatMinr_](https://github.com/olivierlar/miningsuite/wiki/patminr_dev)
+* [Developer documentation of _PatMinr_](https://github.com/olivierlar/miningsuite/wiki/patminr_dev)
 
 # How to add new code in the _MiningSuite_
 
