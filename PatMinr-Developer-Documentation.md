@@ -50,7 +50,7 @@ And here also, it consists in calling `pat.occurrence.memorize`, wherethe occurr
     
 So we see that in any case it is about extending a pattern occurrence (either one ending at the previous note, or the root occurrence `occ0`). So to dig further, let's look at `pat.occurrence.memorize`:
 
-* `pat.occurrence.memorize`
+# `pat.occurrence.memorize`
 
 # More documentation
 * [PatMinr: General overview of the approach](https://github.com/olivierlar/miningsuite/wiki/PatMinr:-General-overview-of-the-approach)
