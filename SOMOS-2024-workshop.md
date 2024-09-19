@@ -20,8 +20,6 @@ You need to run the Matlab software to run the MiningSuite. Matlab is not a free
 
 Download the latest repository version of the _MiningSuite_, available [here](https://github.com/olivierlar/miningsuite/archive/master.zip).
 
-If you run Matlab via the ProgramKiosk, you need to download MiningSuite from the link above using Internet Explorer directly in the ProgramKiosk.
-
 Extract the `miningsuite-master.zip` file. You get a `miningsuite-master` folder which contains itself another `miningsuite-master` subfolder. To avoid confusion, rename that subfolder simply `miningsuite`. You can move that folder anywhere you like in your computer (or in your drive on the ProgramKiosk).
 
 Add that _miningsuite_ folder to your _Matlab_ path.
