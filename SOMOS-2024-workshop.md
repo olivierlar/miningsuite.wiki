@@ -10,6 +10,12 @@ Overview:
 
 # First steps
 
+## Getting Matlab
+
+You need to run the Matlab software to run the MiningSuite. Matlab is not a free software (to say the least), but if you are affiliated to an academic institution (university, etc.), there is a high chance that it can give you access to Matlab. Either:
+* installing Matlab (make sure to add also the Signal Processing Toolbox as part of the Matlab installation).
+* running Matlab on a server at your institution (recommended if you just want to try the MiningSuite, avoiding to install it in your computer)
+
 ## Installation
 
 Download the latest repository version of the _MiningSuite_, available [here](https://github.com/olivierlar/miningsuite/archive/master.zip).
